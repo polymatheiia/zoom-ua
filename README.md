@@ -26,7 +26,9 @@ Zoom не має вбудованої підтримки української 
 
 ### Windows
 
-Завантажте і запустіть **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/raw/main/zoom-ua-installer.exe)** — він автоматично знайде Zoom і встановить переклад. Після запуску перезапустіть Zoom.
+Завантажте і запустіть **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/releases/latest/download/zoom-ua-installer.exe)** — він автоматично знайде Zoom і встановить переклад. Після запуску перезапустіть Zoom.
+
+> 🔒 Усі файли в [релізах](https://github.com/polymatheiia/zoom-ua/releases) збираються з вихідного коду цього репозиторію автоматично через GitHub Actions; до кожного релізу додаються контрольні суми SHA-256.
 
 > 💡 Windows може показати попередження SmartScreen («Система Windows захистила ваш комп'ютер»), бо інсталятор не має цифрового підпису. Натисніть **Докладніше** → **Виконати попри все**.
 
@@ -47,7 +49,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 **Одна команда через curl:**
 
 ```bash
-sudo curl -fsSL https://raw.githubusercontent.com/polymatheiia/zoom-ua/main/ru.qm \
+sudo curl -fsSL https://github.com/polymatheiia/zoom-ua/releases/latest/download/ru.qm \
     -o /opt/zoom/translations/ru.qm
 ```
 
@@ -122,7 +124,9 @@ Zoom does not have built-in Ukrainian language support in its desktop client. Th
 
 ### Windows
 
-Download and run **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/raw/main/zoom-ua-installer.exe)** — it will automatically find Zoom and install the translation. Restart Zoom afterwards.
+Download and run **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/releases/latest/download/zoom-ua-installer.exe)** — it will automatically find Zoom and install the translation. Restart Zoom afterwards.
+
+> 🔒 All files in [releases](https://github.com/polymatheiia/zoom-ua/releases) are built from this repository's source automatically by GitHub Actions; SHA-256 checksums are attached to every release.
 
 > 💡 Windows may show a SmartScreen warning ("Windows protected your PC") because the installer is not code-signed. Click **More info** → **Run anyway**.
 
@@ -143,7 +147,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 **One-liner with curl:**
 
 ```bash
-sudo curl -fsSL https://raw.githubusercontent.com/polymatheiia/zoom-ua/main/ru.qm \
+sudo curl -fsSL https://github.com/polymatheiia/zoom-ua/releases/latest/download/ru.qm \
     -o /opt/zoom/translations/ru.qm
 ```
 
@@ -197,5 +201,5 @@ The original UI strings are the property of Zoom Video Communications, Inc. I ma
 
 ## License
 
-Installer and scripts: [MIT](https://opensource.org/licenses/MIT)  
+Installer and scripts: [MIT](LICENSE)  
 Original Zoom UI strings © Zoom Video Communications, Inc. All rights reserved.
