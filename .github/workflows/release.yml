@@ -1,0 +1,87 @@
+name: Build & Release
+
+# Builds ru.qm from uk.ts and cross-compiles the Windows installer,
+# so every release binary is verifiably produced from the source in this repo.
+#
+# - push a tag like v7.1.0  -> builds and publishes a GitHub release
+# - manual run (workflow_dispatch) -> builds and uploads artifacts only
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Qt lrelease
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends qt6-l10n-tools
+
+      - name: Build ru.qm from uk.ts
+        run: |
+          LRELEASE=$(command -v lrelease || find /usr/lib -type f -name lrelease | head -1)
+          "$LRELEASE" uk.ts -qm ru.qm.built
+          if cmp -s ru.qm.built ru.qm; then
+            echo "Built ru.qm is identical to the committed one."
+          else
+            echo "::warning::Built ru.qm differs from the committed ru.qm (different lrelease version?). Using the freshly built file."
+          fi
+          mv ru.qm.built ru.qm
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+
+      - name: Build Windows installer
+        run: |
+          cp ru.qm installer/ru.qm
+          GOOS=windows GOARCH=amd64 go build \
+            -C installer \
+            -ldflags="-H windowsgui -s -w" \
+            -o ../zoom-ua-installer.exe \
+            .
+
+      - name: Compute checksums
+        run: sha256sum ru.qm zoom-ua-installer.exe | tee SHA256SUMS.txt
+
+      - name: Upload build artifacts (manual run)
+        if: "!startsWith(github.ref, 'refs/tags/')"
+        uses: actions/upload-artifact@v4
+        with:
+          name: zoom-ua-build
+          path: |
+            ru.qm
+            zoom-ua-installer.exe
+            SHA256SUMS.txt
+
+      - name: Create GitHub release
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ZOOM_VERSION="${GITHUB_REF_NAME#v}"
+          {
+            echo "Український переклад інтерфейсу Zoom. Протестовано з Zoom ${ZOOM_VERSION}."
+            echo "Інструкції зі встановлення — у [README](https://github.com/${GITHUB_REPOSITORY}#встановлення)."
+            echo
+            echo "Ukrainian translation of the Zoom UI. Tested with Zoom ${ZOOM_VERSION}."
+            echo "See the [README](https://github.com/${GITHUB_REPOSITORY}#installation) for install instructions."
+            echo
+            echo "Files are built from source by GitHub Actions (run ${GITHUB_RUN_ID})."
+            echo
+            echo '```'
+            cat SHA256SUMS.txt
+            echo '```'
+          } > notes.md
+          gh release create "$GITHUB_REF_NAME" \
+            ru.qm zoom-ua-installer.exe SHA256SUMS.txt \
+            --title "Zoom ${ZOOM_VERSION} — український переклад" \
+            --notes-file notes.md
