@@ -4,7 +4,7 @@
 
 Цей репозиторій містить неофіційний переклад інтерфейсу **Zoom** українською мовою (uk\_UA).
 
-**Актуально для версії:** Zoom 7.1.0 (3715)
+**Актуально для версії:** Zoom 7.1.5 (4332)
 
 ---
 ## Присвята
@@ -106,7 +106,7 @@ bash install.sh
 
 This repository contains an **unofficial Ukrainian (uk\_UA) translation** of the Zoom desktop client interface.
 
-**Tested with:** Zoom 7.1.0 (3715)
+**Tested with:** Zoom 7.1.5 (4332)
 
 ---
 
