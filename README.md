@@ -45,6 +45,8 @@ sudo curl -fsSL https://raw.githubusercontent.com/polymatheiia/zoom-ua/main/ru.q
     -o /opt/zoom/translations/ru.qm
 ```
 
+**Flatpak:** скрипт `install.sh` знаходить файл автоматично. Вручну шлях має вигляд `/var/lib/flatpak/app/us.zoom.Zoom/x86_64/stable/<хеш>/files/extra/zoom/translations/ru.qm` (для встановлення користувача — `~/.local/share/flatpak/...`). Після оновлення Flatpak-версії Zoom файл потрібно замінити знову.
+
 Або клонуйте репозиторій і запустіть скрипт:
 
 ```bash
@@ -143,6 +145,8 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 sudo curl -fsSL https://raw.githubusercontent.com/polymatheiia/zoom-ua/main/ru.qm \
     -o /opt/zoom/translations/ru.qm
 ```
+
+**Flatpak:** `install.sh` finds the file automatically. Manually, the path is `/var/lib/flatpak/app/us.zoom.Zoom/x86_64/stable/<hash>/files/extra/zoom/translations/ru.qm` (or under `~/.local/share/flatpak/...` for a per-user install). The file must be replaced again after the Flatpak Zoom updates.
 
 Or clone the repo and run the script:
 

@@ -12,9 +12,29 @@ fi
 
 case "$OSTYPE" in
     linux*)
-        DEST="/opt/zoom/translations/ru.qm"
-        echo "Installing to $DEST (sudo required)..."
-        sudo cp ru.qm "$DEST"
+        # Native package, then Flatpak (system, then per-user). Flatpak's
+        # `active` symlink points at the current commit-hash deployment.
+        # Install into every copy found (native and Flatpak can coexist).
+        FOUND=()
+        for cand in \
+            /opt/zoom/translations/ru.qm \
+            /var/lib/flatpak/app/us.zoom.Zoom/x86_64/stable/active/files/extra/zoom/translations/ru.qm \
+            "$HOME"/.local/share/flatpak/app/us.zoom.Zoom/x86_64/stable/active/files/extra/zoom/translations/ru.qm; do
+            [[ -f "$cand" ]] && FOUND+=("$cand")
+        done
+        if [[ ${#FOUND[@]} -eq 0 ]]; then
+            echo "Error: Could not find ru.qm (checked /opt/zoom and Flatpak us.zoom.Zoom)."
+            exit 1
+        fi
+        for DEST in "${FOUND[@]}"; do
+            if [[ -w "$DEST" ]]; then
+                echo "Installing to $DEST..."
+                cp ru.qm "$DEST"
+            else
+                echo "Installing to $DEST (sudo required)..."
+                sudo cp ru.qm "$DEST"
+            fi
+        done
         ;;
     darwin*)
         DEST=$(find \
