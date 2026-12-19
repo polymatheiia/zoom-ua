@@ -1208,6 +1208,10 @@
             <translation>Ця конференція записується.</translation>
         </message>
         <message>
+            <source>Captions will appear in this language for everyone.</source>
+            <translation>Субтитри з'являтимуться цією мовою для усіх.</translation>
+        </message>
+        <message>
             <source>Forward to external contact</source>
             <translation>Перенаправити на зовнішній контакт</translation>
         </message>
@@ -1664,6 +1668,10 @@
             <translation>Дозволити %1 доступ до ваших віртуальних фонів, збережених у налаштуваннях?</translation>
         </message>
         <message>
+            <source>Your speaking language</source>
+            <translation>Мова, якою ви розмовляєте</translation>
+        </message>
+        <message>
             <source>Highlight important voicemails by topic</source>
             <translation>Виділити важливі голосові пошти за темою</translation>
         </message>
@@ -1816,6 +1824,14 @@
             <translation>Номер телефону</translation>
         </message>
         <message>
+            <source>Ask questions</source>
+            <translation>Задавайте запитання</translation>
+        </message>
+        <message>
+            <source>Show original and translated captions</source>
+            <translation>Показувати оригінальні та перекладені субтитри</translation>
+        </message>
+        <message>
             <source>By staying in this meeting, you consent to being recorded.</source>
             <translation>Залишаючись у цій конференції, ви погоджуєтесь на запис.</translation>
         </message>
@@ -1966,8 +1982,7 @@
         <message>
             <source> 
 · Downstream(Max): %2 kbps</source>
-            <translation> 
-· Вхідний потік (макс.): %2 кбіт/с</translation>
+            <translation>· Вхідний потік (макс.): %2 кбіт/с</translation>
         </message>
         <message>
             <source>Automatically connect to computer audio</source>
@@ -2431,7 +2446,7 @@
         </message>
         <message>
             <source>Start time </source>
-            <translation>Час початку </translation>
+            <translation>Час початку</translation>
         </message>
         <message>
             <source>Choose how your personal device connects to a Zoom Room when meetings start and end.</source>
@@ -2702,6 +2717,10 @@
             <translation>Спробуйте зараз</translation>
         </message>
         <message>
+            <source>Don't show again</source>
+            <translation>Не показувати більше</translation>
+        </message>
+        <message>
             <source>Same as system (%1)</source>
             <translation>Те саме, що система (%1)</translation>
         </message>
@@ -2824,10 +2843,6 @@
         <message>
             <source>Preview</source>
             <translation>Попередній перегляд</translation>
-        </message>
-        <message>
-            <source>You are experiencing the newest version of Zoom Phone.</source>
-            <translation>Ви користуєтесь найновішою версією Zoom Phone.</translation>
         </message>
         <message>
             <source>Portion of screen</source>
@@ -3020,10 +3035,6 @@
         <message>
             <source>Keywords mentioned</source>
             <translation>Згадані ключові слова</translation>
-        </message>
-        <message>
-            <source>Allow closed captioning for this meeting</source>
-            <translation>Дозволити приховані субтитри для цієї конференції</translation>
         </message>
         <message>
             <source>%s has poor audio quality that may reduce the accuracy of deepfake detection.</source>
@@ -3914,10 +3925,6 @@
             <translation>Приховати вихідні виклики, зроблені за допомогою Zoom Revenue Accelerator, з історії викликів.</translation>
         </message>
         <message>
-            <source>Visual update</source>
-            <translation>Візуальне оновлення</translation>
-        </message>
-        <message>
             <source>Use your voiceprint to optimize audio for voice clarity and suppress background noise in your meetings.</source>
             <translation>Використовуйте свій голосовий профіль, щоб оптимізувати звук для чіткості голосу та придушувати фоновий шум під час ваших конференцій.</translation>
         </message>
@@ -4372,10 +4379,6 @@
         <message>
             <source>Something went wrong, please try again.</source>
             <translation>Щось пішло не так. Спробуйте ще раз.</translation>
-        </message>
-        <message>
-            <source>Captions will appear in this language for everyone</source>
-            <translation>Субтитри з'являтимуться цією мовою для усіх</translation>
         </message>
         <message>
             <source>Screen share frames-per-second limit</source>
@@ -4859,9 +4862,7 @@
             <source> 
 
 · Upstream(Max): %1 kbps</source>
-            <translation> 
-
-· Пропускна здатність вверх (макс.): %1 кбіт/с</translation>
+            <translation>· Пропускна здатність вверх (макс.): %1 кбіт/с</translation>
         </message>
         <message>
             <source>Do not show audio prompts when joining a meeting with a third-party connection.</source>
@@ -5762,12 +5763,20 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Зайнятий</translation>
         </message>
         <message>
+            <source>Clip</source>
+            <translation>Кліп</translation>
+        </message>
+        <message>
             <source>Exit</source>
             <translation>Вихід</translation>
         </message>
         <message>
             <source>Help</source>
             <translation>Довідка</translation>
+        </message>
+        <message>
+            <source>Task</source>
+            <translation>Завдання</translation>
         </message>
         <message>
             <source>Version: %1</source>
@@ -5780,6 +5789,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>Close</source>
             <translation>Закрити</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Електронна пошта</translation>
         </message>
         <message>
             <source>Leave</source>
@@ -5796,6 +5809,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>Connecting…</source>
             <translation>З'єднання…</translation>
+        </message>
+        <message>
+            <source>Presentation</source>
+            <translation>Презентація</translation>
         </message>
         <message>
             <source>Leave meeting</source>
@@ -5882,6 +5899,10 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Цей адрес електронної пошти зареєстрований іншим користувачем. Використовуйте інший адрес електронної пошти.</translation>
         </message>
         <message>
+            <source>SMS message</source>
+            <translation>SMS-повідомлення</translation>
+        </message>
+        <message>
             <source>Copy my direct chat link</source>
             <translation>Скопіювати мій прямий чат-посилання</translation>
         </message>
@@ -5918,6 +5939,10 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>2 години</translation>
         </message>
         <message>
+            <source>Phone call</source>
+            <translation>Телефонний дзвінок</translation>
+        </message>
+        <message>
             <source>Use my personal meeting ID (PMI)</source>
             <translation>Використовувати мій персональний ID конференції (PMI)</translation>
         </message>
@@ -5926,20 +5951,12 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Скасувати</translation>
         </message>
         <message>
-            <source>New doc</source>
-            <translation>Новий документ</translation>
-        </message>
-        <message>
             <source>Change settings</source>
             <translation>Змінити налаштування</translation>
         </message>
         <message>
             <source>Please join this meeting from your browser.</source>
             <translation>Будь ласка, приєднайтеся до цієї конференції через браузер.</translation>
-        </message>
-        <message>
-            <source>New chat message</source>
-            <translation>Нове повідомлення чату</translation>
         </message>
         <message>
             <source>Office</source>
@@ -5956,6 +5973,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>Search</source>
             <translation>Пошук</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Документ</translation>
         </message>
         <message>
             <source>Give feedback</source>
@@ -5990,10 +6011,6 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Це персональне посилання недійсне. Перевірте та спробуйте знову.</translation>
         </message>
         <message>
-            <source>New whiteboard</source>
-            <translation>Нова дошка</translation>
-        </message>
-        <message>
             <source>4 hours</source>
             <translation>4 години</translation>
         </message>
@@ -6016,6 +6033,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>Please check and try again.</source>
             <translation>Перевірте та спробуйте знову.</translation>
+        </message>
+        <message>
+            <source>Chat message</source>
+            <translation>повідомлення чату</translation>
         </message>
         <message>
             <source>Hide email</source>
@@ -6042,6 +6063,10 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Додати обліковий запис</translation>
         </message>
         <message>
+            <source>Spreadsheet</source>
+            <translation>Електронна таблиця</translation>
+        </message>
+        <message>
             <source>Available</source>
             <translation>Доступний</translation>
         </message>
@@ -6054,20 +6079,12 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>%1 днів</translation>
         </message>
         <message>
-            <source>Record clip</source>
-            <translation>Записати кліп</translation>
-        </message>
-        <message>
-            <source>New phone call</source>
-            <translation>Новий телефонний дзвінок</translation>
+            <source>Create new</source>
+            <translation>Створити нове</translation>
         </message>
         <message>
             <source>Learn more</source>
             <translation>Дізнатися більше</translation>
-        </message>
-        <message>
-            <source>New email</source>
-            <translation>Нова електронна пошта</translation>
         </message>
         <message>
             <source>Show email</source>
@@ -6118,12 +6135,12 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>8 годин</translation>
         </message>
         <message>
-            <source>New SMS message</source>
-            <translation>Нове SMS-повідомлення</translation>
-        </message>
-        <message>
             <source>Contact your admin</source>
             <translation>Зв'яжіться з адміністратором</translation>
+        </message>
+        <message>
+            <source>Whiteboard</source>
+            <translation>Дошка</translation>
         </message>
         <message>
             <source>Get started with Zoom AI</source>
@@ -6144,10 +6161,6 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>Zoom for Government</source>
             <translation>Zoom для державних установ</translation>
-        </message>
-        <message>
-            <source>Meet now</source>
-            <translation>Розпочати конференцію</translation>
         </message>
         <message>
             <source>Licensed account</source>
@@ -6174,6 +6187,10 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Код помилки: %1</translation>
         </message>
         <message>
+            <source>Calendar event</source>
+            <translation>Подія календаря</translation>
+        </message>
+        <message>
             <source>Our service is currently busy. Please try again later.</source>
             <translation>Наша служба в даний час перевантажена. Будь ласка, спробуйте пізніше.</translation>
         </message>
@@ -6186,16 +6203,16 @@ Participants with relevant permissions also may save and share the meeting trans
             <translation>Не турбувати</translation>
         </message>
         <message>
+            <source>Canvas doc</source>
+            <translation>Документ Canvas</translation>
+        </message>
+        <message>
             <source>Turn off</source>
             <translation>Вимкнути</translation>
         </message>
         <message>
             <source>Unable to connect</source>
             <translation>Неможливо підключитися</translation>
-        </message>
-        <message>
-            <source>New task</source>
-            <translation>Нове завдання</translation>
         </message>
         <message>
             <source>Unable to join the meeting</source>
@@ -6248,10 +6265,6 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>Switch languages</source>
             <translation>Змінити мову</translation>
-        </message>
-        <message>
-            <source>Schedule event</source>
-            <translation>Запланувати захід</translation>
         </message>
         <message>
             <source>Please contact your host if you have any questions.</source>
@@ -6939,7 +6952,7 @@ Zoom буде перезапущено через %1 секунд</translation>
         </message>
         <message>
             <source>Ask host to stop Zoom AI</source>
-            <translation>Попросити організатора зупинити Zoom AI</translation>
+            <translation>Запросити організатора зупинити Zoom AI</translation>
         </message>
         <message>
             <source>Download</source>
@@ -6971,7 +6984,7 @@ Zoom буде перезапущено через %1 секунд</translation>
         </message>
         <message>
             <source>Zoom AI cannot be stopped for this meeting until the host has joined.</source>
-            <translation>Zoom AI неможливо зупинити для цієї конференції, поки організатор не приєднався.</translation>
+            <translation>Неможливо зупинити Zoom AI для цієї конференції, поки організатор не приєднається.</translation>
         </message>
         <message>
             <source>Report to Zoom</source>
@@ -7408,7 +7421,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Zoom AI cannot be started because the host hasn't upgraded to a supported version of the app.</source>
-            <translation>Zoom AI неможливо запустити, оскільки організатор не оновив застосунок до підтримуваної версії.</translation>
+            <translation>Zoom AI не можна запустити, оскільки організатор не оновив застосунок до підтримуваної версії.</translation>
         </message>
         <message>
             <source>This is a private meeting</source>
@@ -9342,6 +9355,10 @@ By joining this meeting, you consent to your personal data related to this meeti
             <translation>Zoom Workplace</translation>
         </message>
         <message>
+            <source>Avatars are unavailable while deepfake detection is enabled.</source>
+            <translation>Аватари недоступні, якщо увімкнено виявлення діпфейків.</translation>
+        </message>
+        <message>
             <source>Pause billable hours</source>
             <translation>Призупинити облік платних годин</translation>
         </message>
@@ -10312,10 +10329,6 @@ By joining this meeting, you consent to your personal data related to this meeti
             <translation>Якщо перемкнути цей виклик на наскрізне шифрування, запис зупиниться і ви не зможете його відновити. Ви впевнені, що хочете продовжити?</translation>
         </message>
         <message>
-            <source>We have detected that the selected transcription language does not match your speech. Please confirm the language you are using</source>
-            <translation>Ми виявили, що вибрана мова транскрипції не відповідає вашому мовленню. Будь ласка, підтвердіть мову, яку ви використовуєте.</translation>
-        </message>
-        <message>
             <source>Your message has invalid recipient(s), please check the number. Error code: %1</source>
             <translation>Ваше повідомлення має недійсних одержувачів. Перевірте номер. Код помилки: %1</translation>
         </message>
@@ -10890,7 +10903,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Smart recording is on</source>
-            <translation>Розумна запис ввімкнена</translation>
+            <translation>Розумний запис увімкнено</translation>
         </message>
         <message>
             <source>Your microphone and speaker are not working properly.</source>
@@ -12316,7 +12329,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>You can't share screen when others are sharing files.</source>
-            <translation>Неможливо демонструвати екран, коли інші користувачи обмінюються файлами.</translation>
+            <translation>Ви не можете демонструвати екран, коли інші спільно використовують файли.</translation>
         </message>
         <message>
             <source>Host tools for whiteboard</source>
@@ -12368,7 +12381,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>A whiteboard was created with AI based on this meeting. Would you like to use it?</source>
-            <translation>Дошку було створено за допомогою ШІ на основі цієї конференції. Хочете її використовувати?</translation>
+            <translation>Дошка була створена за допомогою ІІ на основі цієї конференції. Хочете її використовувати?</translation>
         </message>
         <message>
             <source>Stop participant's sharing</source>
@@ -14690,7 +14703,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Click to upload, drop, or paste a file here</source>
-            <translation>Натисніть для завантаження, перетягніть або вставте файл сюди</translation>
+            <translation>Нажміть для завантаження, перетягніть або вставте файл сюди</translation>
         </message>
         <message>
             <source>State/Province/Territory</source>
@@ -14819,7 +14832,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Background blur is unavailable while using avatars</source>
-            <translation>Розмиття фону недоступне при використанні аватарів</translation>
+            <translation>Розмиття фону недоступне під час використання аватарів.</translation>
         </message>
         <message>
             <source>Zoom technology automatically detects the color your video background and replace it with the virtual background image. If the detected color is not accurate, you can manually pick the color from your video background.</source>
@@ -16520,10 +16533,6 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Нові</translation>
         </message>
         <message>
-            <source>Maybe later</source>
-            <translation>Пізніше</translation>
-        </message>
-        <message>
             <source>Audio and video are coming through your other devices. To join with audio and video tap on A/V Settings</source>
             <translation>Звук та відео передаються через інші ваші пристрої. Щоб приєднатися зі звуком і відео, торкніться «Налаштування А/В»</translation>
         </message>
@@ -16812,7 +16821,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Background blur is unavailable while using avatars</source>
-            <translation>Розмиття фону недоступне при використанні аватарів</translation>
+            <translation>Розмиття фону недоступне під час використання аватарів.</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -17008,7 +17017,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Auto-frame my video</source>
-            <translation>Автокадрувати моє відео</translation>
+            <translation>Автоматичне кадрування мого відео</translation>
         </message>
         <message>
             <source>Stop sharing to breakout rooms</source>
@@ -17061,6 +17070,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Audio settings...</source>
             <translation>Налаштування звуку…</translation>
+        </message>
+        <message>
+            <source>Avatars are unavailable while deepfake detection is enabled.</source>
+            <translation>Аватари недоступні, якщо увімкнено виявлення діпфейків.</translation>
         </message>
         <message>
             <source>Polls/quizzes</source>
@@ -17520,7 +17533,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Stop transcribing</source>
-            <translation>Зупинити транскрипцію</translation>
+            <translation>Зупинити транскрибування</translation>
         </message>
         <message>
             <source>Change name tag and virtual background</source>
@@ -17559,7 +17572,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Background blur is unavailable while using avatars</source>
-            <translation>Розмиття фону недоступне при використанні аватарів</translation>
+            <translation>Розмиття фону недоступне під час використання аватарів.</translation>
         </message>
         <message>
             <source>Video &amp; effects settings</source>
@@ -17771,7 +17784,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Auto-frame my video</source>
-            <translation>Автокадрувати моє відео</translation>
+            <translation>Автоматичне кадрування мого відео</translation>
         </message>
         <message>
             <source>The host muted you.</source>
@@ -17824,6 +17837,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Ask to unmute</source>
             <translation>Попросити увімкнути мікрофон</translation>
+        </message>
+        <message>
+            <source>Avatars are unavailable while deepfake detection is enabled.</source>
+            <translation>Аватари недоступні, якщо увімкнено виявлення діпфейків.</translation>
         </message>
         <message>
             <source>Unmute my audio</source>
@@ -18513,6 +18530,41 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Same as system</source>
             <translation>Як у системі</translation>
+        </message>
+    </context>
+    <context>
+        <name>SidebarTabHelper</name>
+        <message>
+            <source>VIP</source>
+            <translation>VIP</translation>
+        </message>
+        <message>
+            <source>Sent</source>
+            <translation>Надіслано</translation>
+        </message>
+        <message>
+            <source>Drafts and sent</source>
+            <translation>Чернетки та надіслані</translation>
+        </message>
+        <message>
+            <source>Reminders</source>
+            <translation>Нагадування</translation>
+        </message>
+        <message>
+            <source>Drafts</source>
+            <translation>Чернетки</translation>
+        </message>
+        <message>
+            <source>Bookmarks</source>
+            <translation>Закладки</translation>
+        </message>
+        <message>
+            <source>Mentions</source>
+            <translation>Згадування</translation>
+        </message>
+        <message>
+            <source>External</source>
+            <translation>Зовнішній</translation>
         </message>
     </context>
     <context>
@@ -20723,7 +20775,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Audio call</source>
-            <translation>Аудіовиклик</translation>
+            <translation>Аудіодзвінок</translation>
         </message>
         <message>
             <source>Send text message</source>
@@ -20789,7 +20841,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Audio call</source>
-            <translation>Аудіовиклик</translation>
+            <translation>Аудіодзвінок</translation>
         </message>
         <message>
             <source>(you)</source>
@@ -22437,7 +22489,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Enable smart recording</source>
-            <translation>Увімкнути смарт-запис</translation>
+            <translation>Увімкнути розумну запис</translation>
         </message>
     </context>
     <context>
@@ -23645,10 +23697,6 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>%1 просить увімкнути транскрипцію наживо для конференції</translation>
         </message>
         <message>
-            <source>Set up manual captioner</source>
-            <translation>Налаштувати ручне субтитрування</translation>
-        </message>
-        <message>
             <source>Simulive language:</source>
             <translation>Мова одночасного перекладу:</translation>
         </message>
@@ -23665,6 +23713,10 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Закрити повний транскрипт</translation>
         </message>
         <message>
+            <source>A participant has requested captions and translation to be enabled for this meeting</source>
+            <translation>Учасник надіслав запит на ввімкнення субтитрів та перекладу для цієї конференції</translation>
+        </message>
+        <message>
             <source>Show subtitle</source>
             <translation>Показати субтитри</translation>
         </message>
@@ -23677,20 +23729,16 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Надіслати запит на субтитри</translation>
         </message>
         <message>
-            <source>Host caption control settings</source>
-            <translation>Налаштування контролю субтитрів організатора</translation>
-        </message>
-        <message>
             <source>[%1 &gt; %2 translation not supported]</source>
             <translation>[%1 &gt; %2 переклад не підтримується]</translation>
         </message>
         <message>
-            <source>Pop out overlay</source>
-            <translation>Спливаюче вікно поверх</translation>
-        </message>
-        <message>
             <source>Caption language:</source>
             <translation>Мова субтитрів:</translation>
+        </message>
+        <message>
+            <source>Enable</source>
+            <translation>Увімкнути</translation>
         </message>
         <message>
             <source>Hide subtitle</source>
@@ -23701,8 +23749,8 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Приховати субтитри</translation>
         </message>
         <message>
-            <source>Caption settings</source>
-            <translation>Налаштування субтитрів</translation>
+            <source>Pop out</source>
+            <translation>Відкрити в новому вікні</translation>
         </message>
         <message>
             <source>Captions</source>
@@ -23733,12 +23781,12 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Переклад</translation>
         </message>
         <message>
-            <source>Closed caption</source>
-            <translation>Субтитри</translation>
+            <source>Decline</source>
+            <translation>Відхилити</translation>
         </message>
         <message>
-            <source>Host controls</source>
-            <translation>Елементи управління організатора</translation>
+            <source>Closed caption</source>
+            <translation>Субтитри</translation>
         </message>
         <message>
             <source>English</source>
@@ -23757,8 +23805,8 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Ручні субтитри</translation>
         </message>
         <message>
-            <source>Captions and translation</source>
-            <translation>Субтитри та переклад</translation>
+            <source>A participant has requested captions for this meeting</source>
+            <translation>Один з учасників надіслав запит на ввімкнення субтитрів для цієї конференції</translation>
         </message>
         <message>
             <source>Closed caption - broadcasting</source>
@@ -23767,6 +23815,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Show captions window</source>
             <translation>Показати вікно субтитрів</translation>
+        </message>
+        <message>
+            <source>A participant has requested captions to be enabled for this webinar</source>
+            <translation>Один з учасників попросив увімкнути субтитри для цього вебінару</translation>
         </message>
         <message>
             <source>Hide captions window</source>
@@ -24824,7 +24876,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Use AI to ask questions during the call and receive a summary afterward.</source>
-            <translation>Використовуйте AI, щоб ставити запитання під час виклику та отримати підсумок після цього.</translation>
+            <translation>Використовуйте AI, щоб ставити запитання під час дзвінка та отримувати підсумок після нього.</translation>
         </message>
         <message>
             <source>Share call</source>
@@ -25296,7 +25348,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Move this call to mobile phone</source>
-            <translation>Перевести цей виклик на мобільний телефон</translation>
+            <translation>Перевести цей дзвінок на мобільний телефон</translation>
         </message>
     </context>
     <context>
@@ -25743,7 +25795,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Add a cover</source>
-            <translation>Додати обкладинку</translation>
+            <translation>Додати обложку</translation>
         </message>
     </context>
     <context>
@@ -26181,28 +26233,8 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Скасувати</translation>
         </message>
         <message>
-            <source>Enable</source>
-            <translation>Увімкнути</translation>
-        </message>
-        <message>
-            <source>Don't ask me again</source>
-            <translation>Більше не запитувати</translation>
-        </message>
-        <message>
-            <source>Decline</source>
-            <translation>Відхилити</translation>
-        </message>
-        <message>
             <source>Caption language</source>
             <translation>Мова субтитрів</translation>
-        </message>
-        <message>
-            <source>A participant has requested captions for this meeting</source>
-            <translation>Один з учасників надіслав запит на ввімкнення субтитрів для цієї конференції</translation>
-        </message>
-        <message>
-            <source>My speaking language</source>
-            <translation>Мова, якою я розмовляю</translation>
         </message>
         <message>
             <source>Are you sure you want to change the caption language?</source>
@@ -26216,28 +26248,24 @@ Fill - The image will cover the entire background of the %1.</source>
             <translation>Зберегти</translation>
         </message>
         <message>
-            <source>Captions will appear in this language for everyone.</source>
-            <translation>Субтитри з'являтимуться цією мовою для усіх.</translation>
-        </message>
-        <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Don't ask me again</source>
+            <translation>Більше не запитувати</translation>
+        </message>
+        <message>
+            <source>By selecting, we will save and not ask for your caption language again for translation. You can change this language anytime in the captions menu.</source>
+            <translation>Обравши це, ми запам'ятаємо ваш вибір і більше не запитуватимемо мову субтитрів для перекладу. Ви можете змінити цю мову будь-коли в меню субтитрів.</translation>
         </message>
         <message>
             <source>My caption language</source>
             <translation>Мова моїх субтитрів</translation>
         </message>
         <message>
-            <source>Enable translation</source>
-            <translation>Увімкнути переклад</translation>
-        </message>
-        <message>
-            <source>Caption language</source>
-            <translation>Мова субтитрів</translation>
-        </message>
-        <message>
-            <source>My speaking language</source>
-            <translation>Мова, якою я розмовляю</translation>
+            <source>You have enabled translation. Set the language you will read captions in for this meeting.</source>
+            <translation>Ви увімкнули переклад. Оберіть мову, якою читатимете субтитри на цій конференції.</translation>
         </message>
     </context>
     <context>
@@ -27003,37 +27031,6 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
     </context>
     <context>
-        <name>SidebarTabHelper</name>
-        <message>
-            <source>Sent</source>
-            <translation>Надіслано</translation>
-        </message>
-        <message>
-            <source>Drafts and sent</source>
-            <translation>Чернетки та надіслані</translation>
-        </message>
-        <message>
-            <source>Reminders</source>
-            <translation>Нагадування</translation>
-        </message>
-        <message>
-            <source>Drafts</source>
-            <translation>Чернетки</translation>
-        </message>
-        <message>
-            <source>Bookmarks</source>
-            <translation>Закладки</translation>
-        </message>
-        <message>
-            <source>Mentions</source>
-            <translation>Згадування</translation>
-        </message>
-        <message>
-            <source>External</source>
-            <translation>Зовнішній</translation>
-        </message>
-    </context>
-    <context>
         <name>PhoneIncomingCallBtns</name>
         <message>
             <source>Skip</source>
@@ -27397,11 +27394,11 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Meeting questions cannot be requested due to this meeting's settings.</source>
-            <translation>Запитання неможливо запросити через налаштування цієї конференції.</translation>
+            <translation>Запитання конференції не можна запросити через налаштування цієї конференції.</translation>
         </message>
         <message>
             <source>Your account type does not support Zoom AI in Breakout Rooms. Contact your account admin to upgrade this feature.</source>
-            <translation>Ваш тип облікового запису не підтримує Zoom AI в окремих кімнатах. Зв'яжіться з адміністратором облікового запису, щоб оновити цю функцію.</translation>
+            <translation>Ваш обліковий запис не підтримує Zoom AI в окремих кімнатах. Зв'яжіться з адміністратором облікового запису, щоб оновити цю функцію.</translation>
         </message>
         <message>
             <source>The host declined your request to access meeting questions.</source>
@@ -27437,7 +27434,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Zoom AI cannot be requested due to your organization's settings.</source>
-            <translation>Не можна запросити Zoom AI через налаштування вашої організації.</translation>
+            <translation>Неможливо запросити Zoom AI через налаштування вашої організації.</translation>
         </message>
         <message>
             <source>This webinar is live</source>
@@ -27453,7 +27450,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>The host has disabled requests to start Zoom AI</source>
-            <translation>Організатор заборонив запити на запуск Zoom AI.</translation>
+            <translation>Організатор вимкнув запити на запуск Zoom AI</translation>
         </message>
         <message>
             <source>You are in the webinar</source>
@@ -27465,7 +27462,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>The host declined your request to access Zoom AI</source>
-            <translation>Організатор відхилив ваш запит на доступ до Zoom AI.</translation>
+            <translation>Організатор відхилив ваш запит на доступ до Zoom AI</translation>
         </message>
         <message>
             <source>The host declined your request to stop transcription.</source>
@@ -27868,7 +27865,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Deepfake risk detected</source>
-            <translation>Виявлена загроза діпфейка</translation>
+            <translation>Виявлена загроза дипфейку</translation>
         </message>
         <message>
             <source>In a personal breakout room</source>
@@ -28257,7 +28254,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Hide AI chat</source>
-            <translation>Приховати AI-чат</translation>
+            <translation>Приховати чат AI</translation>
         </message>
         <message>
             <source>AI chat always shows on the home screen.</source>
@@ -28737,7 +28734,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Get started with Zoom AI</source>
-            <translation>Розпочати роботу з Zoom AI</translation>
+            <translation>Початок роботи з Zoom AI</translation>
         </message>
         <message>
             <source>How Zoom AI simplifies the workday for you and your team:</source>
@@ -29938,13 +29935,6 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
     </context>
     <context>
-        <name>TranslationUpSellNoti</name>
-        <message>
-            <source>Close</source>
-            <translation>Закрити</translation>
-        </message>
-    </context>
-    <context>
         <name>UpdateAccountAboutSummaryNoti</name>
         <message>
             <source>Close</source>
@@ -30872,6 +30862,17 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>In progress</source>
             <translation>Виконується</translation>
+        </message>
+    </context>
+    <context>
+        <name>PhonecallingStatus</name>
+        <message>
+            <source>Paste</source>
+            <translation>Вставити</translation>
+        </message>
+        <message>
+            <source>Enter your selection</source>
+            <translation>Введіть ваш вибір</translation>
         </message>
     </context>
     <context>
@@ -32290,7 +32291,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Host has approved your computer recording request. Computer recording has started.</source>
-            <translation>Організатор схвалив ваш запит на запис на комп'ютері. Запис на комп'ютері розпочався.</translation>
+            <translation>Організатор затвердив ваш запит на запис на комп'ютері. Запис на комп'ютері розпочався.</translation>
         </message>
         <message>
             <source>Your microphone is muted so you can hear remote audio during screen sharing.</source>
@@ -33645,7 +33646,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Deepfake risk detected</source>
-            <translation>Виявлена загроза діпфейку</translation>
+            <translation>Виявлена загроза дипфейку</translation>
         </message>
     </context>
     <context>
@@ -34183,7 +34184,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Upgrade to Zoom Pro</source>
-            <translation>Оновити до Zoom Pro</translation>
+            <translation>Оновити на Zoom Pro</translation>
         </message>
         <message>
             <source>Sign out</source>
@@ -34788,13 +34789,6 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
     </context>
     <context>
-        <name>PhonecallingStatus</name>
-        <message>
-            <source>Enter your selection</source>
-            <translation>Введіть ваш вибір</translation>
-        </message>
-    </context>
-    <context>
         <name>MeetingWindow</name>
         <message>
             <source>All picture files</source>
@@ -34985,21 +34979,6 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Recording…</source>
             <translation>Запис…</translation>
-        </message>
-    </context>
-    <context>
-        <name>HostEnableRequestCaptionsWindow</name>
-        <message>
-            <source>A participant has requested captions and translation to be enabled for this meeting</source>
-            <translation>Учасник надіслав запит на ввімкнення субтитрів та перекладу для цієї конференції</translation>
-        </message>
-        <message>
-            <source>Enable</source>
-            <translation>Увімкнути</translation>
-        </message>
-        <message>
-            <source>Decline</source>
-            <translation>Відхилити</translation>
         </message>
     </context>
     <context>
@@ -36530,7 +36509,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>This device is unmanaged and cannot access certain Zoom Phone content.</source>
-            <translation>Цей пристрій не керований і не може отримувати доступ до певного контенту Zoom Phone.</translation>
+            <translation>Цей пристрій не управляється і не має доступу до певного вмісту Zoom Phone.</translation>
         </message>
         <message>
             <source>Recently deleted</source>
@@ -36584,11 +36563,11 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>You are now recording the full conversation.</source>
-            <translation>Ви тепер записуєте всю розмову.</translation>
+            <translation>Тепер ви записуєте всю розмову.</translation>
         </message>
         <message>
             <source>You are now recording your audio only.</source>
-            <translation>Ви тепер записуєте лише свій звук.</translation>
+            <translation>Тепер ви записуєте тільки свій звук.</translation>
         </message>
     </context>
     <context>
@@ -37068,7 +37047,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>VideoItem</name>
         <message>
             <source>Deepfake risk detected</source>
-            <translation>Виявлено ризик діпфейка</translation>
+            <translation>Виявлена загроза дипфейку</translation>
         </message>
         <message>
             <source>View risk details</source>
@@ -37394,49 +37373,6 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Original callee</source>
             <translation>Оригінальний абонент</translation>
-        </message>
-    </context>
-    <context>
-        <name>HostCaptionControlSettingsWnd</name>
-        <message>
-            <source>Host caption control settings</source>
-            <translation>Налаштування контролю субтитрів організатора</translation>
-        </message>
-        <message>
-            <source>Lock speaking language for this meeting</source>
-            <translation>Зафіксувати мову спілкування для цієї конференції</translation>
-        </message>
-        <message>
-            <source>When this setting is disabled, nobody can use closed captioning in the meeting.</source>
-            <translation>Якщо це налаштування вимкнено, ніхто не може використовувати субтитри на цій конференції.</translation>
-        </message>
-        <message>
-            <source>Speaking language</source>
-            <translation>Мова спілкування</translation>
-        </message>
-        <message>
-            <source>Allow closed captioning for this meeting</source>
-            <translation>Дозволити приховані субтитри для цієї конференції</translation>
-        </message>
-        <message>
-            <source>Lock caption language for this meeting</source>
-            <translation>Заблокувати мову субтитрів для цієї конференції</translation>
-        </message>
-        <message>
-            <source>When this setting is enabled, only the host can change the speaking language in the meeting.</source>
-            <translation>Якщо це налаштування ввімкнено, тільки організатор може змінити мову спілкування під час конференції.</translation>
-        </message>
-        <message>
-            <source>Captions will appear in this language for everyone</source>
-            <translation>Субтитри з'являтимуться цією мовою для усіх</translation>
-        </message>
-        <message>
-            <source>When this setting is enabled, only the host can change the caption language in the meeting.</source>
-            <translation>Якщо це налаштування ввімкнено, тільки організатор може змінити мову субтитрів у конференції.</translation>
-        </message>
-        <message>
-            <source>Caption language</source>
-            <translation>Мова субтитрів</translation>
         </message>
     </context>
     <context>
@@ -37954,7 +37890,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Ask host to stop Zoom AI</source>
-            <translation>Попросити організатора зупинити Zoom AI</translation>
+            <translation>Запросити організатора зупинити Zoom AI</translation>
         </message>
         <message>
             <source>Stop Zoom AI</source>
@@ -38231,6 +38167,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Cancel</source>
             <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>(optional)</source>
+            <translation>(необов'язково)</translation>
         </message>
     </context>
     <context>
@@ -39122,13 +39062,6 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
     </context>
     <context>
-        <name>PhoneWebviewSwitchBar</name>
-        <message>
-            <source>Try new experience</source>
-            <translation>Спробуйте новий досвід</translation>
-        </message>
-    </context>
-    <context>
         <name>JoinThirdParty</name>
         <message>
             <source>Follow the instructions below to join audio.</source>
@@ -39425,6 +39358,13 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
     </context>
     <context>
+        <name>CCMeetingLanguageChangeNotification</name>
+        <message>
+            <source>The host has changed the meeting language to %1</source>
+            <translation>Організатор змінив мову конференції на %1</translation>
+        </message>
+    </context>
+    <context>
         <name>PhoneChatmailDeletedMsg</name>
         <message>
             <source>More call options, collapsed</source>
@@ -39468,7 +39408,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>PageNewCallLog</name>
         <message>
             <source>This device is unmanaged and cannot access certain Zoom Phone content.</source>
-            <translation>Це пристрій не керується і не може отримувати доступ до певного вмісту Zoom Phone.</translation>
+            <translation>Цей пристрій не управляється і не має доступу до певного вмісту Zoom Phone.</translation>
         </message>
         <message>
             <source>Recently deleted</source>
@@ -39606,6 +39546,13 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Allow alternative hosts to add or edit polls</source>
             <translation>Дозволити альтернативним організаторам додавати або редагувати опитування</translation>
+        </message>
+    </context>
+    <context>
+        <name>PhoneWebviewSwitchBar</name>
+        <message>
+            <source>Try it now</source>
+            <translation>Спробуйте зараз</translation>
         </message>
     </context>
     <context>
@@ -40552,13 +40499,6 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
     </context>
     <context>
-        <name>TranslationFreeTrialMenuItem</name>
-        <message>
-            <source>Translation</source>
-            <translation>Переклад</translation>
-        </message>
-    </context>
-    <context>
         <name>ReclaimHostNotification</name>
         <message>
             <source>Reclaim host</source>
@@ -40613,7 +40553,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>GetStartedWithAICMenu</name>
         <message>
             <source>Get started with Zoom AI</source>
-            <translation>Почніть роботу з Zoom AI</translation>
+            <translation>Початок роботи з Zoom AI</translation>
         </message>
         <message>
             <source>View details</source>
@@ -41242,7 +41182,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>SmsBlockedVirusStyle</name>
         <message>
             <source>Access denied due to virus detected.</source>
-            <translation>Доступ заборонено через виявлений вірус.</translation>
+            <translation>Доступ заборонено: виявлено вірус.</translation>
         </message>
     </context>
     <context>
@@ -41415,13 +41355,6 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>View all</source>
             <translation>Переглянути усі</translation>
-        </message>
-    </context>
-    <context>
-        <name>CcRequestsent</name>
-        <message>
-            <source>Request sent</source>
-            <translation>Запит надіслано</translation>
         </message>
     </context>
 </TS>
