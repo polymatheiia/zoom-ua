@@ -1208,6 +1208,10 @@
         <translation>Эта конференция записывается.</translation>
     </message>
     <message>
+        <source>Captions will appear in this language for everyone.</source>
+        <translation>Субтитры будут отображаться на этом языке для всех.</translation>
+    </message>
+    <message>
         <source>Forward to external contact</source>
         <translation>Переадресовать внешнему контакту</translation>
     </message>
@@ -1664,6 +1668,10 @@
         <translation>Разрешить %1 доступ к вашим виртуальным фонам, сохраненным в ваших настройках?</translation>
     </message>
     <message>
+        <source>Your speaking language</source>
+        <translation>Ваш язык общения</translation>
+    </message>
+    <message>
         <source>Highlight important voicemails by topic</source>
         <translation>Выделять важные голосовые сообщения по теме</translation>
     </message>
@@ -1814,6 +1822,14 @@
     <message>
         <source>Phone number</source>
         <translation>Номер телефона</translation>
+    </message>
+    <message>
+        <source>Ask questions</source>
+        <translation>Задавайте вопросы в конференции</translation>
+    </message>
+    <message>
+        <source>Show original and translated captions</source>
+        <translation>Показать оригинальные и переведенные субтитры</translation>
     </message>
     <message>
         <source>By staying in this meeting, you consent to being recorded.</source>
@@ -2702,6 +2718,10 @@
         <translation>Попробовать сейчас</translation>
     </message>
     <message>
+        <source>Don&apos;t show again</source>
+        <translation>Больше не показывать</translation>
+    </message>
+    <message>
         <source>Same as system (%1)</source>
         <translation>Как в системе (%1)</translation>
     </message>
@@ -2824,10 +2844,6 @@
     <message>
         <source>Preview</source>
         <translation>Предварительный просмотр</translation>
-    </message>
-    <message>
-        <source>You are experiencing the newest version of Zoom Phone.</source>
-        <translation>Вы пользуетесь новейшей версией Zoom Phone.</translation>
     </message>
     <message>
         <source>Portion of screen</source>
@@ -3020,10 +3036,6 @@
     <message>
         <source>Keywords mentioned</source>
         <translation>Упомянутые ключевые слова</translation>
-    </message>
-    <message>
-        <source>Allow closed captioning for this meeting</source>
-        <translation>Включить субтитры по требованию для этой конференции</translation>
     </message>
     <message>
         <source>%s has poor audio quality that may reduce the accuracy of deepfake detection.</source>
@@ -3914,10 +3926,6 @@
         <translation>Скрыть исходящие вызовы, совершенные с помощью набора номера в Zoom Revenue Accelerator, из истории вызовов.</translation>
     </message>
     <message>
-        <source>Visual update</source>
-        <translation>Визуальное обновление</translation>
-    </message>
-    <message>
         <source>Use your voiceprint to optimize audio for voice clarity and suppress background noise in your meetings.</source>
         <translation>Ваш образец голоса будет использован для повышения четкости звука и подавления фонового шума во время конференций.</translation>
     </message>
@@ -4372,10 +4380,6 @@
     <message>
         <source>Something went wrong, please try again.</source>
         <translation>Что-то пошло не так. Повторите попытку.</translation>
-    </message>
-    <message>
-        <source>Captions will appear in this language for everyone</source>
-        <translation>Субтитры будут отображаться на этом языке для всех</translation>
     </message>
     <message>
         <source>Screen share frames-per-second limit</source>
@@ -5762,12 +5766,20 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Занято</translation>
     </message>
     <message>
+        <source>Clip</source>
+        <translation>Клип</translation>
+    </message>
+    <message>
         <source>Exit</source>
         <translation>Выход</translation>
     </message>
     <message>
         <source>Help</source>
         <translation>Справка</translation>
+    </message>
+    <message>
+        <source>Task</source>
+        <translation>Задача</translation>
     </message>
     <message>
         <source>Version: %1</source>
@@ -5780,6 +5792,10 @@ Participants with relevant permissions also may save and share the meeting trans
     <message>
         <source>Close</source>
         <translation>Закрыть</translation>
+    </message>
+    <message>
+        <source>Email</source>
+        <translation>Эл. почта</translation>
     </message>
     <message>
         <source>Leave</source>
@@ -5796,6 +5812,10 @@ Participants with relevant permissions also may save and share the meeting trans
     <message>
         <source>Connecting…</source>
         <translation>Соединение…</translation>
+    </message>
+    <message>
+        <source>Presentation</source>
+        <translation>Презентация</translation>
     </message>
     <message>
         <source>Leave meeting</source>
@@ -5882,6 +5902,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Адрес электронной почты был зарегистрирован другим пользователем. Используйте другой адрес электронной почты.</translation>
     </message>
     <message>
+        <source>SMS message</source>
+        <translation>SMS-сообщение</translation>
+    </message>
+    <message>
         <source>Copy my direct chat link</source>
         <translation>Скопировать ссылку на мой личный чат</translation>
     </message>
@@ -5918,6 +5942,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>2&#xa0;часа</translation>
     </message>
     <message>
+        <source>Phone call</source>
+        <translation>Телефонный вызов</translation>
+    </message>
+    <message>
         <source>Use my personal meeting ID (PMI)</source>
         <translation>Использовать мой идентификатор персональной конференции (PMI)</translation>
     </message>
@@ -5926,20 +5954,12 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Отмена</translation>
     </message>
     <message>
-        <source>New doc</source>
-        <translation>Новый документ</translation>
-    </message>
-    <message>
         <source>Change settings</source>
         <translation>Изменить настройки</translation>
     </message>
     <message>
         <source>Please join this meeting from your browser.</source>
         <translation>Присоединитесь к конференции через браузер.</translation>
-    </message>
-    <message>
-        <source>New chat message</source>
-        <translation>Новое сообщение в чате</translation>
     </message>
     <message>
         <source>Office</source>
@@ -5956,6 +5976,10 @@ Participants with relevant permissions also may save and share the meeting trans
     <message>
         <source>Search</source>
         <translation>Поиск</translation>
+    </message>
+    <message>
+        <source>Document</source>
+        <translation>Документ</translation>
     </message>
     <message>
         <source>Give feedback</source>
@@ -5990,10 +6014,6 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Эта персональная ссылка недействительна. Проверьте и повторите попытку.</translation>
     </message>
     <message>
-        <source>New whiteboard</source>
-        <translation>Новая доска</translation>
-    </message>
-    <message>
         <source>4 hours</source>
         <translation>4&#xa0;часа</translation>
     </message>
@@ -6016,6 +6036,10 @@ Participants with relevant permissions also may save and share the meeting trans
     <message>
         <source>Please check and try again.</source>
         <translation>Проверьте и повторите попытку.</translation>
+    </message>
+    <message>
+        <source>Chat message</source>
+        <translation>Сообщение чата</translation>
     </message>
     <message>
         <source>Hide email</source>
@@ -6042,6 +6066,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Добавить учетную запись</translation>
     </message>
     <message>
+        <source>Spreadsheet</source>
+        <translation>Таблица</translation>
+    </message>
+    <message>
         <source>Available</source>
         <translation>Доступен</translation>
     </message>
@@ -6054,20 +6082,12 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>%1&#xa0;дн.</translation>
     </message>
     <message>
-        <source>Record clip</source>
-        <translation>Записать клип</translation>
-    </message>
-    <message>
-        <source>New phone call</source>
-        <translation>Новый телефонный вызов</translation>
+        <source>Create new</source>
+        <translation>Создать новую</translation>
     </message>
     <message>
         <source>Learn more</source>
         <translation>Подробнее</translation>
-    </message>
-    <message>
-        <source>New email</source>
-        <translation>Новое электронное письмо</translation>
     </message>
     <message>
         <source>Show email</source>
@@ -6118,12 +6138,12 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>8&#xa0;часов</translation>
     </message>
     <message>
-        <source>New SMS message</source>
-        <translation>Новое SMS-сообщение</translation>
-    </message>
-    <message>
         <source>Contact your admin</source>
         <translation>Обратитесь к администратору</translation>
+    </message>
+    <message>
+        <source>Whiteboard</source>
+        <translation>Доска сообщений</translation>
     </message>
     <message>
         <source>Get started with Zoom AI</source>
@@ -6144,10 +6164,6 @@ Participants with relevant permissions also may save and share the meeting trans
     <message>
         <source>Zoom for Government</source>
         <translation>Zoom для государственных учреждений</translation>
-    </message>
-    <message>
-        <source>Meet now</source>
-        <translation>Начать конференцию сейчас</translation>
     </message>
     <message>
         <source>Licensed account</source>
@@ -6174,6 +6190,10 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Код ошибки: %1</translation>
     </message>
     <message>
+        <source>Calendar event</source>
+        <translation>Мероприятие календаря</translation>
+    </message>
+    <message>
         <source>Our service is currently busy. Please try again later.</source>
         <translation>Наша служба на текущий момент занята. Попытайтесь еще раз позже.</translation>
     </message>
@@ -6186,16 +6206,16 @@ Participants with relevant permissions also may save and share the meeting trans
         <translation>Не беспокоить</translation>
     </message>
     <message>
+        <source>Canvas doc</source>
+        <translation>Документ Canvas</translation>
+    </message>
+    <message>
         <source>Turn off</source>
         <translation>Выключить</translation>
     </message>
     <message>
         <source>Unable to connect</source>
         <translation>Невозможно подключиться</translation>
-    </message>
-    <message>
-        <source>New task</source>
-        <translation>Новая задача</translation>
     </message>
     <message>
         <source>Unable to join the meeting</source>
@@ -6248,10 +6268,6 @@ Participants with relevant permissions also may save and share the meeting trans
     <message>
         <source>Switch languages</source>
         <translation>Переключить языки</translation>
-    </message>
-    <message>
-        <source>Schedule event</source>
-        <translation>Запланировать мероприятие</translation>
     </message>
     <message>
         <source>Please contact your host if you have any questions.</source>
@@ -9342,6 +9358,10 @@ By joining this meeting, you consent to your personal data related to this meeti
         <translation>Zoom Workplace</translation>
     </message>
     <message>
+        <source>Avatars are unavailable while deepfake detection is enabled.</source>
+        <translation>Аватары несовместимы с функцией обнаружения дипфейков.</translation>
+    </message>
+    <message>
         <source>Pause billable hours</source>
         <translation>Приостановить отслеживание оплачиваемого времени</translation>
     </message>
@@ -10310,10 +10330,6 @@ By joining this meeting, you consent to your personal data related to this meeti
     <message>
         <source>By switching this call to end-to-end encryption, the recording will stop and you will not be able to resume the recording. Are you sure you want to continue?</source>
         <translation>При включении сквозного шифрования для этого вызова запись будет остановлена, и вы не сможете ее возобновить. Продолжить?</translation>
-    </message>
-    <message>
-        <source>We have detected that the selected transcription language does not match your speech. Please confirm the language you are using</source>
-        <translation>Мы обнаружили, что выбранный язык расшифровки не соответствует языку, на котором вы говорите. Подтвердите используемый язык</translation>
     </message>
     <message>
         <source>Your message has invalid recipient(s), please check the number. Error code: %1</source>
@@ -16520,10 +16536,6 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Новый</translation>
     </message>
     <message>
-        <source>Maybe later</source>
-        <translation>Возможно, позже</translation>
-    </message>
-    <message>
         <source>Audio and video are coming through your other devices. To join with audio and video tap on A/V Settings</source>
         <translation>Звук и видео передаются через другие устройства. Чтобы присоединиться с видео- или звукового устройства, нажмите «Настройки звука/видео»</translation>
     </message>
@@ -17061,6 +17073,10 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Audio settings...</source>
         <translation>Настройки звука...</translation>
+    </message>
+    <message>
+        <source>Avatars are unavailable while deepfake detection is enabled.</source>
+        <translation>Аватары несовместимы с функцией обнаружения дипфейков.</translation>
     </message>
     <message>
         <source>Polls/quizzes</source>
@@ -17826,6 +17842,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Попросить&#xa0;вкл</translation>
     </message>
     <message>
+        <source>Avatars are unavailable while deepfake detection is enabled.</source>
+        <translation>Аватары несовместимы с функцией обнаружения дипфейков.</translation>
+    </message>
+    <message>
         <source>Unmute my audio</source>
         <translation>Включить мой звук</translation>
     </message>
@@ -18513,6 +18533,41 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Same as system</source>
         <translation>Как в системе</translation>
+    </message>
+</context>
+<context>
+    <name>SidebarTabHelper</name>
+    <message>
+        <source>VIP</source>
+        <translation>VIP</translation>
+    </message>
+    <message>
+        <source>Sent</source>
+        <translation>Отправлено</translation>
+    </message>
+    <message>
+        <source>Drafts and sent</source>
+        <translation>Черновики и отправленные</translation>
+    </message>
+    <message>
+        <source>Reminders</source>
+        <translation>Напоминания</translation>
+    </message>
+    <message>
+        <source>Drafts</source>
+        <translation>Черновики</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Закладки</translation>
+    </message>
+    <message>
+        <source>Mentions</source>
+        <translation>Упоминания</translation>
+    </message>
+    <message>
+        <source>External</source>
+        <translation>Внешние</translation>
     </message>
 </context>
 <context>
@@ -23645,10 +23700,6 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Пользователь %1 запрашивает включение расшифровки в реальном времени для конференции</translation>
     </message>
     <message>
-        <source>Set up manual captioner</source>
-        <translation>Запустить ручной регистратор субтитров</translation>
-    </message>
-    <message>
         <source>Simulive language:</source>
         <translation>Язык предварительной записи:</translation>
     </message>
@@ -23665,6 +23716,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Закрыть полную расшифровку</translation>
     </message>
     <message>
+        <source>A participant has requested captions and translation to be enabled for this meeting</source>
+        <translation>Один из участников попросил включить субтитры и перевод для этой конференции</translation>
+    </message>
+    <message>
         <source>Show subtitle</source>
         <translation>Показать субтитры</translation>
     </message>
@@ -23677,20 +23732,16 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Запросить субтитры</translation>
     </message>
     <message>
-        <source>Host caption control settings</source>
-        <translation>Настройки управления субтитрами организатора</translation>
-    </message>
-    <message>
         <source>[%1 &gt; %2 translation not supported]</source>
         <translation>[%1 &gt; %2 функция перевода не поддерживается]</translation>
     </message>
     <message>
-        <source>Pop out overlay</source>
-        <translation>Всплывающее окно поверх</translation>
-    </message>
-    <message>
         <source>Caption language:</source>
         <translation>Язык субтитров:</translation>
+    </message>
+    <message>
+        <source>Enable</source>
+        <translation>Включить</translation>
     </message>
     <message>
         <source>Hide subtitle</source>
@@ -23701,8 +23752,8 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Скрыть субтитры</translation>
     </message>
     <message>
-        <source>Caption settings</source>
-        <translation>Настройки субтитров</translation>
+        <source>Pop out</source>
+        <translation>Всплывающее окно</translation>
     </message>
     <message>
         <source>Captions</source>
@@ -23733,12 +23784,12 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Перевод</translation>
     </message>
     <message>
-        <source>Closed caption</source>
-        <translation>Субтитры по требованию</translation>
+        <source>Decline</source>
+        <translation>Отклонить</translation>
     </message>
     <message>
-        <source>Host controls</source>
-        <translation>Элементы управления для организатора</translation>
+        <source>Closed caption</source>
+        <translation>Субтитры по требованию</translation>
     </message>
     <message>
         <source>English</source>
@@ -23757,8 +23808,8 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Ручные субтитры</translation>
     </message>
     <message>
-        <source>Captions and translation</source>
-        <translation>Субтитры и перевод</translation>
+        <source>A participant has requested captions for this meeting</source>
+        <translation>Один из участников попросил включить субтитры для этой конференции</translation>
     </message>
     <message>
         <source>Closed caption - broadcasting</source>
@@ -23767,6 +23818,10 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Show captions window</source>
         <translation>Показать окно субтитров</translation>
+    </message>
+    <message>
+        <source>A participant has requested captions to be enabled for this webinar</source>
+        <translation>Один из участников попросил включить субтитры для этого вебинара</translation>
     </message>
     <message>
         <source>Hide captions window</source>
@@ -26181,28 +26236,8 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Отмена</translation>
     </message>
     <message>
-        <source>Enable</source>
-        <translation>Включить</translation>
-    </message>
-    <message>
-        <source>Don&apos;t ask me again</source>
-        <translation>Не спрашивать меня больше</translation>
-    </message>
-    <message>
-        <source>Decline</source>
-        <translation>Отклонить</translation>
-    </message>
-    <message>
         <source>Caption language</source>
         <translation>Язык субтитров</translation>
-    </message>
-    <message>
-        <source>A participant has requested captions for this meeting</source>
-        <translation>Один из участников попросил включить субтитры для этой конференции</translation>
-    </message>
-    <message>
-        <source>My speaking language</source>
-        <translation>Мой язык беседы</translation>
     </message>
     <message>
         <source>Are you sure you want to change the caption language?</source>
@@ -26216,28 +26251,24 @@ Fill - The image will cover the entire background of the %1.</source>
         <translation>Сохранить</translation>
     </message>
     <message>
-        <source>Captions will appear in this language for everyone.</source>
-        <translation>Субтитры будут отображаться на этом языке для всех.</translation>
-    </message>
-    <message>
         <source>Cancel</source>
         <translation>Отмена</translation>
+    </message>
+    <message>
+        <source>Don&apos;t ask me again</source>
+        <translation>Не спрашивать меня больше</translation>
+    </message>
+    <message>
+        <source>By selecting, we will save and not ask for your caption language again for translation. You can change this language anytime in the captions menu.</source>
+        <translation>Мы сохраним сделанный вами выбор и больше не будем спрашивать язык субтитров для перевода. Вы можете изменить этот язык в любой момент в меню «Субтитры».</translation>
     </message>
     <message>
         <source>My caption language</source>
         <translation>Мой язык субтитров</translation>
     </message>
     <message>
-        <source>Enable translation</source>
-        <translation>Включить перевод</translation>
-    </message>
-    <message>
-        <source>Caption language</source>
-        <translation>Язык субтитров</translation>
-    </message>
-    <message>
-        <source>My speaking language</source>
-        <translation>Мой язык беседы</translation>
+        <source>You have enabled translation. Set the language you will read captions in for this meeting.</source>
+        <translation>Вы включили перевод. Настройте язык, на котором субтитры будут показаны на конференции.</translation>
     </message>
 </context>
 <context>
@@ -27000,37 +27031,6 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Auto Receptionist</source>
         <translation>Автосекретарь</translation>
-    </message>
-</context>
-<context>
-    <name>SidebarTabHelper</name>
-    <message>
-        <source>Sent</source>
-        <translation>Отправлено</translation>
-    </message>
-    <message>
-        <source>Drafts and sent</source>
-        <translation>Черновики и отправленные</translation>
-    </message>
-    <message>
-        <source>Reminders</source>
-        <translation>Напоминания</translation>
-    </message>
-    <message>
-        <source>Drafts</source>
-        <translation>Черновики</translation>
-    </message>
-    <message>
-        <source>Bookmarks</source>
-        <translation>Закладки</translation>
-    </message>
-    <message>
-        <source>Mentions</source>
-        <translation>Упоминания</translation>
-    </message>
-    <message>
-        <source>External</source>
-        <translation>Внешние</translation>
     </message>
 </context>
 <context>
@@ -29938,13 +29938,6 @@ Fill - The image will cover the entire background of the %1.</source>
     </message>
 </context>
 <context>
-    <name>TranslationUpSellNoti</name>
-    <message>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-</context>
-<context>
     <name>UpdateAccountAboutSummaryNoti</name>
     <message>
         <source>Close</source>
@@ -30872,6 +30865,17 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>In progress</source>
         <translation>Выполняется</translation>
+    </message>
+</context>
+<context>
+    <name>PhonecallingStatus</name>
+    <message>
+        <source>Paste</source>
+        <translation>Вставить</translation>
+    </message>
+    <message>
+        <source>Enter your selection</source>
+        <translation>Введите ваш выбор</translation>
     </message>
 </context>
 <context>
@@ -34788,13 +34792,6 @@ Fill - The image will cover the entire background of the %1.</source>
     </message>
 </context>
 <context>
-    <name>PhonecallingStatus</name>
-    <message>
-        <source>Enter your selection</source>
-        <translation>Введите ваш выбор</translation>
-    </message>
-</context>
-<context>
     <name>MeetingWindow</name>
     <message>
         <source>All picture files</source>
@@ -34985,21 +34982,6 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Recording…</source>
         <translation>Запись...</translation>
-    </message>
-</context>
-<context>
-    <name>HostEnableRequestCaptionsWindow</name>
-    <message>
-        <source>A participant has requested captions and translation to be enabled for this meeting</source>
-        <translation>Один из участников попросил включить субтитры и перевод для этой конференции</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation>Включить</translation>
-    </message>
-    <message>
-        <source>Decline</source>
-        <translation>Отклонить</translation>
     </message>
 </context>
 <context>
@@ -37397,49 +37379,6 @@ Fill - The image will cover the entire background of the %1.</source>
     </message>
 </context>
 <context>
-    <name>HostCaptionControlSettingsWnd</name>
-    <message>
-        <source>Host caption control settings</source>
-        <translation>Настройки управления субтитрами организатора</translation>
-    </message>
-    <message>
-        <source>Lock speaking language for this meeting</source>
-        <translation>Зафиксировать язык общения в конференции</translation>
-    </message>
-    <message>
-        <source>When this setting is disabled, nobody can use closed captioning in the meeting.</source>
-        <translation>Если этот параметр отключен, никто не сможет использовать субтитры по требованию в конференции.</translation>
-    </message>
-    <message>
-        <source>Speaking language</source>
-        <translation>Язык общения</translation>
-    </message>
-    <message>
-        <source>Allow closed captioning for this meeting</source>
-        <translation>Включить субтитры по требованию для этой конференции</translation>
-    </message>
-    <message>
-        <source>Lock caption language for this meeting</source>
-        <translation>Зафиксировать язык субтитров для этой конференции</translation>
-    </message>
-    <message>
-        <source>When this setting is enabled, only the host can change the speaking language in the meeting.</source>
-        <translation>Если включена эта настройка, менять язык общения в конференции может только администратор.</translation>
-    </message>
-    <message>
-        <source>Captions will appear in this language for everyone</source>
-        <translation>Субтитры будут отображаться на этом языке для всех</translation>
-    </message>
-    <message>
-        <source>When this setting is enabled, only the host can change the caption language in the meeting.</source>
-        <translation>Если этот параметр включен, только организатор может менять язык субтитров в конференции.</translation>
-    </message>
-    <message>
-        <source>Caption language</source>
-        <translation>Язык субтитров</translation>
-    </message>
-</context>
-<context>
     <name>FullTranscriptPanel</name>
     <message>
         <source>Transcript saved</source>
@@ -38231,6 +38170,10 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Cancel</source>
         <translation>Отмена</translation>
+    </message>
+    <message>
+        <source>(optional)</source>
+        <translation>(необязательно)</translation>
     </message>
 </context>
 <context>
@@ -39122,13 +39065,6 @@ Fill - The image will cover the entire background of the %1.</source>
     </message>
 </context>
 <context>
-    <name>PhoneWebviewSwitchBar</name>
-    <message>
-        <source>Try new experience</source>
-        <translation>Работа на новом уровне</translation>
-    </message>
-</context>
-<context>
     <name>JoinThirdParty</name>
     <message>
         <source>Follow the instructions below to join audio.</source>
@@ -39425,6 +39361,13 @@ Fill - The image will cover the entire background of the %1.</source>
     </message>
 </context>
 <context>
+    <name>CCMeetingLanguageChangeNotification</name>
+    <message>
+        <source>The host has changed the meeting language to %1</source>
+        <translation>Организатор изменил язык конференции на %1</translation>
+    </message>
+</context>
+<context>
     <name>PhoneChatmailDeletedMsg</name>
     <message>
         <source>More call options, collapsed</source>
@@ -39606,6 +39549,13 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>Allow alternative hosts to add or edit polls</source>
         <translation>Разрешить альтернативным организаторам добавлять или изменять опросы</translation>
+    </message>
+</context>
+<context>
+    <name>PhoneWebviewSwitchBar</name>
+    <message>
+        <source>Try it now</source>
+        <translation>Попробовать сейчас</translation>
     </message>
 </context>
 <context>
@@ -40552,13 +40502,6 @@ Fill - The image will cover the entire background of the %1.</source>
     </message>
 </context>
 <context>
-    <name>TranslationFreeTrialMenuItem</name>
-    <message>
-        <source>Translation</source>
-        <translation>Перевод</translation>
-    </message>
-</context>
-<context>
     <name>ReclaimHostNotification</name>
     <message>
         <source>Reclaim host</source>
@@ -41415,13 +41358,6 @@ Fill - The image will cover the entire background of the %1.</source>
     <message>
         <source>View all</source>
         <translation>Посмотреть все</translation>
-    </message>
-</context>
-<context>
-    <name>CcRequestsent</name>
-    <message>
-        <source>Request sent</source>
-        <translation>Запрос отправлен</translation>
     </message>
 </context>
 </TS>

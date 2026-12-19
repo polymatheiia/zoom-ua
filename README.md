@@ -4,7 +4,7 @@
 
 Цей репозиторій містить неофіційний переклад інтерфейсу **Zoom** українською мовою (uk\_UA).
 
-**Актуально для версії:** Zoom 7.1.0 (3715)
+**Актуально для версії:** Zoom 7.1.5 (4332)
 
 ---
 ## Присвята
@@ -14,7 +14,7 @@
 
 ## Як це працює
 
-Zoom не має вбудованої підтримки украïнської мови у своєму клієнті для Linux, macOS і Windows — тому переклад реалізовано через заміну файлу російського перекладу (`ru.qm`) українським текстом. Після встановлення вам потрібно обрати в налаштуваннях Zoom мову **русский** — саме тоді інтерфейс відображатиметься **українською**.
+Zoom не має вбудованої підтримки української мови у своєму десктопному клієнті — тому переклад реалізовано через заміну файлу російського перекладу (`ru.qm`) українським текстом. Такий файл використовують клієнти для **Windows** і **Linux** (клієнт для macOS зберігає переклади в іншому форматі — див. нижче). Після встановлення вам потрібно обрати в налаштуваннях Zoom мову **русский** — саме тоді інтерфейс відображатиметься **українською**.
 
 **Частина інтерфейсу залишається англійською або російською** — це рядки, що формуються на серверах Zoom і не входять до локального файлу перекладу (наприклад, деякі системні сповіщення, вміст, що генерується AI, та окремі елементи веб-інтерфейсу).
 
@@ -26,11 +26,19 @@ Zoom не має вбудованої підтримки украïнської 
 
 ### Windows
 
-Завантажте і запустіть **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/raw/main/zoom-ua-installer.exe)** — він автоматично знайде Zoom і встановить переклад. Після запуску перезапустіть Zoom.
+Завантажте і запустіть **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/releases/latest/download/zoom-ua-installer.exe)** — він автоматично знайде Zoom і встановить переклад. Після запуску перезапустіть Zoom.
 
-Якщо exe не спрацював, можна скористатися PowerShell-скриптом (для досвідчених користувачів):
+> 🔒 Усі файли в [релізах](https://github.com/polymatheiia/zoom-ua/releases) збираються з вихідного коду цього репозиторію автоматично через GitHub Actions; до кожного релізу додаються контрольні суми SHA-256.
+
+> 💡 Windows може показати попередження SmartScreen («Система Windows захистила ваш комп'ютер»), бо інсталятор не має цифрового підпису. Натисніть **Докладніше** → **Виконати попри все**.
+
+> 💡 Якщо Zoom встановлено для всіх користувачів (у `Program Files`), запустіть інсталятор від імені адміністратора (правою кнопкою → **Запустити від імені адміністратора**).
+
+Якщо exe не спрацював, можна скористатися PowerShell-скриптом (для досвідчених користувачів). Спершу клонуйте репозиторій (або завантажте `ru.qm` та `install.ps1` в одну теку), потім:
 
 ```powershell
+git clone https://github.com/polymatheiia/zoom-ua.git
+cd zoom-ua
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
 
@@ -41,7 +49,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 **Одна команда через curl:**
 
 ```bash
-sudo curl -fsSL https://raw.githubusercontent.com/polymatheiia/zoom-ua/main/ru.qm \
+sudo curl -fsSL https://github.com/polymatheiia/zoom-ua/releases/latest/download/ru.qm \
     -o /opt/zoom/translations/ru.qm
 ```
 
@@ -55,17 +63,13 @@ cd zoom-ua
 bash install.sh
 ```
 
+> 💡 Інструкції розраховані на офіційний пакет Zoom (deb/rpm/tar), встановлений у `/opt/zoom`. Версії з Flatpak або Snap зберігають файли в інших місцях і не підтримуються.
+
 ---
 
 ### macOS
 
-```bash
-git clone https://github.com/polymatheiia/zoom-ua.git
-cd zoom-ua
-bash install.sh
-```
-
-> ⚠️ **macOS:** якщо скрипт повідомляє про помилку, він автоматично виведе список `.qm`-файлів, знайдених у директоріях Zoom. Надішліть цей список на **github@grabovska.com** або відкрийте [issue](https://github.com/polymatheiia/zoom-ua/issues) — де саме macOS-версія Zoom зберігає файли перекладу, ще уточнюється.
+> ❌ **macOS наразі не підтримується.** Клієнт Zoom для macOS взагалі не містить файлів перекладу `.qm` — його інтерфейсні рядки зберігаються у нативних ресурсах macOS (файли `Localizable.strings` у теках `*.lproj`, розкиданих по ~30 компонентах усередині `zoom.us.app`). Заміна цих файлів порушила б цифровий підпис застосунку, через що macOS може заблокувати запуск Zoom або відкликати доступ до камери й мікрофона. Якщо ви знаєте безпечний спосіб це обійти — відкрийте [issue](https://github.com/polymatheiia/zoom-ua/issues).
 
 ---
 
@@ -75,11 +79,6 @@ bash install.sh
 
 **Windows:**
 1. Клацніть правою кнопкою на іконці Zoom у системному треї (правий нижній кут екрана)
-2. Наведіть на **Switch Languages**
-3. Оберіть **русский** — Zoom перезапуститься українською
-
-**macOS:**
-1. Клацніть правою кнопкою (або option+клік) на іконці Zoom у Dock
 2. Наведіть на **Switch Languages**
 3. Оберіть **русский** — Zoom перезапуститься українською
 
@@ -124,13 +123,13 @@ npm run dist     # збірка: AppImage (Linux), NSIS (Windows), dmg (macOS, �
 
 This repository contains an **unofficial Ukrainian (uk\_UA) translation** of the Zoom desktop client interface.
 
-**Tested with:** Zoom 7.1.0 (3715)
+**Tested with:** Zoom 7.1.5 (4332)
 
 ---
 
 ## How it works
 
-Zoom does not have built-in Ukrainian language support in its desktop client. The translation works by **replacing the russian translation file** (`ru.qm`) with Ukrainian text. After installation, set Zoom's display language to **Русский** — the interface will then appear in Ukrainian.
+Zoom does not have built-in Ukrainian language support in its desktop client. The translation works by **replacing the russian translation file** (`ru.qm`) with Ukrainian text. This file is used by the **Windows** and **Linux** clients (the macOS client stores translations in a different format — see below). After installation, set Zoom's display language to **Русский** — the interface will then appear in Ukrainian.
 
 **Some parts of the interface remain in English** — these are strings generated server-side by Zoom and not included in the local translation file (certain system notifications, AI-generated content, and some web-based UI elements).
 
@@ -142,11 +141,19 @@ Zoom does not have built-in Ukrainian language support in its desktop client. Th
 
 ### Windows
 
-Download and run **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/raw/main/zoom-ua-installer.exe)** — it will automatically find Zoom and install the translation. Restart Zoom afterwards.
+Download and run **[zoom-ua-installer.exe](https://github.com/polymatheiia/zoom-ua/releases/latest/download/zoom-ua-installer.exe)** — it will automatically find Zoom and install the translation. Restart Zoom afterwards.
 
-If the exe doesn't work, use the PowerShell script (for advanced users):
+> 🔒 All files in [releases](https://github.com/polymatheiia/zoom-ua/releases) are built from this repository's source automatically by GitHub Actions; SHA-256 checksums are attached to every release.
+
+> 💡 Windows may show a SmartScreen warning ("Windows protected your PC") because the installer is not code-signed. Click **More info** → **Run anyway**.
+
+> 💡 If Zoom is installed for all users (in `Program Files`), run the installer as administrator (right-click → **Run as administrator**).
+
+If the exe doesn't work, use the PowerShell script (for advanced users). First clone the repository (or download `ru.qm` and `install.ps1` into the same folder), then:
 
 ```powershell
+git clone https://github.com/polymatheiia/zoom-ua.git
+cd zoom-ua
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
 
@@ -157,7 +164,7 @@ powershell -ExecutionPolicy Bypass -File install.ps1
 **One-liner with curl:**
 
 ```bash
-sudo curl -fsSL https://raw.githubusercontent.com/polymatheiia/zoom-ua/main/ru.qm \
+sudo curl -fsSL https://github.com/polymatheiia/zoom-ua/releases/latest/download/ru.qm \
     -o /opt/zoom/translations/ru.qm
 ```
 
@@ -171,17 +178,13 @@ cd zoom-ua
 bash install.sh
 ```
 
+> 💡 These instructions target the official Zoom package (deb/rpm/tar) installed in `/opt/zoom`. Flatpak and Snap installations keep their files elsewhere and are not supported.
+
 ---
 
 ### macOS
 
-```bash
-git clone https://github.com/polymatheiia/zoom-ua.git
-cd zoom-ua
-bash install.sh
-```
-
-> ⚠️ **macOS:** if the script reports an error, it will automatically list all `.qm` files found in Zoom's directories. Please share that output at **github@grabovska.com** or open an [issue](https://github.com/polymatheiia/zoom-ua/issues) — the exact location of translation files in the macOS Zoom client is still being determined.
+> ❌ **macOS is currently not supported.** The macOS Zoom client contains no `.qm` translation files at all — its UI strings are stored as native macOS resources (`Localizable.strings` files in `*.lproj` folders scattered across ~30 components inside `zoom.us.app`). Replacing those files would break the app's code signature, which may prevent Zoom from launching or revoke its camera and microphone permissions. If you know a safe way around this, please open an [issue](https://github.com/polymatheiia/zoom-ua/issues).
 
 ---
 
@@ -191,11 +194,6 @@ Restart Zoom, then switch the display language:
 
 **Windows:**
 1. Right-click the Zoom icon in the system tray (bottom-right corner)
-2. Hover over **Switch Languages**
-3. Select **русский** — Zoom will restart in Ukrainian
-
-**macOS:**
-1. Right-click (or option-click) the Zoom icon in the Dock
 2. Hover over **Switch Languages**
 3. Select **русский** — Zoom will restart in Ukrainian
 
@@ -237,5 +235,5 @@ The original UI strings are the property of Zoom Video Communications, Inc. I ma
 
 ## License
 
-Installer and scripts: [MIT](https://opensource.org/licenses/MIT)  
+Installer and scripts: [MIT](LICENSE)  
 Original Zoom UI strings © Zoom Video Communications, Inc. All rights reserved.
