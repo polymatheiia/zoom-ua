@@ -4,7 +4,7 @@
 
 Цей репозиторій містить неофіційний переклад інтерфейсу **Zoom** українською мовою (uk\_UA).
 
-**Актуально для версії:** Zoom 7.1.5 (4332)
+**Актуально для версії:** Zoom 7.2.5 (6661)
 
 ---
 ## Присвята
@@ -123,7 +123,7 @@ npm run dist     # збірка: AppImage (Linux), NSIS (Windows), dmg (macOS, �
 
 This repository contains an **unofficial Ukrainian (uk\_UA) translation** of the Zoom desktop client interface.
 
-**Tested with:** Zoom 7.1.5 (4332)
+**Tested with:** Zoom 7.2.5 (6661)
 
 ---
 

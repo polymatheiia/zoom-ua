@@ -3561,7 +3561,7 @@
         </message>
         <message>
             <source>Start time </source>
-            <translation>Час початку</translation>
+            <translation>Час початку </translation>
         </message>
         <message>
             <source>Choose how your personal device connects to a Zoom Room when meetings start and end.</source>
@@ -4719,7 +4719,7 @@
             <source>These changes will be in effect until you change them back.
 
 </source>
-            <translation>Ці зміни будуть діяти до тих пір, поки ви їх не скасуєте.
+            <translation>Ці зміни діятимуть, доки ви їх не повернете назад.
 
 </translation>
         </message>
@@ -8688,6 +8688,62 @@ Participants with relevant permissions also may save and share the meeting trans
         <message>
             <source>When enabled, all signed-in participants (internal and external) can share Canvas docs, slides, spreadsheets and paper during this meeting.</source>
             <translation>Якщо увімкнено, усі авторизовані учасники (внутрішні та зовнішні) зможуть ділитися документами Canvas, слайдами, електронними таблицями та паперами протягом цієї конференції.</translation>
+        </message>
+        <message>
+            <source>in</source>
+            <translation>в</translation>
+        </message>
+        <message>
+            <source>years</source>
+            <translation>р.</translation>
+        </message>
+        <message>
+            <source>Click to open in %1</source>
+            <translation>Натисніть, щоб відкрити в %1</translation>
+        </message>
+        <message>
+            <source>Meeting Info</source>
+            <translation>Відомості про конференцію</translation>
+        </message>
+        <message>
+            <source>Grants participants %s access.</source>
+            <translation>Надає учасникам доступ «%s».</translation>
+        </message>
+        <message>
+            <source>Called %1</source>
+            <translation>Дзвінок на %1</translation>
+        </message>
+        <message>
+            <source>Forward from %1</source>
+            <translation>Переадресовано від %1</translation>
+        </message>
+        <message>
+            <source>Allow panelists to browse slides freely</source>
+            <translation>Дозволити доповідачам вільно переглядати слайди</translation>
+        </message>
+        <message>
+            <source>Allow participants to browse slides freely</source>
+            <translation>Дозволити учасникам вільно переглядати слайди</translation>
+        </message>
+        <message>
+            <source>Transferred from %1</source>
+            <translation>Передано від %1</translation>
+        </message>
+        <message>
+            <source>Grants panelists %s access.</source>
+            <translation>Надає доповідачам доступ «%s».</translation>
+        </message>
+        <message>
+            <source>Ext. %1</source>
+            <translation>Доб. %1</translation>
+        </message>
+        <message>
+            <source>Conference invite by %1</source>
+            <translation>Запрошення на конференцію від %1</translation>
+        </message>
+        <message>
+            <source>Webinar Info</source>
+            <translation>Відомості про вебінар</translation>
         </message>
     </context>
     <context>
@@ -12791,6 +12847,10 @@ By joining this meeting, you consent to your personal data related to this meeti
             <source>Zoom Workplace</source>
             <translation>Zoom Workplace</translation>
         </message>
+        <message>
+            <source>Unavailable until there are participants to display</source>
+            <translation>Недоступно, доки немає учасників для відображення</translation>
+        </message>
     </context>
     <context>
         <name>InviteMgr</name>
@@ -13660,6 +13720,22 @@ By joining this meeting, you consent to your personal data related to this meeti
             <source>%1 has left the call</source>
             <translation>%1 покинув дзвінок</translation>
         </message>
+        <message>
+            <source>Manually reconnect to meeting audio</source>
+            <translation>Вручну повторно підключитися до звуку конференції</translation>
+        </message>
+        <message>
+            <source>The dial keypad is available when the audio reconnects.</source>
+            <translation>Клавіатура набору номера доступна після повторного підключення звуку.</translation>
+        </message>
+        <message>
+            <source>Automatically reconnect to meeting audio</source>
+            <translation>Автоматично повторно підключатися до звуку конференції</translation>
+        </message>
+        <message>
+            <source>The dial keypad is available before joining the meeting.</source>
+            <translation>Клавіатура набору номера доступна до приєднання до конференції.</translation>
+        </message>
     </context>
     <context>
         <name>PhoneEmergencyCallUnavaibleDialog</name>
@@ -14341,6 +14417,10 @@ By joining this meeting, you consent to your personal data related to this meeti
         <message>
             <source>View results from browser</source>
             <translation>Переглянути результати в браузері</translation>
+        </message>
+        <message>
+            <source>%1 of %2 (%3%) participated</source>
+            <translation>%1 з %2 (%3%) взяли участь</translation>
         </message>
     </context>
     <context>
@@ -16233,6 +16313,10 @@ You can delete your faceprint and reference image at any time in your profile se
             <source>Zoom Workplace</source>
             <translation>Zoom Workplace</translation>
         </message>
+        <message>
+            <source>AI sticky notes</source>
+            <translation>Нотатки-стікери AI</translation>
+        </message>
     </context>
     <context>
         <name>ZappNotSupportDlg</name>
@@ -16910,6 +16994,10 @@ You can delete your faceprint and reference image at any time in your profile se
         <message>
             <source>Hosts and panelists</source>
             <translation>Організатори та доповідачі</translation>
+        </message>
+        <message>
+            <source>Meeting group chat &amp; anyone directly</source>
+            <translation>Груповий чат конференції та будь-хто напряму</translation>
         </message>
     </context>
     <context>
@@ -17718,6 +17806,18 @@ You can delete your faceprint and reference image at any time in your profile se
             <source>GIF file size over 2 MB could not be sent</source>
             <translation>Не вдалося надіслати файл GIF розміром більше 2 МБ</translation>
         </message>
+        <message>
+            <source>%1 needs to opt in before joining this conversation. Start a one-on-one chat with them to send an opt-in request.</source>
+            <translation>Користувачу %1 потрібно надати згоду, перш ніж приєднатися до цієї розмови. Розпочніть індивідуальний чат із ним, щоб надіслати запит на згоду.</translation>
+        </message>
+        <message>
+            <source>%1 and %2 others need to opt in before joining this conversation. Start a one-on-one chat with them to send an opt-in request.</source>
+            <translation>%1 та інші (%2) мають надати згоду, перш ніж приєднатися до цієї розмови. Розпочніть індивідуальні чати з ними, щоб надіслати запити на згоду.</translation>
+        </message>
+        <message>
+            <source>%1 and %2 need to opt in before joining this conversation. Start a one-on-one chat with them to send an opt-in request.</source>
+            <translation>%1 і %2 мають надати згоду, перш ніж приєднатися до цієї розмови. Розпочніть індивідуальний чат із ними, щоб надіслати запит на згоду.</translation>
+        </message>
     </context>
     <context>
         <name>SignInMFA</name>
@@ -18166,8 +18266,8 @@ You can delete your faceprint and reference image at any time in your profile se
             <translation>Додані застосунки можуть робити все, що можуть учасники: 
  
  •  Читати історію чату
- •  Публікувати нові повідомлення та відповідати на теми
- •  Створювати та видаляти вкладки 
+ •  Публікувати нові повідомлення та відповідати в гілках
+ •  Створювати й видаляти вкладки 
 
 </translation>
         </message>
@@ -18222,7 +18322,7 @@ You can delete your faceprint and reference image at any time in your profile se
             <translation>Додані застосунки мають дозволи, подібні до дозволів учасників: 
  
  •  Читання історії чату
- •  Публікування нових повідомлень та відповіді на теми
+ •  Публікація нових повідомлень і відповіді в гілках
  •  Створення та видалення вкладок 
 
 </translation>
@@ -18378,6 +18478,14 @@ You can delete your faceprint and reference image at any time in your profile se
         <message>
             <source>%1's 1:1 direct messaging is disabled.</source>
             <translation>Обмін повідомленнями один-на-один з %1 вимкнено.</translation>
+        </message>
+        <message>
+            <source>%1 was removed because the chat owner no longer has a license</source>
+            <translation>Користувача %1 видалено, оскільки власник чату більше не має ліцензії.</translation>
+        </message>
+        <message>
+            <source>%1 was removed because the channel owner no longer has a license</source>
+            <translation>Користувача %1 видалено, оскільки власник каналу більше не має ліцензії.</translation>
         </message>
     </context>
     <context>
@@ -19634,6 +19742,10 @@ You can delete your faceprint and reference image at any time in your profile se
         <message>
             <source>Sending fax(es)...</source>
             <translation>Надсилання факсу(-ів)…</translation>
+        </message>
+        <message>
+            <source>New fax</source>
+            <translation>Новий факс</translation>
         </message>
     </context>
     <context>
@@ -21634,6 +21746,10 @@ Fill - The image will cover the entire background of the %1.</source>
             <source>Hide this chat</source>
             <translation>Приховати цей чат</translation>
         </message>
+        <message>
+            <source>View %1 email address</source>
+            <translation>Переглянути адресу електронної пошти %1</translation>
+        </message>
     </context>
     <context>
         <name>InMeetingNewFeatureHints</name>
@@ -23230,6 +23346,10 @@ Fill - The image will cover the entire background of the %1.</source>
             <source>Show self view</source>
             <translation>Показати своє зображення</translation>
         </message>
+        <message>
+            <source>Unavailable until there are participants to display</source>
+            <translation>Недоступно, доки немає учасників для відображення</translation>
+        </message>
     </context>
     <context>
         <name>CWbUIControllerImpl</name>
@@ -24035,6 +24155,14 @@ Fill - The image will cover the entire background of the %1.</source>
             <source>Link copied to clipboard</source>
             <translation>Посилання скопійовано до буфера обміну</translation>
         </message>
+        <message>
+            <source>%1 deleted this email address for this %2</source>
+            <translation>%1 видалив(-ла) адресу електронної пошти для цього %2.</translation>
+        </message>
+        <message>
+            <source>%1 created an email address for this %2</source>
+            <translation>%1 створив(-ла) адресу електронної пошти для цього %2.</translation>
+        </message>
     </context>
     <context>
         <name>ChatSessionTabHelper</name>
@@ -24281,6 +24409,10 @@ Fill - The image will cover the entire background of the %1.</source>
         <message>
             <source>Hide context</source>
             <translation>Приховати контекст</translation>
+        </message>
+        <message>
+            <source> in </source>
+            <translation> в </translation>
         </message>
     </context>
     <context>
@@ -24685,6 +24817,26 @@ Members will still be able to view it in the pin history.</source>
         <message>
             <source>Unpin for everyone</source>
             <translation>Відкріпити для всіх</translation>
+        </message>
+        <message>
+            <source>You unpinned %1</source>
+            <translation>Ви відкріпили %1</translation>
+        </message>
+        <message>
+            <source>%1 unpinned %2 you pinned</source>
+            <translation>%1 відкріпив(-ла) %2, закріплене вами.</translation>
+        </message>
+        <message>
+            <source>%1 unpinned %2</source>
+            <translation>%1 відкріпив(-ла) %2.</translation>
+        </message>
+        <message>
+            <source>You pinned %1 to this %2.</source>
+            <translation>Ви закріпили %1 у цьому %2.</translation>
+        </message>
+        <message>
+            <source>%1 pinned %2 to this %3.</source>
+            <translation>%1 закріпив(-ла) %2 у цьому %3.</translation>
         </message>
     </context>
     <context>
@@ -25358,6 +25510,10 @@ Members will still be able to view it in the pin history.</source>
         <message>
             <source>Something went wrong. Try again later.</source>
             <translation>Щось пішло не так. Спробуйте ще раз пізніше.</translation>
+        </message>
+        <message>
+            <source>Your phone number is invalid. Please use a phone number.</source>
+            <translation>Ваш номер телефону недійсний. Введіть інший номер телефону.</translation>
         </message>
     </context>
     <context>
@@ -27125,6 +27281,18 @@ Members will still be able to view it in the pin history.</source>
             <source>Call</source>
             <translation>Дзвінок</translation>
         </message>
+        <message>
+            <source>Manually reconnect to meeting audio</source>
+            <translation>Вручну повторно підключитися до звуку конференції</translation>
+        </message>
+        <message>
+            <source>Automatically reconnect to meeting audio</source>
+            <translation>Автоматично повторно підключатися до звуку конференції</translation>
+        </message>
+        <message>
+            <source>Enter a name or number...</source>
+            <translation>Введіть ім'я або номер...</translation>
+        </message>
     </context>
     <context>
         <name>PagePsiAddcall</name>
@@ -27869,6 +28037,22 @@ Members will still be able to view it in the pin history.</source>
         <message>
             <source>Emails sent to this address will no longer be posted in this %1. Emails already posted in this %2 will not be deleted.</source>
             <translation>Електронні листи, надіслані на цю адресу, більше не будуть розміщені в %1. Електронні листи, вже розміщені в %2, не будуть видалені.</translation>
+        </message>
+        <message>
+            <source>Emails sent to this address will also be posted in the %1.</source>
+            <translation>Електронні листи, надіслані на цю адресу, також публікуватимуться в %1.</translation>
+        </message>
+        <message>
+            <source>%1 email address</source>
+            <translation>Адреса електронної пошти %1</translation>
+        </message>
+        <message>
+            <source>Create a unique email address for %1</source>
+            <translation>Створіть унікальну адресу електронної пошти для %1</translation>
+        </message>
+        <message>
+            <source>Use this address to send incoming emails to this %1. For example, you can forward emails from a contact form on your website.</source>
+            <translation>Використовуйте цю адресу, щоб надсилати вхідні листи до цього %1. Наприклад, ви можете пересилати листи з контактної форми на вашому веб-сайті.</translation>
         </message>
     </context>
     <context>
@@ -31404,6 +31588,10 @@ Members will still be able to view it in the pin history.</source>
             <source>Switch from %1 to %2...</source>
             <translation>Перемикнутися з %1 на %2...</translation>
         </message>
+        <message>
+            <source>The host is inviting you to  %1. </source>
+            <translation>Організатор запрошує вас до %1. </translation>
+        </message>
     </context>
     <context>
         <name>NewBORoomItemDelegate</name>
@@ -32972,6 +33160,14 @@ Members will still be able to view it in the pin history.</source>
         <message>
             <source>%d Calls on Hold</source>
             <translation>%d дзвінків на утриманні</translation>
+        </message>
+        <message>
+            <source>%1 Calls on Hold</source>
+            <translation>%1 дзвінків на утриманні</translation>
+        </message>
+        <message>
+            <source>%1 is on hold</source>
+            <translation>%1 на утриманні</translation>
         </message>
     </context>
     <context>
@@ -36420,6 +36616,10 @@ fingerprint, or PIN</source>
         <message>
             <source>Select sharing sound mode</source>
             <translation>Виберіть режим демонстрації звуку</translation>
+        </message>
+        <message>
+            <source>Share options</source>
+            <translation>Параметри демонстрації</translation>
         </message>
     </context>
     <context>
@@ -43475,6 +43675,18 @@ fingerprint, or PIN</source>
             <source>Message recipient is %1.</source>
             <translation>Одержувачем повідомлення є %1.</translation>
         </message>
+        <message>
+            <source>WhatsApp requires an approved template to start a conversation. Your message will be sent once the recipient responds.</source>
+            <translation>Для початку розмови в WhatsApp потрібен схвалений шаблон. Ваше повідомлення буде надіслано, щойно одержувач відповість.</translation>
+        </message>
+        <message>
+            <source>View template</source>
+            <translation>Переглянути шаблон</translation>
+        </message>
+        <message>
+            <source>%1 and %2 others can't receive group SMS messages due to admin settings.</source>
+            <translation>%1 та ще %2 абонентів не можуть отримувати групові SMS-повідомлення через налаштування адміністратора.</translation>
+        </message>
     </context>
     <context>
         <name>ChatArchiveHelper</name>
@@ -45031,6 +45243,10 @@ fingerprint, or PIN</source>
         <message>
             <source>Start meeting summary</source>
             <translation>Розпочати підсумок конференції</translation>
+        </message>
+        <message>
+            <source>Meeting Info</source>
+            <translation>Відомості про конференцію</translation>
         </message>
     </context>
     <context>
@@ -48234,6 +48450,10 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <message>
             <source>Sending…</source>
             <translation>Надсилання…</translation>
+        </message>
+        <message>
+            <source>Click to open in %1</source>
+            <translation>Натисніть, щоб відкрити в %1</translation>
         </message>
     </context>
     <context>
@@ -51936,6 +52156,10 @@ with apps and others.</source>
             <source>Settings</source>
             <translation>Налаштування</translation>
         </message>
+        <message>
+            <source>You have already blocked %1 and cannot send or receive messages from that person. You can unblock %1 from %2</source>
+            <translation>Ви вже заблокували %1 і не можете надсилати повідомлення цій особі або отримувати від неї повідомлення. Ви можете розблокувати %1 у розділі %2</translation>
+        </message>
     </context>
     <context>
         <name>SignInAccountItemDelegate</name>
@@ -53267,6 +53491,10 @@ with apps and others.</source>
             <source>for Revenue Accelerator</source>
             <translation>для Revenue Accelerator</translation>
         </message>
+        <message>
+            <source>is calling...</source>
+            <translation>дзвонить...</translation>
+        </message>
     </context>
     <context>
         <name>PhoneIncomingWindow</name>
@@ -53779,6 +54007,82 @@ with apps and others.</source>
         <message>
             <source>Zoom Workplace</source>
             <translation>Zoom Workplace</translation>
+        </message>
+    </context>
+    <context>
+        <name>PhoneHybridCallingStatus</name>
+        <message>
+            <source>Paste</source>
+            <translation>Вставити</translation>
+        </message>
+        <message>
+            <source>Learn more about keypad</source>
+            <translation>Докладніше про клавіатуру</translation>
+        </message>
+        <message>
+            <source>Enter your selection</source>
+            <translation>Введіть ваш вибір</translation>
+        </message>
+        <message>
+            <source>To ensure your privacy keypad entries are hidden and muted.</source>
+            <translation>Для захисту вашої приватності введення з клавіатури приховано і вимкнено звук.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AIEAButton</name>
+        <message>
+            <source>AI Sales Assist</source>
+            <translation>AI-помічник для відділу продажів</translation>
+        </message>
+    </context>
+    <context>
+        <name>AIEAPanel</name>
+        <message>
+            <source>AI Sales Assist</source>
+            <translation>AI-помічник для відділу продажів</translation>
+        </message>
+        <message>
+            <source>Use AI-powered deal guidance during your conversations with customers.</source>
+            <translation>Використовуйте рекомендації щодо угод на основі AI під час розмов із клієнтами.</translation>
+        </message>
+        <message>
+            <source>Turn on Sales Assist</source>
+            <translation>Увімкнути AI-помічника для продажів</translation>
+        </message>
+    </context>
+    <context>
+        <name>PhoneAIEAPopoutWindow</name>
+        <message>
+            <source>AI Sales Assist</source>
+            <translation>AI-помічник для відділу продажів</translation>
+        </message>
+    </context>
+    <context>
+        <name>MeetingAssetsWndMgr</name>
+        <message>
+            <source>Don't show this again</source>
+            <translation>Не показувати це вдруге</translation>
+        </message>
+    </context>
+    <context>
+        <name>PhoneHybridKeyBoardLayout</name>
+        <message>
+            <source>Keypad, click arrow key to navigate the keypad</source>
+            <translation>Клавіатура, натисніть клавішу зі стрілкою для навігації по клавіатурі</translation>
+        </message>
+    </context>
+    <context>
+        <name>PhoneAudioController</name>
+        <message>
+            <source>You are muted. Press %1 to unmute your microphone.</source>
+            <translation>Звук вимкнено. Натисніть %1, щоб увімкнути мікрофон</translation>
+        </message>
+    </context>
+    <context>
+        <name>MMRUpgradeNoti</name>
+        <message>
+            <source>Zoom cloud service will upgrade shortly. You will disconnect and rejoin in: %1 seconds</source>
+            <translation>Хмарна служба Zoom незабаром буде оновлена. Ви відключитеся та знову приєднаєтеся через: %1 с</translation>
         </message>
     </context>
 </TS>
