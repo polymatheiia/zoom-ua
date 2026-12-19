@@ -11,14 +11,29 @@ case "$OSTYPE" in
             echo "Error: ru.qm not found. Run this script from the repository root."
             exit 1
         fi
-        if [[ ! -d /opt/zoom/translations ]]; then
-            echo "Error: /opt/zoom/translations not found. Is Zoom installed?"
-            echo "Note: Flatpak and Snap installations are not supported by this script."
+        # Native package, then Flatpak (system, then per-user). Flatpak's
+        # `active` symlink points at the current commit-hash deployment.
+        # Install into every copy found (native and Flatpak can coexist).
+        FOUND=()
+        for cand in \
+            /opt/zoom/translations/ru.qm \
+            /var/lib/flatpak/app/us.zoom.Zoom/x86_64/stable/active/files/extra/zoom/translations/ru.qm \
+            "$HOME"/.local/share/flatpak/app/us.zoom.Zoom/x86_64/stable/active/files/extra/zoom/translations/ru.qm; do
+            [[ -f "$cand" ]] && FOUND+=("$cand")
+        done
+        if [[ ${#FOUND[@]} -eq 0 ]]; then
+            echo "Error: Could not find ru.qm (checked /opt/zoom and Flatpak us.zoom.Zoom)."
             exit 1
         fi
-        DEST="/opt/zoom/translations/ru.qm"
-        echo "Installing to $DEST (sudo required)..."
-        sudo cp ru.qm "$DEST"
+        for DEST in "${FOUND[@]}"; do
+            if [[ -w "$DEST" ]]; then
+                echo "Installing to $DEST..."
+                cp ru.qm "$DEST"
+            else
+                echo "Installing to $DEST (sudo required)..."
+                sudo cp ru.qm "$DEST"
+            fi
+        done
         echo "Done. Restart Zoom, then right-click its tray icon → Switch Languages → Русский"
         ;;
     darwin*)

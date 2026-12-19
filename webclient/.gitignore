@@ -1,0 +1,5 @@
+node_modules/
+dist/
+tools/.uk_progress.json
+tools/translate.log
+data/src/
