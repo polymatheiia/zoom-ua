@@ -53,6 +53,8 @@ sudo curl -fsSL https://github.com/polymatheiia/zoom-ua/releases/latest/download
     -o /opt/zoom/translations/ru.qm
 ```
 
+**Flatpak:** скрипт `install.sh` знаходить файл автоматично. Вручну шлях має вигляд `/var/lib/flatpak/app/us.zoom.Zoom/x86_64/stable/<хеш>/files/extra/zoom/translations/ru.qm` (для встановлення користувача — `~/.local/share/flatpak/...`). Після оновлення Flatpak-версії Zoom файл потрібно замінити знову.
+
 Або клонуйте репозиторій і запустіть скрипт:
 
 ```bash
@@ -90,6 +92,21 @@ bash install.sh
 ## Після оновлення Zoom
 
 Просто повторіть встановлення для вашої ОС — нічого більше не потрібно.
+
+---
+
+## Веб-версія (Electron-обгортка)
+
+Каталог `webclient/` містить невеликий застосунок на Electron, який відкриває веб-клієнт Zoom українською: він підміняє відповідь із російським файлом локалізації (`ru-RU.json`) об'єднаним українським. Оновлення Zoom це не ламає.
+
+```
+cd webclient
+npm install
+npm start        # запуск
+npm run dist     # збірка: AppImage (Linux), NSIS (Windows), dmg (macOS, непідписаний)
+```
+
+Збірки для Windows і macOS ще не перевірені. Рядки, яких немає у `data/uk.json`, лишаються російською; їхній список — `data/uk.todo.json`. Протокол `zoommtg:` не реєструється: посилання на конференції вставляйте у вікно застосунку.
 
 ---
 
@@ -151,6 +168,8 @@ sudo curl -fsSL https://github.com/polymatheiia/zoom-ua/releases/latest/download
     -o /opt/zoom/translations/ru.qm
 ```
 
+**Flatpak:** `install.sh` finds the file automatically. Manually, the path is `/var/lib/flatpak/app/us.zoom.Zoom/x86_64/stable/<hash>/files/extra/zoom/translations/ru.qm` (or under `~/.local/share/flatpak/...` for a per-user install). The file must be replaced again after the Flatpak Zoom updates.
+
 Or clone the repo and run the script:
 
 ```bash
@@ -188,6 +207,21 @@ Restart Zoom, then switch the display language:
 ## After a Zoom update
 
 Simply repeat the installation step for your OS — that's all.
+
+---
+
+## Web version (Electron wrapper)
+
+The `webclient/` directory holds a small Electron app that opens Zoom's web client in Ukrainian by answering its Russian locale request (`ru-RU.json`) with a merged Ukrainian file. Zoom updates do not break it.
+
+```
+cd webclient
+npm install
+npm start        # run
+npm run dist     # build: AppImage (Linux), NSIS (Windows), dmg (macOS, unsigned)
+```
+
+Windows and macOS builds are untested. Strings missing from `data/uk.json` stay in Russian; they are listed in `data/uk.todo.json`. The `zoommtg:` protocol is not registered: paste meeting links into the app window.
 
 ---
 
