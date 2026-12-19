@@ -96,6 +96,21 @@ bash install.sh
 
 ---
 
+## Веб-версія (Electron-обгортка)
+
+Каталог `webclient/` містить невеликий застосунок на Electron, який відкриває веб-клієнт Zoom українською: він підміняє відповідь із російським файлом локалізації (`ru-RU.json`) об'єднаним українським. Оновлення Zoom це не ламає.
+
+```
+cd webclient
+npm install
+npm start        # запуск
+npm run dist     # збірка: AppImage (Linux), NSIS (Windows), dmg (macOS, непідписаний)
+```
+
+Збірки для Windows і macOS ще не перевірені. Рядки, яких немає у `data/uk.json`, лишаються російською; їхній список — `data/uk.todo.json`. Протокол `zoommtg:` не реєструється: посилання на конференції вставляйте у вікно застосунку.
+
+---
+
 ## Авторство та відповідальність
 
 Переклад виконано з використанням **Claude Haiku** як допоміжного інструменту та вичитано мною вручну. Попри це, помилки можливі — я всього лиш людина, а тексту там таки багато. Якщо ви помітили неточність або маєте пропозиції, будь ласка, напишіть мені: **github@grabovska.com**
@@ -194,6 +209,21 @@ Restart Zoom, then switch the display language:
 ## After a Zoom update
 
 Simply repeat the installation step for your OS — that's all.
+
+---
+
+## Web version (Electron wrapper)
+
+The `webclient/` directory holds a small Electron app that opens Zoom's web client in Ukrainian by answering its Russian locale request (`ru-RU.json`) with a merged Ukrainian file. Zoom updates do not break it.
+
+```
+cd webclient
+npm install
+npm start        # run
+npm run dist     # build: AppImage (Linux), NSIS (Windows), dmg (macOS, unsigned)
+```
+
+Windows and macOS builds are untested. Strings missing from `data/uk.json` stay in Russian; they are listed in `data/uk.todo.json`. The `zoommtg:` protocol is not registered: paste meeting links into the app window.
 
 ---
 

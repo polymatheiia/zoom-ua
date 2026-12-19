@@ -5,10 +5,37 @@
   "type": "module",
   "scripts": {
     "test": "node --test test/",
-    "start": "electron ."
+    "start": "electron .",
+    "dist": "electron-builder"
   },
   "main": "src/main.js",
   "devDependencies": {
-    "electron": "^45.8.2"
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "description": "Zoom web client in Ukrainian",
+  "author": "zoom-ua",
+  "build": {
+    "appId": "ua.zoom.webclient",
+    "productName": "Zoom UA",
+    "files": [
+      "src/**",
+      "data/uk.json",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "linux": {
+      "target": "AppImage",
+      "category": "Network"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "mac": {
+      "target": "dmg",
+      "identity": null
+    }
   }
 }
