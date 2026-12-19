@@ -1,4 +1,4 @@
-const PLACEHOLDER = /\{\{[^}]*\}\}|\{\d+\}|%[sd]|<\/?[a-zA-Z][^>]*>/g;
+const PLACEHOLDER = /\$\{[^}]*\}|\{\{[^}]*\}\}|\{\d+\}|%[sd]|<\/?[a-zA-Z][^>]*>/g;
 
 export function placeholders(s) {
   return (s.match(PLACEHOLDER) ?? []).sort();

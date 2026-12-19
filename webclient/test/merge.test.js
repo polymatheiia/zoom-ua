@@ -35,3 +35,9 @@ test('does not mutate its input', () => {
   mergeLocale(ru, { 'a.b': 'один-uk' });
   assert.deepEqual(ru, copy);
 });
+
+test('falls back to ru when uk renames ${userName}', () => {
+  const { merged, missing } = mergeLocale({ a: 'Вы добавили ${userName}' }, { a: 'Ви додали ${name}' });
+  assert.equal(merged.a, 'Вы добавили ${userName}');
+  assert.deepEqual(missing, ['a']);
+});
