@@ -97,7 +97,7 @@
         </message>
         <message>
             <source>Voicemail prioritization will match and label new voicemails to the predefined topics you set below. These priority topics will be based on AI generated descriptions that you can edit and approve. English voicemail transcription must be enabled for this feature to work.</source>
-            <translation>Пріоритизація голосової пошти буде розпізнавати та позначати нові голосові повідомлення в відповідності до попередньо встановлених тем, які Ви задали нижче. Ці пріоритетні теми будуть засновані на описах, створених штучним інтелектом, які Ви можете редагувати та затверджувати. Для роботи цієї функції необхідно увімкнути розшифровування голосової пошти англійською мовою.</translation>
+            <translation>Пріоритизація голосової пошти буде розпізнавати та позначати нові голосові повідомлення відповідно до попередньо встановлених тем, які Ви задали нижче. Ці пріоритетні теми будуть засновані на описах, створених штучним інтелектом, які Ви можете редагувати та затверджувати. Для роботи цієї функції необхідно увімкнути розшифровування голосової пошти англійською мовою.</translation>
         </message>
         <message>
             <source>Manage voicemail prioritization</source>
@@ -159,7 +159,7 @@
         </message>
         <message>
             <source>On</source>
-            <translation>Вкл</translation>
+            <translation>Увімк</translation>
         </message>
         <message>
             <source>To</source>
@@ -167,7 +167,7 @@
         </message>
         <message>
             <source>on</source>
-            <translation>вкл</translation>
+            <translation>увімк</translation>
         </message>
         <message>
             <source>to</source>
@@ -251,7 +251,7 @@
         </message>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>On:</source>
@@ -1071,7 +1071,7 @@
         </message>
         <message>
             <source>Incoming video call</source>
-            <translation>Вхідний відеовизов</translation>
+            <translation>Вхідний відеовиклик</translation>
         </message>
         <message>
             <source>Allow panelists to comment or edit.</source>
@@ -1143,7 +1143,7 @@
         </message>
         <message>
             <source>You cannot turn on Auto-call due to admin settings.</source>
-            <translation>Ви не можете увімкнути автоматичне наговорювання через налаштування адміністратора.</translation>
+            <translation>Ви не можете увімкнути автоматичний дзвінок через налаштування адміністратора.</translation>
         </message>
         <message>
             <source>Show link preview</source>
@@ -1175,7 +1175,7 @@
         </message>
         <message>
             <source>%1 is requesting Zoom AI</source>
-            <translation>%1 запрашує Zoom AI</translation>
+            <translation>%1 запрошує Zoom AI</translation>
         </message>
         <message>
             <source>Leave meeting</source>
@@ -1443,7 +1443,7 @@
         </message>
         <message>
             <source>You are restricted from sending direct messages.</source>
-            <translation>Вам заборонено відправляти прямі повідомлення.</translation>
+            <translation>Вам заборонено надсилати прямі повідомлення.</translation>
         </message>
         <message>
             <source>Recording is ready to share.</source>
@@ -1491,7 +1491,7 @@
         </message>
         <message>
             <source>Co-host privilege granted/revoked</source>
-            <translation>Привілегія співорганізатора надана/відозвана</translation>
+            <translation>Привілегія співорганізатора надана/відкликана</translation>
         </message>
         <message>
             <source>Share AI productivity suite</source>
@@ -1599,7 +1599,7 @@
         </message>
         <message>
             <source>Your admin has blocked sending contact request to %1.</source>
-            <translation>Ваш адміністратор заблокував відправлення запиту контакту користувачу %1.</translation>
+            <translation>Ваш адміністратор заблокував надсилання запиту контакту користувачу %1.</translation>
         </message>
         <message>
             <source>Closed captioning will look like this</source>
@@ -1611,7 +1611,7 @@
         </message>
         <message>
             <source>Combine all chats into the Recents folder</source>
-            <translation>Поєднайте усі чати в папку Останні</translation>
+            <translation>Поєднайте усі чати в теку Останні</translation>
         </message>
         <message>
             <source>Message grouping</source>
@@ -1751,7 +1751,7 @@
         </message>
         <message>
             <source>Play audio chime for mute/unmute (Meetings)</source>
-            <translation>Відтворювати звуковий сигнал при вимиканні/ввімиканні мікрофона (конференції)</translation>
+            <translation>Відтворювати звуковий сигнал при вимиканні/ввімкненні мікрофона (конференції)</translation>
         </message>
         <message>
             <source>This file is invalid.</source>
@@ -2179,7 +2179,7 @@
         </message>
         <message>
             <source>Configure your desk phone device to perform call control actions from the Zoom Workplace app, including making and accepting calls.</source>
-            <translation>Налаштуйте настільний телефон для виконання операцій керування дзвінками в програмі Zoom Workplace, зокрема здійснення та прийом дзвінків.</translation>
+            <translation>Налаштуйте настільний телефон для виконання операцій керування дзвінками в програмі Zoom Workplace, зокрема здійснення та приймання дзвінків.</translation>
         </message>
         <message>
             <source>%1 is trying to change breakout rooms configuration and will close the breakout rooms dialog.</source>
@@ -2199,7 +2199,7 @@
         </message>
         <message>
             <source>Delete holiday</source>
-            <translation>Видалити нерабочий день</translation>
+            <translation>Видалити неробочий день</translation>
         </message>
         <message>
             <source>Maintain current size</source>
@@ -2427,7 +2427,7 @@
         </message>
         <message>
             <source>When opening sections or folders:</source>
-            <translation>При відкритті розділів або папок:</translation>
+            <translation>При відкритті розділів або тек:</translation>
         </message>
         <message>
             <source>Delete voiceprint</source>
@@ -2491,7 +2491,7 @@
         </message>
         <message>
             <source>Holiday hours</source>
-            <translation>Часи нерабочих днів</translation>
+            <translation>Часи неробочих днів</translation>
         </message>
         <message>
             <source>Threat messages</source>
@@ -2623,7 +2623,7 @@
         </message>
         <message>
             <source>Repeat Interval must be longer than the time the holiday lasts.</source>
-            <translation>Інтервал повторення має бути довшим, ніж тривалість нерабочого дня.</translation>
+            <translation>Інтервал повторення має бути довшим, ніж тривалість неробочого дня.</translation>
         </message>
         <message>
             <source>Allow panelists and attendees to request transcribing the webinar with My Notes</source>
@@ -2775,7 +2775,7 @@
         </message>
         <message>
             <source>AI Productivity Suite</source>
-            <translation>Комплекс продуктивності ІІ</translation>
+            <translation>Комплекс продуктивності ШІ</translation>
         </message>
         <message>
             <source>Notes transcription was disabled and the host is not in this meeting.</source>
@@ -2787,7 +2787,7 @@
         </message>
         <message>
             <source>Pop out overlay</source>
-            <translation>Спливаюче вікно поверх</translation>
+            <translation>Спливне вікно поверх</translation>
         </message>
         <message>
             <source>Zoom AI cannot be requested due to this webinar's settings.</source>
@@ -2885,7 +2885,7 @@
         </message>
         <message>
             <source>Ringtones</source>
-            <translation>Рінгтони</translation>
+            <translation>Мелодії дзвінка</translation>
         </message>
         <message>
             <source>Contact center notification</source>
@@ -2977,7 +2977,7 @@
         </message>
         <message>
             <source>Unanswered calls will be transferred to your voicemail at the end of the forwarding sequence. Disable this option to allow callers to reach the voicemail of your forwarding contact.</source>
-            <translation>Невідповідені дзвінки будуть передані до вашої голосової пошти в кінці послідовності переадресації. Вимкніть цей параметр, щоб дозволити абонентам звертатися до голосової пошти вашого контакту для переадресації.</translation>
+            <translation>Дзвінки без відповіді будуть передані до вашої голосової пошти в кінці послідовності переадресації. Вимкніть цей параметр, щоб дозволити абонентам звертатися до голосової пошти вашого контакту для переадресації.</translation>
         </message>
         <message>
             <source>New chat messages</source>
@@ -3037,7 +3037,7 @@
         </message>
         <message>
             <source>Unable to join the chat because the chat has restricted external collaboration.</source>
-            <translation>Не можна приєднатися до чату, оскільки чат має обмеження зовнішної співпраці.</translation>
+            <translation>Не можна приєднатися до чату, оскільки чат має обмеження зовнішньої співпраці.</translation>
         </message>
         <message>
             <source>Uses up to 200 MB of hard drive space.</source>
@@ -3077,7 +3077,7 @@
         </message>
         <message>
             <source>Unable to edit %1 because the selected date conflicts with another existing holiday.</source>
-            <translation>Не можна редагувати %1, оскільки вибрана дата конфліктує з іншим існуючим днем відпочинку.</translation>
+            <translation>Не можна редагувати %1, оскільки вибрана дата конфліктує з іншим наявним днем відпочинку.</translation>
         </message>
         <message>
             <source>Use a landline or mobile phone to make outbound calls with my Zoom number and caller ID. Your landline or mobile number will be hidden.</source>
@@ -3477,7 +3477,7 @@
         </message>
         <message>
             <source>Echo cancellation</source>
-            <translation>Ехопригнічення</translation>
+            <translation>Придушення відлуння</translation>
         </message>
         <message>
             <source>Zoom Room</source>
@@ -3493,7 +3493,7 @@
         </message>
         <message>
             <source>Who can share existing whiteboards</source>
-            <translation>Хто може ділитися існуючими дошками</translation>
+            <translation>Хто може ділитися наявними дошками</translation>
         </message>
         <message>
             <source>How many panelists can share at the same time?</source>
@@ -3817,7 +3817,7 @@
         </message>
         <message>
             <source>%1 cannot be sent because it does not exist</source>
-            <translation>Не вдалося відправити %1, оскільки це не існує</translation>
+            <translation>Не вдалося надіслати %1, оскільки це не існує</translation>
         </message>
         <message>
             <source>Miscellaneous</source>
@@ -3929,7 +3929,7 @@
         </message>
         <message>
             <source>Your voicemail has been sent</source>
-            <translation>Вашу голосову пошту відправлено</translation>
+            <translation>Вашу голосову пошту надіслано</translation>
         </message>
         <message>
             <source>Spam messages</source>
@@ -4241,7 +4241,7 @@
         </message>
         <message>
             <source>Opening sections or folders (Zoom Chat)</source>
-            <translation>Відкриття секцій або папок (Zoom Chat)</translation>
+            <translation>Відкриття секцій або тек (Zoom Chat)</translation>
         </message>
         <message>
             <source>second</source>
@@ -4309,7 +4309,7 @@
         </message>
         <message>
             <source>%1 cannot be added because they are existing members</source>
-            <translation>%1 не можна додати, оскільки це існуючі учасники</translation>
+            <translation>%1 не можна додати, оскільки це наявні учасники</translation>
         </message>
         <message>
             <source>The account owner can see who you are, your contact information (if you are logged in or provided it), and your feedback — and can share them with apps and others.</source>
@@ -4785,7 +4785,7 @@
         </message>
         <message>
             <source>You sent a Zoom App invitation</source>
-            <translation>Ви надіслали запрошення до застосунка Zoom</translation>
+            <translation>Ви надіслали запрошення до застосунку Zoom</translation>
         </message>
         <message>
             <source>Get the Zoom Workplace mobile app</source>
@@ -4821,7 +4821,7 @@
         </message>
         <message>
             <source>Incoming video call - canceled</source>
-            <translation>Вхідне відеоз'єднання – скасовано</translation>
+            <translation>Вхідний відеодзвінок – скасовано</translation>
         </message>
         <message>
             <source>Passcode</source>
@@ -5049,7 +5049,7 @@
         </message>
         <message>
             <source>Reset meeting disclaimers (Advanced meetings)</source>
-            <translation>Скинути дисклеймери конференцій (розширені конференції)</translation>
+            <translation>Скинути застереження конференцій (розширені конференції)</translation>
         </message>
         <message>
             <source>Enter full screen automatically</source>
@@ -5069,7 +5069,7 @@
         </message>
         <message>
             <source>Host disabled notes transcription for this webinar. Ask the host to update Zoom so you can send a request.</source>
-            <translation>Організатор вимкнув транскрибування замітки для цього вебінара. Попросіть організатора оновити Zoom, щоб ви могли надіслати запит.</translation>
+            <translation>Організатор вимкнув транскрибування замітки для цього вебінару. Попросіть організатора оновити Zoom, щоб ви могли надіслати запит.</translation>
         </message>
         <message>
             <source>Share button behavior in Zoom Rooms</source>
@@ -5349,7 +5349,7 @@
         </message>
         <message>
             <source>the immersive view</source>
-            <translation>Занурюючий вигляд</translation>
+            <translation>Імерсивний вигляд</translation>
         </message>
         <message>
             <source>Jump to latest message</source>
@@ -5461,7 +5461,7 @@
         </message>
         <message>
             <source>Keep unconverted recording files for troubleshooting (Advanced recording)</source>
-            <translation>Зберігати непереконвертовані файли записів для діагностики (Розширений запис)</translation>
+            <translation>Зберігати неперетворені файли записів для діагностики (Розширений запис)</translation>
         </message>
         <message>
             <source>Notify me when the first participant joins</source>
@@ -5581,7 +5581,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Outgoing video call</source>
-            <translation>Вихідний відеозвінок</translation>
+            <translation>Вихідний відеодзвінок</translation>
         </message>
         <message>
             <source>Reset left sidebar to default (Zoom Chat)</source>
@@ -5617,7 +5617,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Recordings will be stored locally at the selected location.</source>
-            <translation>Записи будуть зберігатися локально в обраній папці.</translation>
+            <translation>Записи будуть зберігатися локально в обраній теці.</translation>
         </message>
         <message>
             <source>Show participants names</source>
@@ -5681,11 +5681,11 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>You are currently signed in as %1. Sign back in to send messages.</source>
-            <translation>Ви зараз увійшли як %1. Увійдіть повторно, щоб відправляти повідомлення.</translation>
+            <translation>Ви зараз увійшли як %1. Увійдіть повторно, щоб надсилати повідомлення.</translation>
         </message>
         <message>
             <source>Play audio chime for mute/unmute</source>
-            <translation>Відтворювати звуковий сигнал при вимиканні/увімиканні мікрофону</translation>
+            <translation>Відтворювати звуковий сигнал при вимиканні/увімкненні мікрофону</translation>
         </message>
         <message>
             <source>Quote text</source>
@@ -5737,7 +5737,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>An invite was sent to %1.</source>
-            <translation>Запрошення відправлене користувачеві %1.</translation>
+            <translation>Запрошення надіслане користувачеві %1.</translation>
         </message>
         <message>
             <source>Enter full screen automatically (Meetings)</source>
@@ -5825,7 +5825,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Show video preview first (Meetings)</source>
-            <translation>Спочатку показувати переглад відео (Конференції)</translation>
+            <translation>Спочатку показувати попередній перегляд відео (Конференції)</translation>
         </message>
         <message>
             <source>Decline</source>
@@ -6057,7 +6057,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Forwarded message</source>
-            <translation>Пересланне повідомлення</translation>
+            <translation>Переслане повідомлення</translation>
         </message>
         <message>
             <source>Statistics</source>
@@ -6521,7 +6521,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Edit holiday</source>
-            <translation>Редагувати нерабочий день</translation>
+            <translation>Редагувати неробочий день</translation>
         </message>
         <message>
             <source>Alert me but allow me to continue my current activity</source>
@@ -6673,7 +6673,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Host disabled notes transcription and doesn't allow requests to transcribe this meeting with My Notes.</source>
-            <translation>Організатор вимкнув розшифрування заміток і не дозволяє запити на розшифрування цієї конференції за допомогою функції «Мої заміткі».</translation>
+            <translation>Організатор вимкнув розшифрування заміток і не дозволяє запити на розшифрування цієї конференції за допомогою функції «Мої нотатки».</translation>
         </message>
         <message>
             <source>Local recording storage</source>
@@ -6821,7 +6821,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>My Notes transcription is locked due to admin policy.</source>
-            <translation>Розшифрування функції «Мої заміткі» заблоковано через політику адміністратора.</translation>
+            <translation>Розшифрування функції «Мої нотатки» заблоковано через політику адміністратора.</translation>
         </message>
         <message>
             <source>Do not disturb</source>
@@ -7123,7 +7123,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Unable to save this holiday. Please try again.</source>
-            <translation>Не вдалося зберегти цей нерабочий день. Спробуйте ще раз.</translation>
+            <translation>Не вдалося зберегти цей неробочий день. Спробуйте ще раз.</translation>
         </message>
         <message>
             <source>This meeting will automatically end in @1s due to inactivity.</source>
@@ -7139,7 +7139,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Automatically dim video when flashing images or visual patterns (such as stripes) are detected.</source>
-            <translation>Автоматично приглушіть відео, коли виявлено мигавчі зображення або візуальні узори (наприклад, смуги).</translation>
+            <translation>Автоматично приглушіть відео, коли виявлено мерехтливі зображення або візуальні узори (наприклад, смуги).</translation>
         </message>
         <message>
             <source>Your admin discourages you from joining this meeting because AI meeting processing (meeting questions and summary) is allowed. </source>
@@ -7255,7 +7255,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Folders</source>
-            <translation>Папки</translation>
+            <translation>Теки</translation>
         </message>
         <message>
             <source>Translations are on. Select a language to display captions in.</source>
@@ -7311,7 +7311,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>The free disk space is less than 1G. Select another folder or delete some files.</source>
-            <translation>Вільний дисковий простір менше 1 ГБ. Виберіть іншу папку або видаліть деякі файли.</translation>
+            <translation>Вільний дисковий простір менше 1 ГБ. Виберіть іншу теку або видаліть деякі файли.</translation>
         </message>
         <message>
             <source>Open multiple sections simultaneously</source>
@@ -7707,7 +7707,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Call me on</source>
-            <translation>Позвоніть мені на</translation>
+            <translation>Зателефонуйте мені на</translation>
         </message>
         <message>
             <source>All types</source>
@@ -7811,11 +7811,11 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Output volume (Speaker)</source>
-            <translation>Громкість виходу (динамік)</translation>
+            <translation>Гучність виходу (динамік)</translation>
         </message>
         <message>
             <source>My Notes transcription is disabled in web settings. {a}Enable{/a} it for this and all future webinars.</source>
-            <translation>Транскрипція «Мої заметки» вимкнена в параметрах веб-сайту. {a}Увімкніть{/a} її для цього та всіх майбутніх вебінарів.</translation>
+            <translation>Транскрипція «Мої нотатки» вимкнена в параметрах веб-сайту. {a}Увімкніть{/a} її для цього та всіх майбутніх вебінарів.</translation>
         </message>
         <message>
             <source>Agree to the following meeting features</source>
@@ -7903,7 +7903,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Allow Zoom to access system audio and microphone when you continue.</source>
-            <translation>Дозвіліть Zoom отримати доступ до системного аудіо та мікрофону при продовженні.</translation>
+            <translation>Дозвольте Zoom отримати доступ до системного аудіо та мікрофону при продовженні.</translation>
         </message>
         <message>
             <source>Original sound for musicians (Microphone modes)</source>
@@ -8027,7 +8027,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Allow participants to comment or edit.</source>
-            <translation>Дозвіліть учасникам коментувати або редагувати.</translation>
+            <translation>Дозвольте учасникам коментувати або редагувати.</translation>
         </message>
         <message>
             <source>Automatically copy invite link to clipboard</source>
@@ -8291,7 +8291,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>The host approved your request to transcribe this webinar. My Notes has started.</source>
-            <translation>Організатор схвалив вашу прохання щодо транскрипції цього вебінару. Функція «Мої заметки» розпочалася.</translation>
+            <translation>Організатор схвалив вашу прохання щодо транскрипції цього вебінару. Функція «Мої нотатки» розпочалася.</translation>
         </message>
         <message>
             <source>Test speaker</source>
@@ -8323,7 +8323,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Reminders to open My Notes in these apps</source>
-            <translation>Напомини про відкриття «Моїх заміток» у цих застосунках</translation>
+            <translation>Нагадування про відкриття «Моїх заміток» у цих застосунках</translation>
         </message>
         <message>
             <source>Theme (Appearance)</source>
@@ -8531,7 +8531,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Folder + action example: This example invokes an application on your computer and passes it the caller's phone number and full name.</source>
-            <translation>Папка + приклад дії: Цей приклад запускає застосунок на вашому комп'ютері й передає йому номер телефону та повне ім'я абонента.</translation>
+            <translation>Тека + приклад дії: Цей приклад запускає застосунок на вашому комп'ютері й передає йому номер телефону та повне ім'я абонента.</translation>
         </message>
         <message>
             <source>Only hosts and co-hosts can start personal breakout rooms</source>
@@ -8706,7 +8706,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>On</source>
-            <translation>Вкл</translation>
+            <translation>Увімк</translation>
         </message>
         <message>
             <source>or</source>
@@ -8722,7 +8722,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source> Off</source>
@@ -8902,7 +8902,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Waiting for the host to start this meeting</source>
-            <translation>Очікування розпочаття конференції організатором</translation>
+            <translation>Очікування початку конференції організатором</translation>
         </message>
         <message>
             <source>20 minutes</source>
@@ -9070,7 +9070,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>This webinar has reached the maximum number of allowed attendees. You can watch a live stream of this webinar in your browser.</source>
-            <translation>Цей вебінар досягнув максимальної кількості дозволених учасників. Ви можете переглядати пряму трансляцію цього вебінара у своєму браузері.</translation>
+            <translation>Цей вебінар досягнув максимальної кількості дозволених учасників. Ви можете переглядати пряму трансляцію цього вебінару у своєму браузері.</translation>
         </message>
         <message>
             <source>%1 days</source>
@@ -9767,7 +9767,7 @@ Zoom буде перезапущено через %1 секунд</translation>
         </message>
         <message>
             <source>Your admin requires you to sign in with your company account to join meetings.</source>
-            <translation>Ваш адміністратор вимагає, щоб ви увійшли зе свого корпоративного облікового запису, щоб приєднатися до конференцій</translation>
+            <translation>Ваш адміністратор вимагає, щоб ви увійшли зі свого корпоративного облікового запису, щоб приєднатися до конференцій</translation>
         </message>
         <message>
             <source>%1 is inviting you to return to main session</source>
@@ -10075,7 +10075,7 @@ Zoom буде перезапущено через %1 секунд</translation>
         </message>
         <message>
             <source>Opening another file will close the current one. Do you want to continue?</source>
-            <translation>Відкриття іншого файла закриє поточний. Ви хочете продовжити?</translation>
+            <translation>Відкриття іншого файлу закриє поточний. Ви хочете продовжити?</translation>
         </message>
         <message>
             <source>Please update to the latest version of Zoom and try again.</source>
@@ -10223,7 +10223,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Do you want to recover to the pre-assigned rooms? All existing rooms will be replaced.</source>
-            <translation>Ви бажаєте відновити попередньо призначені окремі кімнати? Усі існуючі окремі кімнати будуть замінені.</translation>
+            <translation>Ви бажаєте відновити попередньо призначені окремі кімнати? Усі наявні окремі кімнати будуть замінені.</translation>
         </message>
         <message>
             <source>Make sure that your camera is powered on and is connected to your computer</source>
@@ -10239,7 +10239,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Please contact your administrator for assistance.</source>
-            <translation>Будь ласка, звернітеся до адміністратора для допомоги.</translation>
+            <translation>Будь ласка, зверніться до адміністратора для допомоги.</translation>
         </message>
         <message>
             <source>Remove shared chat</source>
@@ -10307,7 +10307,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Go to your web profile to sync your Google, Microsoft Exchange, or Microsoft Office 365 contacts to Zoom.</source>
-            <translation>Перейдіть до свого веб-профіля, щоб синхронізувати контакти Google, Microsoft Exchange або Microsoft Office 365 з Zoom.</translation>
+            <translation>Перейдіть до свого вебпрофілю, щоб синхронізувати контакти Google, Microsoft Exchange або Microsoft Office 365 з Zoom.</translation>
         </message>
         <message>
             <source>Add contact</source>
@@ -10327,7 +10327,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>You cannot sign into your Zoom account using this method. Contact your IT administrator for instructions.</source>
-            <translation>Ви не можете увійти в свій обліковий запис Zoom за допомогою цього способу. Звернітеся до ІТ-адміністратора для отримання інструкцій.</translation>
+            <translation>Ви не можете увійти в свій обліковий запис Zoom за допомогою цього способу. Зверніться до ІТ-адміністратора для отримання інструкцій.</translation>
         </message>
         <message>
             <source>Delete file</source>
@@ -10343,7 +10343,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>You can recover this meeting within %1 days from the &lt;a href = 'fakeURL' style='color: #0E72ED'&gt;Recently deleted&lt;/a&gt; page on the Zoom web portal.</source>
-            <translation>Ви можете відновити цю конференцію протягом %1 днів на сторінці &lt;a href = 'fakeURL' style='color: #0E72ED'&gt;Недавно видалені&lt;/a&gt; веб-портала Zoom.</translation>
+            <translation>Ви можете відновити цю конференцію протягом %1 днів на сторінці &lt;a href = 'fakeURL' style='color: #0E72ED'&gt;Недавно видалені&lt;/a&gt; вебпорталу Zoom.</translation>
         </message>
         <message>
             <source>Unable to sign into your account. Please try again</source>
@@ -10451,7 +10451,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Delete folder</source>
-            <translation>Видалити папку</translation>
+            <translation>Видалити теку</translation>
         </message>
         <message>
             <source>This meeting is being archived</source>
@@ -10463,11 +10463,11 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>The Breakout Rooms Name has already exist. To manage existing saved rooms, go to {a} Schedule a Meeting{/a} &gt; Recurring Meeting &gt; Breakout Room pre-assign.</source>
-            <translation>Назва окремої кімнати вже існує. Для керування існуючими збереженими кімнатами перейдіть до {a}Запланувати конференцію{/a} &gt; Періодична конференція &gt; Попереднє призначення окремої кімнати.</translation>
+            <translation>Назва окремої кімнати вже існує. Для керування наявними збереженими кімнатами перейдіть до {a}Запланувати конференцію{/a} &gt; Періодична конференція &gt; Попереднє призначення окремої кімнати.</translation>
         </message>
         <message>
             <source>Stop sending</source>
-            <translation>Припинити відправку</translation>
+            <translation>Припинити надсилання</translation>
         </message>
         <message>
             <source>You have a meeting that is currently in-progress. Please end it to start a new meeting.</source>
@@ -10487,7 +10487,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Participant limit has been reached.</source>
-            <translation>Досягнут ліміт на кількість учасників.</translation>
+            <translation>Досягнуто ліміт на кількість учасників.</translation>
         </message>
         <message>
             <source>Sign in using an email address that is authorized to join this meeting.</source>
@@ -10527,7 +10527,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Keep sending</source>
-            <translation>Продовжити відправку</translation>
+            <translation>Продовжити надсилання</translation>
         </message>
         <message>
             <source>You have reached today's rate limit. Please contact your admin for further information.</source>
@@ -10587,7 +10587,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Your account has reached the maximum set of saved breakout rooms. To manage existing saved rooms, go to {a} Schedule a Meeting{/a} &gt; Recurring Meeting &gt; Breakout Room pre-assign.</source>
-            <translation>Ваш обліковий запис досяг максимальної кількості збережених окремих кімнат. Щоб керувати існуючими збереженими кімнатами, перейдіть до {a}Запланувати конференцію{/a} &gt; Повторювана конференція &gt; Попереднє призначення окремої кімнати.</translation>
+            <translation>Ваш обліковий запис досяг максимальної кількості збережених окремих кімнат. Щоб керувати наявними збереженими кімнатами, перейдіть до {a}Запланувати конференцію{/a} &gt; Повторювана конференція &gt; Попереднє призначення окремої кімнати.</translation>
         </message>
         <message>
             <source>Meeting summary is on</source>
@@ -10721,7 +10721,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>You cannot send messages at this time. Please sign in with SSO.</source>
-            <translation>Ви не можете відправляти повідомлення в цей час. Будь ласка, увійдіть за допомогою SSO.</translation>
+            <translation>Ви не можете надсилати повідомлення в цей час. Будь ласка, увійдіть за допомогою SSO.</translation>
         </message>
         <message>
             <source>Meeting ID: %1</source>
@@ -10897,11 +10897,11 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Enter folder name</source>
-            <translation>Введіть назву папки</translation>
+            <translation>Введіть назву теки</translation>
         </message>
         <message>
             <source>Folder:</source>
-            <translation>Папка:</translation>
+            <translation>Тека:</translation>
         </message>
         <message>
             <source>Go back</source>
@@ -11143,7 +11143,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Sending your request...</source>
-            <translation>Відправляється Ваша заявка…</translation>
+            <translation>Надсилається Ваша заявка…</translation>
         </message>
         <message>
             <source>Optional</source>
@@ -11186,7 +11186,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>You will close all existing rooms in the ongoing session and send all participants to the next session in %1 seconds.</source>
-            <translation>Ви закриєте усі існуючі окремі кімнати в поточному сеансі, і всіх учасників буде надіслано до наступного сеансу за %1 сек.</translation>
+            <translation>Ви закриєте усі наявні окремі кімнати в поточному сеансі, і всіх учасників буде надіслано до наступного сеансу за %1 сек.</translation>
         </message>
         <message>
             <source>%1-%2 participant(s) per room</source>
@@ -11398,7 +11398,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Apps added can do everything members can; e.g. read and post messages and more.</source>
-            <translation>Додані застосунки можуть робити все, що можуть робити учасники; наприклад, читати та відправляти повідомлення та багато іншого.</translation>
+            <translation>Додані застосунки можуть робити все, що можуть робити учасники; наприклад, читати та надсилати повідомлення та багато іншого.</translation>
         </message>
         <message>
             <source>The account admin</source>
@@ -11470,7 +11470,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>%1 will become a channel admin. Channel admins share most permissions with the owner. Admins cannot delete the channel, edit the channel type and privacy, or remove or reassign the owner.</source>
-            <translation>%1 стане адміністратором каналу. Адміністратори каналу мають більшість дозволів як власник. Адміністратори не можуть видалити канал, редагувати тип каналу та приватність, або видалити чи переназначити власника.</translation>
+            <translation>%1 стане адміністратором каналу. Адміністратори каналу мають більшість дозволів як власник. Адміністратори не можуть видалити канал, редагувати тип каналу та приватність, або видалити чи перепризначити власника.</translation>
         </message>
         <message>
             <source>Leave chat</source>
@@ -11622,7 +11622,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Share limit reached. Please close existing tabs to start a new share.</source>
-            <translation>Досягнено ліміт демонстрацій. Закрийте існуючі вкладки для запуску нової демонстрації.</translation>
+            <translation>Досягнено ліміт демонстрацій. Закрийте наявні вкладки для запуску нової демонстрації.</translation>
         </message>
         <message>
             <source>Continue</source>
@@ -11724,7 +11724,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Contact your IT team to upgrade to Zoom Pro for unlimited group meeting minutes</source>
-            <translation>Звернітеся до своєї ІТ-команди, щоб оновити план до Zoom Pro для необмежених групових конференцій.</translation>
+            <translation>Зверніться до своєї ІТ-команди, щоб оновити план до Zoom Pro для необмежених групових конференцій.</translation>
         </message>
         <message>
             <source>Dismiss</source>
@@ -11740,7 +11740,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Need more time? Contact your administrator to upgrade to a plan with unlimited meetings.</source>
-            <translation>Потрібно більше часу? Звернітеся до адміністратора, щоб оновити план до необмежених конференцій.</translation>
+            <translation>Потрібно більше часу? Зверніться до адміністратора, щоб оновити план до необмежених конференцій.</translation>
         </message>
         <message>
             <source>Need more time? Zoom Pro provides unlimited meetings and more.</source>
@@ -12733,7 +12733,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>A whiteboard was created with AI based on this meeting. Would you like to use it?</source>
-            <translation>Дошка була створена за допомогою ІІ на основі цієї конференції. Хочете її використовувати?</translation>
+            <translation>Дошка була створена за допомогою ШІ на основі цієї конференції. Хочете її використовувати?</translation>
         </message>
         <message>
             <source>Request host to start cloud recording</source>
@@ -13240,7 +13240,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Find in folder</source>
-            <translation>Знайти в папці</translation>
+            <translation>Знайти в теці</translation>
         </message>
         <message>
             <source>Download</source>
@@ -13907,7 +13907,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Notice</source>
-            <translation>Уведомлення</translation>
+            <translation>Сповіщення</translation>
         </message>
         <message>
             <source>Confirm the other person's speaking language</source>
@@ -14131,7 +14131,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>%1 is in a phone call, intercom %1 will interrupt the call. Are you sure to intercom? </source>
-            <translation>%1 зараз у телефонній розмові, звання через інтерком до %1 перервить розмову. Ви впевнені, що хочете позвонити через інтерком? </translation>
+            <translation>%1 зараз у телефонній розмові, виклик через інтерком до %1 перерве розмову. Ви впевнені, що хочете зателефонувати через інтерком? </translation>
         </message>
         <message>
             <source>Caller ID blocking is not guaranteed to be effective in all countries or regions.</source>
@@ -15131,7 +15131,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Request has been sent.</source>
-            <translation>Запит був надіслан.</translation>
+            <translation>Запит надіслано.</translation>
         </message>
         <message>
             <source>You have reached the maximum allowed screen share sessions</source>
@@ -15223,7 +15223,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Starting a new share will stop the current sharing.</source>
-            <translation>Розпочаття нової демонстрації зупинить поточну демонстрацію.</translation>
+            <translation>Початок нової демонстрації зупинить поточну демонстрацію.</translation>
         </message>
         <message>
             <source>The host isn't allowing multiple sharing for this webinar.</source>
@@ -15544,7 +15544,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>You cannot sign into your Zoom account using this method. Contact your IT administrator for instructions.</source>
-            <translation>Ви не можете увійти в свій обліковий запис Zoom за допомогою цього способу. Звернітеся до ІТ-адміністратора для отримання інструкцій.</translation>
+            <translation>Ви не можете увійти в свій обліковий запис Zoom за допомогою цього способу. Зверніться до ІТ-адміністратора для отримання інструкцій.</translation>
         </message>
         <message>
             <source>Your session has expired. Please sign in.</source>
@@ -15806,7 +15806,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Please check the destination folder to make sure you have folder access and enough storage space.</source>
-            <translation>Будь ласка, перевірте папку призначення, щоб переконатися, що у вас є доступ до папок і достатній простір для зберігання.</translation>
+            <translation>Будь ласка, перевірте теку призначення, щоб переконатися, що у вас є доступ до тек і достатній простір для зберігання.</translation>
         </message>
         <message>
             <source>Convert anyway</source>
@@ -15826,7 +15826,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>The destination folder does not exist.</source>
-            <translation>Папка призначення не існує.</translation>
+            <translation>Тека призначення не існує.</translation>
         </message>
         <message>
             <source>Recording failed to save</source>
@@ -15846,7 +15846,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>If you have moved the destination folder, please make sure the folder includes the following files, and click it to convert the recording.</source>
-            <translation>Якщо папку призначення було переміщено, переконайтеся, що вона містить такі файли, і натисніть, щоб перетворити запис.</translation>
+            <translation>Якщо теку призначення було переміщено, переконайтеся, що вона містить такі файли, і натисніть, щоб перетворити запис.</translation>
         </message>
         <message>
             <source>Recording original path:</source>
@@ -15862,7 +15862,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Please open the destination folder and rename them to be the above names then double click them to start converting.</source>
-            <translation>Відкрийте папку призначення, перейменуйте файли на наведені вище імена, потім двічі клацніть їх, щоб розпочати перетворення.</translation>
+            <translation>Відкрийте теку призначення, перейменуйте файли на наведені вище імена, потім двічі клацніть їх, щоб розпочати перетворення.</translation>
         </message>
         <message>
             <source>Failed to play recording</source>
@@ -15893,7 +15893,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Your admin has restricted recording audio messages that can be sent in chats.</source>
-            <translation>Ваш адміністратор обмежив запис голосових повідомлень, які можна відправляти в чатах.</translation>
+            <translation>Ваш адміністратор обмежив запис голосових повідомлень, які можна надсилати в чатах.</translation>
         </message>
     </context>
     <context>
@@ -15980,7 +15980,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Your audio and video will be available only after the webinar has transitioned to live.</source>
-            <translation>Звук і відео будуть доступні тільки після переходу вебінара в режим прямої трансляції.</translation>
+            <translation>Звук і відео будуть доступні тільки після переходу вебінару в режим прямої трансляції.</translation>
         </message>
         <message>
             <source>Report...</source>
@@ -15992,7 +15992,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Warning: If you start this simulive webinar, it will not auto-start at the designated time.</source>
-            <translation>Попередження: Якщо ви розпочнете цей вебінар у режимі Simulive, він не буде автоматично запущено в припланований час.</translation>
+            <translation>Попередження: Якщо ви розпочнете цей вебінар у режимі Simulive, він не буде автоматично запущено у запланований час.</translation>
         </message>
         <message>
             <source>Chat (%1)</source>
@@ -16219,7 +16219,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>A whiteboard was created with AI based on this meeting. Would you like to use it?</source>
-            <translation>Дошка була створена за допомогою ІІ на основі цієї конференції. Хочете її використовувати?</translation>
+            <translation>Дошка була створена за допомогою ШІ на основі цієї конференції. Хочете її використовувати?</translation>
         </message>
         <message>
             <source>Stop participant's sharing</source>
@@ -16505,7 +16505,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Do you want to recover to the pre-assigned rooms? All existing rooms will be replaced.</source>
-            <translation>Ви бажаєте відновити попередньо призначені окремі кімнати? Усі існуючі окремі кімнати будуть замінені.</translation>
+            <translation>Ви бажаєте відновити попередньо призначені окремі кімнати? Усі наявні окремі кімнати будуть замінені.</translation>
         </message>
     </context>
     <context>
@@ -16598,11 +16598,11 @@ You can delete your faceprint and reference image at any time in your profile se
         <name>ScheduleFieldVideo</name>
         <message>
             <source>On</source>
-            <translation>Вкл</translation>
+            <translation>Увімк</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>Host:</source>
@@ -16621,11 +16621,11 @@ You can delete your faceprint and reference image at any time in your profile se
         <name>TemplateItem_Checkboxes</name>
         <message>
             <source>On</source>
-            <translation>Вкл</translation>
+            <translation>Увімк</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
     </context>
     <context>
@@ -16865,7 +16865,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Panelists can chat with:</source>
-            <translation>Доповідачи можуть спілкуватися в чаті з:</translation>
+            <translation>Доповідачі можуть спілкуватися в чаті з:</translation>
         </message>
         <message>
             <source>Host and co-hosts</source>
@@ -16901,7 +16901,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>And all panelists</source>
-            <translation>І усі доповідачи</translation>
+            <translation>І усі доповідачі</translation>
         </message>
         <message>
             <source>Meeting group chat</source>
@@ -16983,11 +16983,11 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Set as default cover</source>
-            <translation>Встановити як обложку за замовчуванням</translation>
+            <translation>Встановити як обкладинку за замовчуванням</translation>
         </message>
         <message>
             <source>Duplicated fax number.</source>
-            <translation>Дублікований номер факсу.</translation>
+            <translation>Дубльований номер факсу.</translation>
         </message>
         <message>
             <source>Invalid format, please enter the right fax number.</source>
@@ -17015,7 +17015,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>You're close to the sending limit (%1/%2)</source>
-            <translation>Ви близько до ліміту відправлення (%1/%2)</translation>
+            <translation>Ви близько до ліміту надсилання (%1/%2)</translation>
         </message>
         <message>
             <source>Preview</source>
@@ -17209,7 +17209,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Failed to send fax to %1.</source>
-            <translation>Не вдалося відправити факс на номер %1.</translation>
+            <translation>Не вдалося надіслати факс на номер %1.</translation>
         </message>
         <message>
             <source>View Notes</source>
@@ -17221,7 +17221,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>This fax was sent via email.</source>
-            <translation>Цей факс був надіслан електронною поштою.</translation>
+            <translation>Цей факс надіслано електронною поштою.</translation>
         </message>
         <message>
             <source>Open file</source>
@@ -17229,7 +17229,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Sending canceled. You can preview all pages, but only %1 page(s) were successfully sent. The remaining pages were canceled.</source>
-            <translation>Відправку скасовано. Ви можете переглянути попередній перегляд всіх сторінок, але успішно відправлено тільки %1 сторінку(сторінок). Інші сторінки скасовано.</translation>
+            <translation>Надсилання скасовано. Ви можете переглянути попередній перегляд всіх сторінок, але успішно надіслано тільки %1 сторінку(сторінок). Інші сторінки скасовано.</translation>
         </message>
         <message>
             <source>Mark as unread</source>
@@ -17451,7 +17451,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Unable to send scheduled messages. Try again later.</source>
-            <translation>Не вдалося відправити заплановані повідомлення. Спробуйте ще раз пізніше.</translation>
+            <translation>Не вдалося надіслати заплановані повідомлення. Спробуйте ще раз пізніше.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -17537,11 +17537,11 @@ You can delete your faceprint and reference image at any time in your profile se
         <name>PhoneSharedCallData</name>
         <message>
             <source>on</source>
-            <translation>вкл</translation>
+            <translation>увімк</translation>
         </message>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>Collapsed</source>
@@ -17592,7 +17592,7 @@ You can delete your faceprint and reference image at any time in your profile se
         <name>SmsHelper</name>
         <message>
             <source>on</source>
-            <translation>вкл</translation>
+            <translation>увімк</translation>
         </message>
         <message>
             <source>You</source>
@@ -17842,7 +17842,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Video call</source>
-            <translation>Відеовизов</translation>
+            <translation>Відеовиклик</translation>
         </message>
     </context>
     <context>
@@ -18125,7 +18125,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>You cannot send messages at this time. Please try again in a few minutes.</source>
-            <translation>Ви не можете відправляти повідомлення у цей час. Спробуйте ще раз через кілька хвилин.</translation>
+            <translation>Ви не можете надсилати повідомлення у цей час. Спробуйте ще раз через кілька хвилин.</translation>
         </message>
         <message>
             <source>You added the channel icon</source>
@@ -18617,7 +18617,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Add mention group</source>
-            <translation>Додати групу упомінень</translation>
+            <translation>Додати групу згадок</translation>
         </message>
         <message>
             <source>Private channel</source>
@@ -18625,11 +18625,11 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Mention groups available for use in this meeting chat will appear here. Only the chat owner and admins can create mention groups. All members can add or remove themselves.</source>
-            <translation>Групи упомінень, доступні для використання в цьому чаті конференції, з'являтимуться тут. Тільки власник та адміністратори чату можуть створювати групи упомінень. Усі учасники можуть додавати або видаляти себе.</translation>
+            <translation>Групи згадок, доступні для використання в цьому чаті конференції, з'являтимуться тут. Тільки власник та адміністратори чату можуть створювати групи згадок. Усі учасники можуть додавати або видаляти себе.</translation>
         </message>
         <message>
             <source>There's a maximum of %1 mention groups per channel.</source>
-            <translation>У каналі може бути максимум %1 груп упомінень.</translation>
+            <translation>У каналі може бути максимум %1 груп згадок.</translation>
         </message>
         <message>
             <source>Settings</source>
@@ -18649,7 +18649,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Mention groups available for use in this channel will appear here. Only the channel owner and admins can create mention groups. All members can add or remove themselves.</source>
-            <translation>Групи упомінень, доступні для використання в цьому каналі, з'являтимуться тут. Тільки власник та адміністратори каналу можуть створювати групи упомінень. Усі учасники можуть додавати або видаляти себе.</translation>
+            <translation>Групи згадок, доступні для використання в цьому каналі, з'являтимуться тут. Тільки власник та адміністратори каналу можуть створювати групи згадок. Усі учасники можуть додавати або видаляти себе.</translation>
         </message>
         <message>
             <source>Zoom Workplace</source>
@@ -18672,7 +18672,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Add mention group</source>
-            <translation>Додати групу упомінень</translation>
+            <translation>Додати групу згадок</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -18704,7 +18704,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Mention group name</source>
-            <translation>Назва групи упомінень</translation>
+            <translation>Назва групи згадок</translation>
         </message>
         <message>
             <source>Add description</source>
@@ -18994,7 +18994,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Cover style</source>
-            <translation>Стиль обложки</translation>
+            <translation>Стиль обкладинки</translation>
         </message>
         <message>
             <source>Phone number</source>
@@ -19098,7 +19098,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Add a cover</source>
-            <translation>Додати обложку</translation>
+            <translation>Додати обкладинку</translation>
         </message>
         <message>
             <source>(optional)</source>
@@ -19193,7 +19193,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>This fax was sent via email.</source>
-            <translation>Цей факс був надіслан електронною поштою.</translation>
+            <translation>Цей факс надіслано електронною поштою.</translation>
         </message>
         <message>
             <source>Open file</source>
@@ -19396,7 +19396,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Folders</source>
-            <translation>Папки</translation>
+            <translation>Теки</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -19439,7 +19439,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>You can mark any sent and received fax as a follow up.</source>
-            <translation>Ви можете позначити будь-який отриманий або відправлений факс як подальший.</translation>
+            <translation>Ви можете позначити будь-який отриманий або надісланий факс як подальший.</translation>
         </message>
         <message>
             <source>%1 lines</source>
@@ -19447,7 +19447,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>You can delete any of your received or sent faxes.</source>
-            <translation>Ви можете видалити будь-який отриманий або відправлений факс.</translation>
+            <translation>Ви можете видалити будь-який отриманий або надісланий факс.</translation>
         </message>
         <message>
             <source>Drafts</source>
@@ -19581,7 +19581,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Sending has been canceled.</source>
-            <translation>Відправлення було скасовано.</translation>
+            <translation>Надсилання було скасовано.</translation>
         </message>
         <message>
             <source>Unread</source>
@@ -19605,7 +19605,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Unable to send fax to %1.</source>
-            <translation>Неможливо відправити факс користувачу %1.</translation>
+            <translation>Неможливо надіслати факс користувачу %1.</translation>
         </message>
         <message>
             <source>View transmission report</source>
@@ -20329,7 +20329,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Labs</source>
-            <translation>Лаборатори</translation>
+            <translation>Лабораторії</translation>
         </message>
         <message>
             <source>Mail</source>
@@ -20998,7 +20998,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>EXCLUSIVE OFFER</source>
-            <translation>ЕКСПЛЮЗИВНА ПРОПОЗИЦІЯ</translation>
+            <translation>ЕКСКЛЮЗИВНА ПРОПОЗИЦІЯ</translation>
         </message>
     </context>
     <context>
@@ -21081,7 +21081,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Touch up my appearance</source>
-            <translation>Вдосконалити мій зовнішний вигляд</translation>
+            <translation>Вдосконалити мій зовнішній вигляд</translation>
         </message>
         <message>
             <source>Portrait lighting</source>
@@ -21220,7 +21220,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -21240,7 +21240,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Move to folder</source>
-            <translation>Перемістити в папку</translation>
+            <translation>Перемістити в теку</translation>
         </message>
         <message>
             <source>Search in channel</source>
@@ -21368,7 +21368,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Remove from folder</source>
-            <translation>Видалити з папки</translation>
+            <translation>Видалити з теки</translation>
         </message>
         <message>
             <source>Send text message</source>
@@ -21388,7 +21388,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Folder</source>
-            <translation>Папка</translation>
+            <translation>Тека</translation>
         </message>
         <message>
             <source>Post incoming emails to this %1</source>
@@ -21464,7 +21464,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Edit folder</source>
-            <translation>Редагувати папку</translation>
+            <translation>Редагувати теку</translation>
         </message>
         <message>
             <source>View channel workflows</source>
@@ -21560,7 +21560,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Video call</source>
-            <translation>Відеовизов</translation>
+            <translation>Відеовиклик</translation>
         </message>
         <message>
             <source>Leave chat</source>
@@ -21592,7 +21592,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Create a folder</source>
-            <translation>Створити папку</translation>
+            <translation>Створити теку</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -21915,7 +21915,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>GroupNotificationSettings</name>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>Name</source>
@@ -21962,7 +21962,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>StartShareToolbar</name>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>Chat</source>
@@ -22042,7 +22042,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Hide floating meeting controls</source>
-            <translation>Приховати плаваючі елементи керування конференцією</translation>
+            <translation>Приховати рухомі елементи керування конференцією</translation>
         </message>
         <message>
             <source>Request captions</source>
@@ -22249,7 +22249,7 @@ Fill - The image will cover the entire background of the %1.</source>
         <name>ViewShareMgr</name>
         <message>
             <source>Off</source>
-            <translation>Викл</translation>
+            <translation>Вимк</translation>
         </message>
         <message>
             <source>%1's</source>
@@ -22546,7 +22546,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Vanishing pen</source>
-            <translation>Зникаюча ручка</translation>
+            <translation>Ручка, що зникає</translation>
         </message>
         <message>
             <source>Italic</source>
@@ -22586,7 +22586,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Hide floating annotation button</source>
-            <translation>Приховати плаваючу кнопку примітки</translation>
+            <translation>Приховати рухому кнопку примітки</translation>
         </message>
         <message>
             <source>Clear all drawings</source>
@@ -23900,7 +23900,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>%1 cannot be sent because it is currently in use. Close the file and try again.</source>
-            <translation>Неможливо відправити %1, оскільки файл наразі використовується. Закройте файл і повторіть спробу.</translation>
+            <translation>Неможливо надіслати %1, оскільки файл наразі використовується. Закрийте файл і повторіть спробу.</translation>
         </message>
         <message>
             <source>Are you sure you want to delete this file? This action cannot be undone.</source>
@@ -23931,7 +23931,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>File size must be greater than 16 bytes to be sent in advanced encrypted chat.</source>
-            <translation>Розмір файлу має бути більше 16 байтів, щоб його можна було відправити у просунутому зашифрованому чаті.</translation>
+            <translation>Розмір файлу має бути більше 16 байтів, щоб його можна було надіслати у просунутому зашифрованому чаті.</translation>
         </message>
         <message>
             <source>Restricted file</source>
@@ -23998,7 +23998,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Send to Zoom Chat</source>
-            <translation>Відправити у Zoom Chat</translation>
+            <translation>Надіслати у Zoom Chat</translation>
         </message>
         <message>
             <source>Zoom App</source>
@@ -24188,7 +24188,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>shared folder</source>
-            <translation>спільна папка</translation>
+            <translation>спільна тека</translation>
         </message>
         <message>
             <source>You renamed the %2 tab "%3" to "%4"</source>
@@ -24780,7 +24780,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Show in folder</source>
-            <translation>Показати в папці</translation>
+            <translation>Показати в теці</translation>
         </message>
         <message>
             <source>Extension number</source>
@@ -24923,7 +24923,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Immersive</source>
-            <translation>Іммерсивна</translation>
+            <translation>Імерсивна</translation>
         </message>
         <message>
             <source>%1's whiteboard</source>
@@ -26127,7 +26127,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Folders</source>
-            <translation>Папки</translation>
+            <translation>Теки</translation>
         </message>
         <message>
             <source>Channels</source>
@@ -26217,7 +26217,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Call me again (%1s)</source>
-            <translation>Позвонити мені ще раз (%1s)</translation>
+            <translation>Зателефонувати мені ще раз (%1s)</translation>
         </message>
         <message>
             <source>Call me again</source>
@@ -26455,7 +26455,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Show/hide floating meeting controls</source>
-            <translation>Показати/приховати плаваючі елементи керування конференцією</translation>
+            <translation>Показати/приховати рухомі елементи керування конференцією</translation>
         </message>
         <message>
             <source>Mute/unmute my audio</source>
@@ -26583,7 +26583,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Send meeting reaction [celebrate/tada]</source>
-            <translation>Надіслати реакцію конференції [святкування/уга]</translation>
+            <translation>Надіслати реакцію конференції [святкування/ура]</translation>
         </message>
         <message>
             <source>New chat</source>
@@ -26724,7 +26724,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>In calendar event</source>
-            <translation>На подіїі календаря</translation>
+            <translation>На події календаря</translation>
         </message>
         <message>
             <source>Do not disturb</source>
@@ -26845,7 +26845,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Video call</source>
-            <translation>Відеовизов</translation>
+            <translation>Відеовиклик</translation>
         </message>
         <message>
             <source>Meet without video</source>
@@ -26967,7 +26967,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Video call</source>
-            <translation>Відеовизов</translation>
+            <translation>Відеовиклик</translation>
         </message>
         <message>
             <source>Member list</source>
@@ -27104,7 +27104,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Call a H.323/SIP room system</source>
-            <translation>Позвонити до системи H.323/SIP</translation>
+            <translation>Зателефонувати до системи H.323/SIP</translation>
         </message>
         <message>
             <source>IP address or e.164 number</source>
@@ -27637,7 +27637,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>You're about to call %1 using Zoom Phone instead of WhatsApp. Do you want to continue?</source>
-            <translation>Ви збираєтеся позвонити контакту %1 через Zoom Phone замість WhatsApp. Бажаєте продовжити?</translation>
+            <translation>Ви збираєтеся зателефонувати контакту %1 через Zoom Phone замість WhatsApp. Бажаєте продовжити?</translation>
         </message>
         <message>
             <source>Delete message</source>
@@ -28448,7 +28448,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Emoji</source>
-            <translation>Емоджи</translation>
+            <translation>Емодзі</translation>
         </message>
         <message>
             <source>Format</source>
@@ -29241,7 +29241,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>This question has been answered live</source>
-            <translation>На це питання було відповідено наживо</translation>
+            <translation>На це запитання відповіли наживо</translation>
         </message>
         <message>
             <source>More options</source>
@@ -29359,7 +29359,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>This question has been answered live</source>
-            <translation>На це питання було відповідено наживо</translation>
+            <translation>На це запитання відповіли наживо</translation>
         </message>
         <message>
             <source>More options</source>
@@ -30418,7 +30418,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Forwarded message</source>
-            <translation>Пересланне повідомлення</translation>
+            <translation>Переслане повідомлення</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -31274,7 +31274,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>You will close all existing rooms in the ongoing session and send all participants to the next session in %1 seconds.</source>
-            <translation>Ви закриєте усі існуючі окремі кімнати в поточному сеансі, і всіх учасників буде надіслано до наступного сеансу за %1 сек.</translation>
+            <translation>Ви закриєте усі наявні окремі кімнати в поточному сеансі, і всіх учасників буде надіслано до наступного сеансу за %1 сек.</translation>
         </message>
         <message>
             <source>Join breakout room</source>
@@ -31503,7 +31503,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Call a room</source>
-            <translation>Позвонити в кімнату</translation>
+            <translation>Зателефонувати в кімнату</translation>
         </message>
         <message>
             <source>Return to note</source>
@@ -31834,15 +31834,15 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Write, manage and schedule your drafts to send them later when you’re ready!</source>
-            <translation>Напишіть повідомлення, керуйте ними й запланюйте їхню відправку на потім, коли будете готові!</translation>
+            <translation>Напишіть повідомлення, керуйте ними й запланюйте їхню надсилання на потім, коли будете готові!</translation>
         </message>
         <message>
             <source>You have no sent messages</source>
-            <translation>Немає відправлених повідомлень</translation>
+            <translation>Немає надісланих повідомлень</translation>
         </message>
         <message>
             <source>Come here after sending messages to view your message history</source>
-            <translation>Перейдіть сюди після відправки повідомлень, щоб переглянути історію повідомлень</translation>
+            <translation>Перейдіть сюди після надсилання повідомлень, щоб переглянути історію повідомлень</translation>
         </message>
         <message>
             <source>MESSAGE PREVIEW</source>
@@ -32414,7 +32414,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Forwarded message</source>
-            <translation>Пересланне повідомлення</translation>
+            <translation>Переслане повідомлення</translation>
         </message>
     </context>
     <context>
@@ -33107,7 +33107,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>I saved my backup key</source>
-            <translation>Я збережив(-ла) ключ резервної копії</translation>
+            <translation>Я зберіг(-ла) ключ резервної копії</translation>
         </message>
     </context>
     <context>
@@ -33165,7 +33165,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>You can pause or resume tracking anytime during your call. You can also review or edit billing details by clicking on the "..." button.</source>
-            <translation>Ви можете призупинити або возобновити відстеження в будь-який час під час розмови. Ви також можете переглянути або змінити деталі розрахунків, натиснувши кнопку «...».</translation>
+            <translation>Ви можете призупинити або відновити відстеження в будь-який час під час розмови. Ви також можете переглянути або змінити деталі розрахунків, натиснувши кнопку «...».</translation>
         </message>
         <message>
             <source>Start by selecting "Start tracking billable hours" from the "..." menu.</source>
@@ -33200,7 +33200,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>I saved my backup key</source>
-            <translation>Я збережив(-ла) ключ резервної копії</translation>
+            <translation>Я зберіг(-ла) ключ резервної копії</translation>
         </message>
     </context>
     <context>
@@ -33268,7 +33268,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Add a cover</source>
-            <translation>Додати обложку</translation>
+            <translation>Додати обкладинку</translation>
         </message>
         <message>
             <source>This name is already in use. Enter a different name.</source>
@@ -33337,7 +33337,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>You have reached the limit of custom avatars. Please delete an existing avatar before creating a new one.</source>
-            <translation>Ви досягли ліміту користувацьких аватарів. Видаліть існуючий аватар, перш ніж створювати новий.</translation>
+            <translation>Ви досягли ліміту користувацьких аватарів. Видаліть наявний аватар, перш ніж створювати новий.</translation>
         </message>
         <message>
             <source>Avatars</source>
@@ -33641,7 +33641,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Send message</source>
-            <translation>Відправити повідомлення</translation>
+            <translation>Надіслати повідомлення</translation>
         </message>
     </context>
     <context>
@@ -33726,7 +33726,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Pre-assigned participants who join the meeting after you change the name will not be put in a breakout room. You can manually re-assign them.</source>
-            <translation>Передвизначені учасники, які приєднаються до конференції після зміни імені, не будуть помішені в окрему кімнату. Ви можете вручно переназначити їх.</translation>
+            <translation>Передвизначені учасники, які приєднаються до конференції після зміни імені, не будуть поміщені в окрему кімнату. Ви можете вручну перепризначити їх.</translation>
         </message>
     </context>
     <context>
@@ -34074,7 +34074,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Device pending approval. Approve from an existing device or by entering a backup key.</source>
-            <translation>Пристрій очікує схвалення. Схваліть з існуючого пристрою або введіть резервний ключ.</translation>
+            <translation>Пристрій очікує схвалення. Схваліть з наявного пристрою або введіть резервний ключ.</translation>
         </message>
         <message>
             <source>This device</source>
@@ -34274,7 +34274,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Saving these breakout rooms will also save the existing configuration you created (e.g. the participants in Room 1 will be saved).</source>
-            <translation>Збереження цих окремих кімнат також збереже існуючу конфігурацію, яку ви створили (наприклад, учасники в кімнаті 1 будуть збережені).</translation>
+            <translation>Збереження цих окремих кімнат також збереже наявну конфігурацію, яку ви створили (наприклад, учасники в кімнаті 1 будуть збережені).</translation>
         </message>
         <message>
             <source>Save breakout rooms</source>
@@ -34734,7 +34734,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>This question has been answered live</source>
-            <translation>На це питання було відповідено наживо</translation>
+            <translation>На це запитання відповіли наживо</translation>
         </message>
         <message>
             <source>Anonymous attendee</source>
@@ -34789,7 +34789,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>This question has been answered live</source>
-            <translation>На це питання було відповідено наживо</translation>
+            <translation>На це запитання відповіли наживо</translation>
         </message>
         <message>
             <source>Anonymous attendee</source>
@@ -34991,7 +34991,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Unable to send fax to %1.</source>
-            <translation>Неможливо відправити факс користувачу %1.</translation>
+            <translation>Неможливо надіслати факс користувачу %1.</translation>
         </message>
         <message>
             <source>Send failed.</source>
@@ -36135,7 +36135,7 @@ fingerprint, or PIN</source>
         <name>Window_ViewAllFolders</name>
         <message>
             <source>Move to folder</source>
-            <translation>Перемістити в папку</translation>
+            <translation>Перемістити в теку</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -37077,7 +37077,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>You are moving selected voicemail to recently deleted. This action can be recovered later.</source>
-            <translation>Ви переміщаєте вибрану голосову пошту до папки "Нещодавно видалено". Цю дію можна буде відновити пізніше.</translation>
+            <translation>Ви переміщаєте вибрану голосову пошту до теки "Нещодавно видалено". Цю дію можна буде відновити пізніше.</translation>
         </message>
         <message>
             <source>Priority topics</source>
@@ -37097,7 +37097,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>You are permanently deleting all your voicemail. This action cannot be undone.</source>
-            <translation>Ви навсегда видаляєте всю вашу голосову пошту. Цю дію не можна скасувати.</translation>
+            <translation>Ви назавжди видаляєте всю вашу голосову пошту. Цю дію не можна скасувати.</translation>
         </message>
         <message>
             <source>Successfully updated the task.</source>
@@ -37289,7 +37289,7 @@ fingerprint, or PIN</source>
         <name>ConfirmDeleteCustomEmojiWindow</name>
         <message>
             <source>Deleting this emoji will be deleted for all users in this account. This action cannot be undone.</source>
-            <translation>При видаленні цього смайла він буде видалений для всіх користувачів цього облікового запису. Цю дію не можна буде скасувати.</translation>
+            <translation>При видаленні цього смайлика він буде видалений для всіх користувачів цього облікового запису. Цю дію не можна буде скасувати.</translation>
         </message>
         <message>
             <source>Delete custom emoji</source>
@@ -37351,7 +37351,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Call out or SMS</source>
-            <translation>Позвонити або надіслати SMS</translation>
+            <translation>Зателефонувати або надіслати SMS</translation>
         </message>
         <message>
             <source>Contacts</source>
@@ -37367,7 +37367,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Call out</source>
-            <translation>Позвонити</translation>
+            <translation>Зателефонувати</translation>
         </message>
         <message>
             <source>Meeting passcode:</source>
@@ -37528,7 +37528,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Incoming video call</source>
-            <translation>Вхідний відеовизов</translation>
+            <translation>Вхідний відеовиклик</translation>
         </message>
         <message>
             <source>is unavailable</source>
@@ -37572,7 +37572,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Incoming video call - canceled</source>
-            <translation>Вхідне відеоз'єднання – скасовано</translation>
+            <translation>Вхідний відеодзвінок – скасовано</translation>
         </message>
         <message>
             <source>Can you message me?</source>
@@ -37584,7 +37584,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Outgoing video call</source>
-            <translation>Вихідний відеозвінок</translation>
+            <translation>Вихідний відеодзвінок</translation>
         </message>
         <message>
             <source>I'll call you back.</source>
@@ -37859,7 +37859,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>This disclaimer was generated by your account admin.</source>
-            <translation>Цей дисклеймер був створений адміністратором вашого облікового запису.</translation>
+            <translation>Цей застереження був створений адміністратором вашого облікового запису.</translation>
         </message>
     </context>
     <context>
@@ -39352,14 +39352,14 @@ fingerprint, or PIN</source>
         <name>EmojiPanelTypeSwitcher</name>
         <message>
             <source>Emoji</source>
-            <translation>Емоджи</translation>
+            <translation>Емодзі</translation>
         </message>
     </context>
     <context>
         <name>FullEmojiPanel</name>
         <message>
             <source>Emoji</source>
-            <translation>Емоджи</translation>
+            <translation>Емодзі</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -39597,7 +39597,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Food &amp; drink</source>
-            <translation>Їжа та напитки</translation>
+            <translation>Їжа та напої</translation>
         </message>
         <message>
             <source>Frequently used</source>
@@ -39836,7 +39836,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Your voicemail has been sent</source>
-            <translation>Вашу голосову пошту відправлено</translation>
+            <translation>Вашу голосову пошту надіслано</translation>
         </message>
         <message>
             <source> (%1 files)</source>
@@ -41002,7 +41002,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Hi, you missed a call from %1 %2 at %3 on %4. Please give them a call back at your earliest convenience. Thanks!</source>
-            <translation>Привіт! Ви пропустили дзвінок від %1 %2 у %3 %4. Будь ласка, перезвоніть як можна скоріше. Дякуємо!</translation>
+            <translation>Привіт! Ви пропустили дзвінок від %1 %2 у %3 %4. Будь ласка, передзвоніть як можна скоріше. Дякуємо!</translation>
         </message>
         <message>
             <source>Share with</source>
@@ -41014,7 +41014,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Hi, you missed a call from %1 at %2 on %3. Please give them a call back at your earliest convenience. Thanks!</source>
-            <translation>Привіт! Ви пропустили дзвінок від %1 у %2 %3. Будь ласка, перезвоніть як можна скоріше. Дякуємо!</translation>
+            <translation>Привіт! Ви пропустили дзвінок від %1 у %2 %3. Будь ласка, передзвоніть як можна скоріше. Дякуємо!</translation>
         </message>
         <message>
             <source>Message </source>
@@ -41119,7 +41119,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Share to existing chat or channel</source>
-            <translation>Поділитися на існуючому чаті або каналі</translation>
+            <translation>Поділитися на наявному чаті або каналі</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -41846,7 +41846,7 @@ fingerprint, or PIN</source>
         <message>
             <source>Unable to stream your webinar to %1.
  You need to restart streaming.</source>
-            <translation>Не вдалося трансляціювати ваш вебінар на %1.
+            <translation>Не вдалося транслювати ваш вебінар на %1.
 Вам потрібно перезапустити трансляцію.</translation>
         </message>
         <message>
@@ -42233,7 +42233,7 @@ fingerprint, or PIN</source>
         <name>ScheduleToast</name>
         <message>
             <source>Your scheduling settings have been synced from your Zoom web portal</source>
-            <translation>Ваші налаштування планування синхронізовані з веб-портала Zoom</translation>
+            <translation>Ваші налаштування планування синхронізовані з вебпорталу Zoom</translation>
         </message>
         <message>
             <source>Close button</source>
@@ -43343,7 +43343,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Unable to send scheduled messages. Try again later.</source>
-            <translation>Не вдалося відправити заплановані повідомлення. Спробуйте ще раз пізніше.</translation>
+            <translation>Не вдалося надіслати заплановані повідомлення. Спробуйте ще раз пізніше.</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -43726,7 +43726,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Please edit and confirm the description for accuracy before submitting. Voicemail prioritization will use this description to identify voicemails. </source>
-            <translation>Будь ласка, відредагуйте та підтвердіть опис для точності перед поданням. Система приоритизації голосової пошти буде використовувати цей опис для визначення голосових повідомлень. </translation>
+            <translation>Будь ласка, відредагуйте та підтвердіть опис для точності перед поданням. Система пріоритизації голосової пошти буде використовувати цей опис для визначення голосових повідомлень. </translation>
         </message>
         <message>
             <source>Does this describe your topic?</source>
@@ -44692,7 +44692,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>You must select at least 1 security option. If you only select the waiting room, you must select a sub-option where users are manually admitted.</source>
-            <translation>Ви повинні вибрати принаймні один параметр безпеки. Якщо ви виберете тільки залу очікування, то повинні вибрати подпараметр, у якому організатор допускає користувачів вручну.</translation>
+            <translation>Ви повинні вибрати принаймні один параметр безпеки. Якщо ви виберете тільки залу очікування, то повинні вибрати підпараметр, у якому організатор допускає користувачів вручну.</translation>
         </message>
     </context>
     <context>
@@ -44814,7 +44814,7 @@ fingerprint, or PIN</source>
         <name>SmsDisableInputWhatsAppNotExpired</name>
         <message>
             <source>You can only send WhatsApp templates until the recipient replies. Select a template below.</source>
-            <translation>Ви можете відправляти шаблони WhatsApp лише до того, як одержувач відповість. Виберіть шаблон нижче.</translation>
+            <translation>Ви можете надсилати шаблони WhatsApp лише до того, як одержувач відповість. Виберіть шаблон нижче.</translation>
         </message>
         <message>
             <source>Select template</source>
@@ -44894,7 +44894,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Show in folder</source>
-            <translation>Показати в папці</translation>
+            <translation>Показати в теці</translation>
         </message>
         <message>
             <source>Closed caption history saved</source>
@@ -45947,11 +45947,11 @@ fingerprint, or PIN</source>
         <name>SmsOptInOutRule</name>
         <message>
             <source>Invite %1 to opt in first to start the conversation, as your admin requires</source>
-            <translation>Попросіть %1 спочатку дати згоду на розпочаття розмови, як вимагає ваш адміністратор</translation>
+            <translation>Попросіть %1 спочатку дати згоду на початок розмови, як вимагає ваш адміністратор</translation>
         </message>
         <message>
             <source>We don't know if this number has given consent. Only message this user if they have given consent.</source>
-            <translation>Ми не знаємо, чи дав цей номер згоду. Відправляйте повідомлення цьому користувачу лише якщо він дав згоду.</translation>
+            <translation>Ми не знаємо, чи дав цей номер згоду. Надсилайте повідомлення цьому користувачу лише якщо він дав згоду.</translation>
         </message>
         <message>
             <source>%1 and %2</source>
@@ -45959,7 +45959,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>You must wait for %1 to opt in before sending any other message.</source>
-            <translation>Ви мусите почекати, поки %1 дасть згоду, перш ніж відправити будь-яке інше повідомлення.</translation>
+            <translation>Ви мусите почекати, поки %1 дасть згоду, перш ніж надіслати будь-яке інше повідомлення.</translation>
         </message>
         <message>
             <source>%1 has opted out. They must opt in to start the conversation.</source>
@@ -46263,11 +46263,11 @@ fingerprint, or PIN</source>
         <name>SmsDisableGroupCtrl</name>
         <message>
             <source>You can't send or receive messages</source>
-            <translation>Ви не можете відправляти чи отримувати повідомлення</translation>
+            <translation>Ви не можете надсилати чи отримувати повідомлення</translation>
         </message>
         <message>
             <source>Contact your admin to get permission to message in a group.</source>
-            <translation>Зверніться до свого адміністратора, щоб отримати дозвіл на відправку повідомлень у групі.</translation>
+            <translation>Зверніться до свого адміністратора, щоб отримати дозвіл на надсилання повідомлень у групі.</translation>
         </message>
     </context>
     <context>
@@ -46372,7 +46372,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Request to join channel cannot be sent.</source>
-            <translation>Запит на приєднання до каналу не можна відправити.</translation>
+            <translation>Запит на приєднання до каналу не можна надіслати.</translation>
         </message>
         <message>
             <source>Request to join</source>
@@ -46400,7 +46400,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Unable to join the chat because the chat has restricted external collaboration.</source>
-            <translation>Не можна приєднатися до чату, оскільки чат має обмеження зовнішної співпраці.</translation>
+            <translation>Не можна приєднатися до чату, оскільки чат має обмеження зовнішньої співпраці.</translation>
         </message>
         <message>
             <source>By requesting to join this channel, you acknowledge that everyone in the channel and those in their organization with permission can see messages and attachments you share there, and can share them with apps and others.</source>
@@ -46438,9 +46438,9 @@ fingerprint, or PIN</source>
             <source>Send a request to the host for permission to join. Your email will be shared with the host.
 
 By joining this chat, you acknowledge that everyone in the chat and those in their organization with permission can see messages and attachments you share, and can share them with apps and others.</source>
-            <translation>Відправте запит організаторові за дозволом приєднатися. Ваша електронна адреса буде надіслана організаторові.
+            <translation>Надішліть запит організаторові за дозволом приєднатися. Ваша електронна адреса буде надіслана організаторові.
 
-Приєднуючись до цього чату, ви підтверджуєте, що всі учасники чату та сотрудники їхньої організації з відповідними дозволами можуть переглядати повідомлення та вкладення, які ви ділите, та ділитися ними з застосунками та іншими особами.</translation>
+Приєднуючись до цього чату, ви підтверджуєте, що всі учасники чату та співробітники їхньої організації з відповідними дозволами можуть переглядати повідомлення та вкладення, які ви ділите, та ділитися ними з застосунками та іншими особами.</translation>
         </message>
         <message>
             <source>You don't have permission to join this channel. Contact the channel owner for more information.</source>
@@ -46496,7 +46496,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Request to join chat was sent.</source>
-            <translation>Запит на приєднання до чату відправлено.</translation>
+            <translation>Запит на приєднання до чату надіслано.</translation>
         </message>
         <message>
             <source>This channel requires approval to join.</source>
@@ -46516,7 +46516,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Request to join chat cannot be sent.</source>
-            <translation>Запит на приєднання до чату не можна відправити.</translation>
+            <translation>Запит на приєднання до чату не можна надіслати.</translation>
         </message>
         <message>
             <source>Members outside of the host's organization are unable to join this meeting chat. Ask the host for permission to join.</source>
@@ -46677,7 +46677,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>MeetingChatPickerWindow</name>
         <message>
             <source>Send chat to…</source>
-            <translation>Відправити чат…</translation>
+            <translation>Надіслати чат…</translation>
         </message>
     </context>
     <context>
@@ -47119,7 +47119,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>on</source>
-            <translation>вкл</translation>
+            <translation>увімк</translation>
         </message>
         <message>
             <source>Switch</source>
@@ -47345,7 +47345,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Only hosts and panelists can see open questions</source>
-            <translation>Лише організатори та доповідачи можуть бачити відкриті питання</translation>
+            <translation>Лише організатори та доповідачі можуть бачити відкриті питання</translation>
         </message>
         <message>
             <source>Only hosts and co-hosts can see open questions</source>
@@ -47642,7 +47642,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>AnswerItem</name>
         <message>
             <source>This question has been answered live</source>
-            <translation>На це питання було відповідено наживо</translation>
+            <translation>На це запитання відповіли наживо</translation>
         </message>
     </context>
     <context>
@@ -48103,7 +48103,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Keep your chats organized with folders. Select one from the sidebar to view it here.</source>
-            <translation>Утримуйте чати організованими за допомогою папок. Виберіть одну з бічної панелі, щоб переглянути її тут.</translation>
+            <translation>Утримуйте чати організованими за допомогою тек. Виберіть одну з бічної панелі, щоб переглянути її тут.</translation>
         </message>
     </context>
     <context>
@@ -48182,7 +48182,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Find in folder</source>
-            <translation>Знайти в папці</translation>
+            <translation>Знайти в теці</translation>
         </message>
         <message>
             <source>Download</source>
@@ -48540,15 +48540,15 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>WindowManager</name>
         <message>
             <source>You have reached the maximum number of Docs windows. Please close some existing Docs windows before opening more.</source>
-            <translation>Ви досягли максимальної кількості вікон Документів. Будь ласка, закрийте деякі з існуючих вікон Документів перед відкриттям нових.</translation>
+            <translation>Ви досягли максимальної кількості вікон Документів. Будь ласка, закрийте деякі з наявних вікон Документів перед відкриттям нових.</translation>
         </message>
         <message>
             <source>You have reached the maximum number of Notes windows. Please close some existing Notes windows before opening more.</source>
-            <translation>Ви досягли максимальної кількості вікон Нотаток. Будь ласка, закрийте деякі з існуючих вікон Нотаток перед відкриттям нових.</translation>
+            <translation>Ви досягли максимальної кількості вікон Нотаток. Будь ласка, закрийте деякі з наявних вікон Нотаток перед відкриттям нових.</translation>
         </message>
         <message>
             <source>You have reached the maximum number of whiteboard windows. Please close some existing whiteboard windows before opening more.</source>
-            <translation>Ви досягли максимальної кількості вікон дошок. Будь ласка, закрийте деякі з існуючих вікон дошок перед відкриттям нових.</translation>
+            <translation>Ви досягли максимальної кількості вікон дошок. Будь ласка, закрийте деякі з наявних вікон дошок перед відкриттям нових.</translation>
         </message>
         <message>
             <source>Call forwarding</source>
@@ -48563,7 +48563,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>If you select a chat or channel that is starred or in another folder, it will move to this folder.</source>
-            <translation>Якщо Ви виберете чат або канал, який виділений або знаходиться в іншій папці, він буде переміщений до цієї папки.</translation>
+            <translation>Якщо Ви виберете чат або канал, який виділений або знаходиться в іншій теці, він буде переміщений до цієї теки.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -48583,7 +48583,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Edit folder</source>
-            <translation>Редагувати папку</translation>
+            <translation>Редагувати теку</translation>
         </message>
         <message>
             <source>e.g. Project Cloud</source>
@@ -48599,11 +48599,11 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Folder name</source>
-            <translation>Назва папки</translation>
+            <translation>Назва теки</translation>
         </message>
         <message>
             <source>Create folder</source>
-            <translation>Створити папку</translation>
+            <translation>Створити теку</translation>
         </message>
         <message>
             <source>(Added)</source>
@@ -48611,7 +48611,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Create a folder</source>
-            <translation>Створити папку</translation>
+            <translation>Створити теку</translation>
         </message>
     </context>
     <context>
@@ -48752,7 +48752,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Unable to send message because %1 is no longer in this meeting.</source>
-            <translation>Не вдалося відправити повідомлення, оскільки %1 більше не учасник цієї конференції.</translation>
+            <translation>Не вдалося надіслати повідомлення, оскільки %1 більше не учасник цієї конференції.</translation>
         </message>
         <message>
             <source>Waiting room chat does not support files.</source>
@@ -48883,7 +48883,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>JoinCallMe</name>
         <message>
             <source>Call your phone number to join the audio conference</source>
-            <translation>Позвоніть на цей номер, щоб приєднатися до аудіоконференції</translation>
+            <translation>Зателефонуйте на цей номер, щоб приєднатися до аудіоконференції</translation>
         </message>
         <message>
             <source>Phone number</source>
@@ -49032,7 +49032,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Show in folder</source>
-            <translation>Показати в папці</translation>
+            <translation>Показати в теці</translation>
         </message>
         <message>
             <source>Save transcript</source>
@@ -49381,11 +49381,11 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>PersonalFolderMgr</name>
         <message>
             <source>Remove from folder</source>
-            <translation>Видалити з папки</translation>
+            <translation>Видалити з теки</translation>
         </message>
         <message>
             <source>The selected chat or channel can't be added to this folder because it will exceed the limit of %1 items. Remove some chats or channels and try again.</source>
-            <translation>Вибраний чат або канал не можна додати до цієї папки, оскільки це перевищить ліміт %1 елементів. Видаліть деякі чати або канали та спробуйте ще раз.</translation>
+            <translation>Вибраний чат або канал не можна додати до цієї теки, оскільки це перевищить ліміт %1 елементів. Видаліть деякі чати або канали та спробуйте ще раз.</translation>
         </message>
         <message>
             <source>channel</source>
@@ -49393,7 +49393,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Create a folder</source>
-            <translation>Створити папку</translation>
+            <translation>Створити теку</translation>
         </message>
         <message>
             <source>Zoom Workplace</source>
@@ -49437,7 +49437,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>GroupSetting_WhoCanSendMessages</name>
         <message>
             <source>Who can send messages</source>
-            <translation>Хто може відправляти повідомлення</translation>
+            <translation>Хто може надсилати повідомлення</translation>
         </message>
         <message>
             <source>Only the channel owner and admins</source>
@@ -49526,7 +49526,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>SMS capability has been suspended for %1 due to consistent reports of spam. This suspension is part of Zoom's spam prevention policy. Please contact your admin for additional help.</source>
-            <translation>Можливість SMS для %1 було призупинено через постійні звіти про спам. Це призупинення є частиною політики Zoom щодо запобігання спаму. Будь ласка, звернітесь до свого адміністратора для додаткової допомоги.</translation>
+            <translation>Можливість SMS для %1 було призупинено через постійні звіти про спам. Це призупинення є частиною політики Zoom щодо запобігання спаму. Будь ласка, зверніться до свого адміністратора для додаткової допомоги.</translation>
         </message>
     </context>
     <context>
@@ -49856,7 +49856,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Your admin is already on it. A request to allow the number %1 was sent recently.</source>
-            <translation>Ваш адміністратор уже займається цим. Недавно було відправлено прохання дозволити номер %1.</translation>
+            <translation>Ваш адміністратор уже займається цим. Недавно було надіслано прохання дозволити номер %1.</translation>
         </message>
         <message>
             <source>Request access</source>
@@ -49872,7 +49872,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Your admin is already on it. A request to enable %1 was sent recently.</source>
-            <translation>Ваш адміністратор уже займається цим. Недавно було відправлено прохання ввімкнути %1.</translation>
+            <translation>Ваш адміністратор уже займається цим. Недавно було надіслано прохання ввімкнути %1.</translation>
         </message>
     </context>
     <context>
@@ -50452,7 +50452,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>This disclaimer was generated by your account admin.</source>
-            <translation>Цей дисклеймер був створений адміністратором вашого облікового запису.</translation>
+            <translation>Цей застереження був створений адміністратором вашого облікового запису.</translation>
         </message>
     </context>
     <context>
@@ -50649,11 +50649,11 @@ with apps and others.</source>
         </message>
         <message>
             <source>Remote control isn't supported. Enable "Allow remote interaction" when choose what to share.</source>
-            <translation>Дистанційне керування не підтримується. Увімкніть "Дозволити дистанційну взаємодію" при виборі того, що діліти.</translation>
+            <translation>Дистанційне керування не підтримується. Увімкніть "Дозволити дистанційну взаємодію" під час вибору того, чим поділитися.</translation>
         </message>
         <message>
             <source>Remote control isn't supported. Choose "Pipewire Mode (Remote Control)" in share screen settings, then allow remote interaction when choose what to share.</source>
-            <translation>Дистанційне керування не підтримується. Виберіть "Режим Pipewire (дистанційне керування)" у налаштуваннях демонстрації екрана, а потім дозвольте дистанційну взаємодію при виборі того, що діліти.</translation>
+            <translation>Дистанційне керування не підтримується. Виберіть "Режим Pipewire (дистанційне керування)" у налаштуваннях демонстрації екрана, а потім дозвольте дистанційну взаємодію під час вибору того, чим поділитися.</translation>
         </message>
     </context>
     <context>
@@ -50724,7 +50724,7 @@ with apps and others.</source>
         <name>PhoneCallFailStr</name>
         <message>
             <source>%1 may be disconnected from client, please check your desk phone connection with client.</source>
-            <translation>%1 може бути розз'єднаний від клієнта. Перевірте з'єднання стаціонарного телефону з клієнтом.</translation>
+            <translation>%1 може бути роз'єднаний від клієнта. Перевірте з'єднання стаціонарного телефону з клієнтом.</translation>
         </message>
         <message>
             <source>Call failed (code: %s).</source>
@@ -51277,7 +51277,7 @@ with apps and others.</source>
         <name>SmsDisableInputNumberRemoved</name>
         <message>
             <source>Your direct number has been removed by your admin. You cannot send messages</source>
-            <translation>Адміністратор видалив ваш прямий номер. Ви не можете відправляти повідомлення</translation>
+            <translation>Адміністратор видалив ваш прямий номер. Ви не можете надсилати повідомлення</translation>
         </message>
     </context>
     <context>
@@ -51375,7 +51375,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Show in folder</source>
-            <translation>Показати в папці</translation>
+            <translation>Показати в теці</translation>
         </message>
     </context>
     <context>
@@ -51708,7 +51708,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Breakout rooms will be closing soon.</source>
-            <translation>Окремі кімнати незабаром закроються.</translation>
+            <translation>Окремі кімнати незабаром закриються.</translation>
         </message>
     </context>
     <context>
@@ -52020,7 +52020,7 @@ with apps and others.</source>
         <name>InviteRoom</name>
         <message>
             <source>Call out</source>
-            <translation>Позвонити</translation>
+            <translation>Зателефонувати</translation>
         </message>
         <message>
             <source>Dial in</source>
@@ -52408,7 +52408,7 @@ with apps and others.</source>
         <name>TranscriptSavedSuccessNoti</name>
         <message>
             <source>View in folder</source>
-            <translation>Переглянути в папці</translation>
+            <translation>Переглянути в теці</translation>
         </message>
     </context>
     <context>
@@ -52447,7 +52447,7 @@ with apps and others.</source>
         <name>GroupSetting_Description</name>
         <message>
             <source>Let people know what this conversation is about</source>
-            <translation>Розкажіть людям, про що цей розговір</translation>
+            <translation>Розкажіть людям, про що ця розмова</translation>
         </message>
         <message>
             <source>Description (optional)</source>
