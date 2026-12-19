@@ -19,7 +19,8 @@ export function toWebClientUrl(input) {
     id = cleanId(u.searchParams.get('confno'));
   } else if (u.protocol === 'https:') {
     const m = u.pathname.match(/^\/(?:j|wc\/join)\/([^/]+)\/?$/);
-    id = m ? cleanId(decodeURIComponent(m[1])) : null;
+    if (!m) return null;
+    try { id = cleanId(decodeURIComponent(m[1])); } catch { return null; }
   } else {
     return null;
   }

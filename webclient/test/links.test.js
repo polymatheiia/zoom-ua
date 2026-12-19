@@ -52,3 +52,7 @@ test('rejects Zoom pages that are not meetings', () => {
   assert.equal(toWebClientUrl('https://zoom.us/pricing'), null);
   assert.equal(toWebClientUrl('https://zoom.us/j/abc'), null);
 });
+
+test('malformed percent-encoding returns null instead of throwing', () => {
+  assert.equal(toWebClientUrl('https://zoom.us/j/%E0%A4%A'), null);
+});

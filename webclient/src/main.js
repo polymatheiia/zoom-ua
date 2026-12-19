@@ -1,6 +1,7 @@
 import { app, BrowserWindow, ipcMain, session, shell } from 'electron';
 import fs from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { LOCALE_URL, buildLocaleResponse } from './interceptor.js';
 import { toWebClientUrl } from './links.js';
 
@@ -26,6 +27,7 @@ function recordMissing(keys) {
 }
 
 let win;
+const START_URL = pathToFileURL(path.join(here, 'start.html')).href;
 function open(link) {
   const url = toWebClientUrl(link);
   if (!url || !win) return false;
@@ -49,16 +51,20 @@ function wireSession(ses, uk) {
 function createWindow() {
   win = new BrowserWindow({
     width: 1200, height: 800, title: 'Zoom українською',
-    webPreferences: { preload: path.join(here, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: false },
+    webPreferences: { preload: path.join(here, 'preload.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true },
   });
   win.webContents.setWindowOpenHandler(({ url }) => {
     if (isZoom(url)) return { action: 'allow' };
     if (url.startsWith('https://')) shell.openExternal(url);
     return { action: 'deny' };
   });
-  win.webContents.on('will-navigate', (e, url) => {
-    if (!isZoom(url) && !url.startsWith('file:')) { e.preventDefault(); if (url.startsWith('https://')) shell.openExternal(url); }
-  });
+  const guard = (e, url) => {
+    if (isZoom(url) || url === START_URL) return;
+    e.preventDefault();
+    if (url.startsWith('https://')) shell.openExternal(url);
+  };
+  win.webContents.on('will-navigate', guard);
+  win.webContents.on('will-redirect', guard);
   win.loadFile(path.join(here, 'start.html'));
 }
 
@@ -71,7 +77,7 @@ app.on('second-instance', (_e, argv) => {
 app.on('open-url', (e, url) => { e.preventDefault(); open(url); });
 
 ipcMain.handle('join-link', (event, link) => {
-  if (!event.senderFrame.url.startsWith('file:')) return false;
+  if (event.senderFrame.url !== START_URL) return false;
   return open(link);
 });
 
