@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Zoom українською</title>
+<style>
+  :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+  body { display: grid; place-items: center; min-height: 100vh; margin: 0; }
+  main { width: min(32rem, 90vw); }
+  input { width: 100%; box-sizing: border-box; padding: .7rem; font-size: 1rem; margin: .5rem 0; }
+  button { padding: .7rem 1.4rem; font-size: 1rem; }
+  #err { color: #c0392b; min-height: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Zoom українською</h1>
+  <label for="link">Вставте посилання на конференцію</label>
+  <input id="link" autofocus placeholder="https://zoom.us/j/…">
+  <div id="err" role="alert"></div>
+  <button id="go">Приєднатися</button>
+</main>
+<script>
+  const link = document.getElementById('link'), err = document.getElementById('err');
+  async function go() {
+    err.textContent = '';
+    const ok = await window.zoomUa.joinLink(link.value);
+    if (!ok) err.textContent = 'Це не схоже на посилання на конференцію Zoom.';
+  }
+  document.getElementById('go').addEventListener('click', go);
+  link.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
+</script>
+</body>
+</html>

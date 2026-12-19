@@ -1,0 +1,84 @@
+import { app, BrowserWindow, ipcMain, session, shell } from 'electron';
+import fs from 'node:fs';
+import path from 'node:path';
+import { LOCALE_URL, buildLocaleResponse } from './interceptor.js';
+import { toWebClientUrl } from './links.js';
+
+const here = import.meta.dirname;
+const ZOOM_HOST = /(^|\.)zoom\.(us|com)$/;
+const isZoom = (url) => {
+  try { const u = new URL(url); return u.protocol === 'https:' && ZOOM_HOST.test(u.hostname); } catch { return false; }
+};
+
+function loadUk() {
+  try { return JSON.parse(fs.readFileSync(path.join(here, '..', 'data', 'uk.json'), 'utf8')); } catch { return {}; }
+}
+
+const seenMissing = new Set();
+function recordMissing(keys) {
+  const before = seenMissing.size;
+  keys.forEach((k) => seenMissing.add(k));
+  if (seenMissing.size === before) return;
+  console.log(`zoom-ua: ${seenMissing.size} strings without Ukrainian`);
+  try {
+    fs.writeFileSync(path.join(app.getPath('userData'), 'missing-keys.json'), JSON.stringify([...seenMissing].sort(), null, 1));
+  } catch { /* logging only */ }
+}
+
+let win;
+function open(link) {
+  const url = toWebClientUrl(link);
+  if (!url || !win) return false;
+  win.loadURL(url);
+  return true;
+}
+
+function wireSession(ses, uk) {
+  ses.webRequest.onBeforeSendHeaders({ urls: ['https://*.zoom.us/*', 'https://*.zoom.com/*'] }, (details, cb) => {
+    cb({ requestHeaders: { ...details.requestHeaders, 'Accept-Language': 'ru-RU' } });
+  });
+  ses.protocol.handle('https', async (request) => {
+    const res = await ses.fetch(request, { bypassCustomProtocolHandlers: true });
+    return LOCALE_URL.test(request.url) ? buildLocaleResponse(res, uk, recordMissing) : res;
+  });
+  const allowed = new Set(['media', 'display-capture', 'fullscreen', 'clipboard-sanitized-write']);
+  ses.setPermissionRequestHandler((wc, permission, cb, details) => cb(allowed.has(permission) && isZoom(details.requestingUrl)));
+  ses.setPermissionCheckHandler((wc, permission, origin) => allowed.has(permission) && isZoom(origin));
+}
+
+function createWindow() {
+  win = new BrowserWindow({
+    width: 1200, height: 800, title: 'Zoom українською',
+    webPreferences: { preload: path.join(here, 'preload.js'), contextIsolation: true, nodeIntegration: false, sandbox: false },
+  });
+  win.webContents.setWindowOpenHandler(({ url }) => {
+    if (isZoom(url)) return { action: 'allow' };
+    if (url.startsWith('https://')) shell.openExternal(url);
+    return { action: 'deny' };
+  });
+  win.webContents.on('will-navigate', (e, url) => {
+    if (!isZoom(url) && !url.startsWith('file:')) { e.preventDefault(); if (url.startsWith('https://')) shell.openExternal(url); }
+  });
+  win.loadFile(path.join(here, 'start.html'));
+}
+
+if (!app.requestSingleInstanceLock()) app.quit();
+app.on('second-instance', (_e, argv) => {
+  if (win) { if (win.isMinimized()) win.restore(); win.focus(); }
+  const link = argv.find((a) => toWebClientUrl(a));
+  if (link) open(link);
+});
+app.on('open-url', (e, url) => { e.preventDefault(); open(url); });
+
+ipcMain.handle('join-link', (event, link) => {
+  if (!event.senderFrame.url.startsWith('file:')) return false;
+  return open(link);
+});
+
+app.whenReady().then(() => {
+  wireSession(session.defaultSession, loadUk());
+  createWindow();
+  const link = process.argv.find((a) => toWebClientUrl(a));
+  if (link) open(link);
+});
+app.on('window-all-closed', () => app.quit());
