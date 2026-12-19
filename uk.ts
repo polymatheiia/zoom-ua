@@ -591,7 +591,7 @@
         </message>
         <message>
             <source>%1 couldn't request access to meeting content. It's blocked for this meeting.</source>
-            <translation>%1 не змогло запросити доступ до вмісту конференції. Доступ заблокований для цієї конференції.</translation>
+            <translation>%1 не змогло запитати доступ до вмісту конференції. Доступ заблокований для цієї конференції.</translation>
         </message>
         <message>
             <source>Changes cannot be saved because the allowed editing time has expired.</source>
@@ -919,7 +919,7 @@
         </message>
         <message>
             <source>A participant has requested to start webinar summary</source>
-            <translation>Учасник запросив запуск підсумку вебінару</translation>
+            <translation>Учасник попросив запустити підсумок вебінару</translation>
         </message>
         <message>
             <source>Default language</source>
@@ -963,7 +963,7 @@
         </message>
         <message>
             <source>Tab management</source>
-            <translation>Управління вкладками</translation>
+            <translation>Керування вкладками</translation>
         </message>
         <message>
             <source>My Notes transcription is not available in this meeting due to host settings.</source>
@@ -1083,7 +1083,7 @@
         </message>
         <message>
             <source>Custom share line appearance ringtones</source>
-            <translation>Настроювані рингтони спільних ліній</translation>
+            <translation>Налаштовані рингтони спільних ліній</translation>
         </message>
         <message>
             <source>Are you sure you want to delete this selected avatar? Your video will show in the meeting.</source>
@@ -1203,7 +1203,7 @@
         </message>
         <message>
             <source>Meeting questions cannot be requested due to this meeting's settings.</source>
-            <translation>Запитання конференції не можна запросити через налаштування цієї конференції.</translation>
+            <translation>Запит на запитання конференції неможливий через налаштування цієї конференції.</translation>
         </message>
         <message>
             <source>Use your camera</source>
@@ -2067,7 +2067,7 @@
         </message>
         <message>
             <source>A participant has requested to start meeting questions</source>
-            <translation>Учасник запросив запустити запитання в конференції</translation>
+            <translation>Учасник попросив запустити запитання в конференції</translation>
         </message>
         <message>
             <source>View in Zoom Chat</source>
@@ -2111,7 +2111,7 @@
         </message>
         <message>
             <source>Please confirm that you trust this user before granting remote control access.</source>
-            <translation>Будь ласка, підтвердьте, що Ви довіряєте цьому користувачу, перш ніж надати доступ до віддаленого управління.</translation>
+            <translation>Будь ласка, підтвердьте, що Ви довіряєте цьому користувачу, перш ніж надати доступ до віддаленого керування.</translation>
         </message>
         <message>
             <source>Packet loss - average (max)</source>
@@ -2287,7 +2287,7 @@
         </message>
         <message>
             <source>Request host to start meeting questions?</source>
-            <translation>Запросити організатора запустити запитання конференції?</translation>
+            <translation>Попросити організатора запустити запитання конференції?</translation>
         </message>
         <message>
             <source>Animate emojis</source>
@@ -2387,7 +2387,7 @@
         </message>
         <message>
             <source>Grant co-owner permissions to manage this meeting assets after the meeting.</source>
-            <translation>Надати дозволи співвласника для управління активами конференції після її завершення.</translation>
+            <translation>Надати дозволи співвласника для керування активами конференції після її завершення.</translation>
         </message>
         <message>
             <source>Transcribe without host approval</source>
@@ -2419,7 +2419,7 @@
         </message>
         <message>
             <source>Request meeting questions access</source>
-            <translation>Запросити доступ до запитань конференції</translation>
+            <translation>Запитати доступ до запитань конференції</translation>
         </message>
         <message>
             <source>End meeting</source>
@@ -2531,7 +2531,7 @@
         </message>
         <message>
             <source>Request cloud recording</source>
-            <translation>Запросити хмарний запис</translation>
+            <translation>Запитати хмарний запис</translation>
         </message>
         <message>
             <source>Personal wallpaper</source>
@@ -2551,7 +2551,7 @@
         </message>
         <message>
             <source>Manage topics</source>
-            <translation>Управління темами</translation>
+            <translation>Керування темами</translation>
         </message>
         <message>
             <source>Phone number</source>
@@ -2627,15 +2627,15 @@
         </message>
         <message>
             <source>Allow panelists and attendees to request transcribing the webinar with My Notes</source>
-            <translation>Дозволити доповідачам та учасникам запросити транскрибування вебінару за допомогою Мої нотатки</translation>
+            <translation>Дозволити доповідачам та учасникам попросити транскрибування вебінару за допомогою Мої нотатки</translation>
         </message>
         <message>
             <source>Move up</source>
-            <translation>Перемістити вверх</translation>
+            <translation>Перемістити вгору</translation>
         </message>
         <message>
             <source>A participant has requested to start meeting summary</source>
-            <translation>Учасник запросив запустити підсумок конференції</translation>
+            <translation>Учасник попросив запустити підсумок конференції</translation>
         </message>
         <message>
             <source>Hair color</source>
@@ -2667,7 +2667,7 @@
         </message>
         <message>
             <source>An interactive voice response (IVR) system allows callers to select routing options using their dial pad.</source>
-            <translation>Система інтерактивної голосової відповіді (IVR) дозволяє дзвіночадам вибирати параметри маршрутизації за допомогою клавіатури телефону.</translation>
+            <translation>Система інтерактивної голосової відповіді (IVR) дозволяє абонентам вибирати параметри маршрутизації за допомогою клавіатури телефону.</translation>
         </message>
         <message>
             <source>Webinar was ended due to inactivity</source>
@@ -2691,7 +2691,7 @@
         </message>
         <message>
             <source>Request host to start webinar summary?</source>
-            <translation>Запросити організатора запустити зведення вебінару?</translation>
+            <translation>Попросити організатора запустити зведення вебінару?</translation>
         </message>
         <message>
             <source>your collaboration session</source>
@@ -2791,7 +2791,7 @@
         </message>
         <message>
             <source>Zoom AI cannot be requested due to this webinar's settings.</source>
-            <translation>Не можна запросити Zoom AI через налаштування цього вебінару.</translation>
+            <translation>Запит Zoom AI неможливий через налаштування цього вебінару.</translation>
         </message>
         <message>
             <source>Show chat previews</source>
@@ -2933,7 +2933,7 @@
         </message>
         <message>
             <source>Keep my camera off (Meetings)</source>
-            <translation>Не включати мою камеру (конференції)</translation>
+            <translation>Не вмикати мою камеру (конференції)</translation>
         </message>
         <message>
             <source>Manage badge settings (Zoom Chat)</source>
@@ -3217,7 +3217,7 @@
         </message>
         <message>
             <source>Keep meeting controls visible</source>
-            <translation>Зберегти елементи управління конференцією видимими</translation>
+            <translation>Зберегти елементи керування конференцією видимими</translation>
         </message>
         <message>
             <source>%1 until %2</source>
@@ -3341,7 +3341,7 @@
         </message>
         <message>
             <source>A participant has requested to start Zoom AI</source>
-            <translation>Учасник запросив запустити Zoom AI</translation>
+            <translation>Учасник попросив запустити Zoom AI</translation>
         </message>
         <message>
             <source>Submit</source>
@@ -3545,7 +3545,7 @@
         </message>
         <message>
             <source>Webinar controls</source>
-            <translation>Елементи управління вебінаром</translation>
+            <translation>Елементи керування вебінаром</translation>
         </message>
         <message>
             <source>Deepfake risk detection is on</source>
@@ -3581,7 +3581,7 @@
         </message>
         <message>
             <source>Request to start Zoom AI</source>
-            <translation>Запросити запуск Zoom AI</translation>
+            <translation>Запитати запуск Zoom AI</translation>
         </message>
         <message>
             <source>Outgoing phone call</source>
@@ -3673,7 +3673,7 @@
         </message>
         <message>
             <source>Zoom AI cannot be requested due to your organization's settings.</source>
-            <translation>Неможливо запросити Zoom AI через налаштування вашої організації.</translation>
+            <translation>Запит Zoom AI неможливий через налаштування вашої організації.</translation>
         </message>
         <message>
             <source>Help requested from agent</source>
@@ -3849,7 +3849,7 @@
         </message>
         <message>
             <source>Request webinar questions</source>
-            <translation>Запросити питання вебінару</translation>
+            <translation>Запитати питання вебінару</translation>
         </message>
         <message>
             <source>Show link preview (Zoom Chat)</source>
@@ -4365,7 +4365,7 @@
         </message>
         <message>
             <source>You are about to request remote control of %1's shared content.</source>
-            <translation>Ви збираєтесь запросити дистанційне керування вмістом, який демонструє %1.</translation>
+            <translation>Ви збираєтесь запитати дистанційне керування вмістом, який демонструє %1.</translation>
         </message>
         <message>
             <source>Call queues</source>
@@ -4601,7 +4601,7 @@
         </message>
         <message>
             <source>Workforce Management</source>
-            <translation>Управління персоналом</translation>
+            <translation>Керування персоналом</translation>
         </message>
         <message>
             <source>%1 characters limit reached, alert</source>
@@ -4649,7 +4649,7 @@
         </message>
         <message>
             <source>Mute sound notifications only during Contact Center video or voice calls, Zoom meetings, and Zoom Phone calls.</source>
-            <translation>Вимкнути звукові сповіщення лише під час видеодзвінків та голосових дзвінків контакт-центру, конференцій Zoom та дзвінків Zoom Phone.</translation>
+            <translation>Вимкнути звукові сповіщення лише під час відеодзвінків та голосових дзвінків контакт-центру, конференцій Zoom та дзвінків Zoom Phone.</translation>
         </message>
         <message>
             <source>Default language translation for voicemail, call recording, call summary, and SMS</source>
@@ -4725,7 +4725,7 @@
         </message>
         <message>
             <source>A participant has requested access to webinar questions</source>
-            <translation>Учасник запросив доступ до питань вебінару</translation>
+            <translation>Учасник попросив доступ до питань вебінару</translation>
         </message>
         <message>
             <source>Show participants' videos and screen shared content on separate screens</source>
@@ -4889,7 +4889,7 @@
         </message>
         <message>
             <source>Request</source>
-            <translation>Запросити</translation>
+            <translation>Запитати</translation>
         </message>
         <message>
             <source>Host privilege granted/revoked</source>
@@ -4925,7 +4925,7 @@
         </message>
         <message>
             <source>%1's notes transcription has been stopped.</source>
-            <translation>Транскрибування замітки користувача %1 зупинено.</translation>
+            <translation>Транскрибування нотаток користувача %1 зупинено.</translation>
         </message>
         <message>
             <source>Share button behavior</source>
@@ -4989,7 +4989,7 @@
         </message>
         <message>
             <source>Unable to add %1 because the selected date conflicts with another existing holiday.</source>
-            <translation>Не вдалося додати %1, оскільки вибрана дата конфліктує з іншим днем видвілення.</translation>
+            <translation>Не вдалося додати %1, оскільки вибрана дата конфліктує з іншим святковим днем.</translation>
         </message>
         <message>
             <source>Show reactions above toolbar (Meetings)</source>
@@ -5037,7 +5037,7 @@
         </message>
         <message>
             <source>Add new holiday</source>
-            <translation>Додати новий день видвілення</translation>
+            <translation>Додати новий святковий день</translation>
         </message>
         <message>
             <source>Updated 1 minute ago</source>
@@ -5061,7 +5061,7 @@
         </message>
         <message>
             <source>Request host to start meeting summary?</source>
-            <translation>Запросити організатора запустити підсумок конференції?</translation>
+            <translation>Попросити організатора запустити підсумок конференції?</translation>
         </message>
         <message>
             <source>Description</source>
@@ -5165,7 +5165,7 @@
         </message>
         <message>
             <source>No scheduled holidays</source>
-            <translation>Немає запланованих днів видвілення</translation>
+            <translation>Немає запланованих святкових днів</translation>
         </message>
         <message>
             <source>A participant has asked you to start Zoom AI but participants may drop</source>
@@ -5201,7 +5201,7 @@
         </message>
         <message>
             <source>A participant has requested to start webinar questions</source>
-            <translation>Учасник запросив запустити питання вебінару</translation>
+            <translation>Учасник попросив запустити питання вебінару</translation>
         </message>
         <message>
             <source>Screens</source>
@@ -5289,7 +5289,7 @@
         </message>
         <message>
             <source>%1's notes transcription has been enabled.</source>
-            <translation>Транскрибування замітки користувача %1 було включено.</translation>
+            <translation>Транскрибування нотаток користувача %1 було ввімкнено.</translation>
         </message>
         <message>
             <source>Monthly on day %1</source>
@@ -5341,7 +5341,7 @@
         </message>
         <message>
             <source>You have no added apps.</source>
-            <translation>У вас немає добавлених застосунків.</translation>
+            <translation>У вас немає доданих застосунків.</translation>
         </message>
         <message>
             <source>In this mode, Zoom Assistant will not appear on screen unless the user has an incoming call or is on an active call. Zoom Assistant will disappear 5 seconds after the call ends.</source>
@@ -5553,7 +5553,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Call control actions</source>
-            <translation>Дії управління викликом</translation>
+            <translation>Дії керування викликом</translation>
         </message>
         <message>
             <source>%E - Caller ID number (in E.164 format)</source>
@@ -5581,7 +5581,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Outgoing video call</source>
-            <translation>Вихідний видеозвінок</translation>
+            <translation>Вихідний відеозвінок</translation>
         </message>
         <message>
             <source>Reset left sidebar to default (Zoom Chat)</source>
@@ -5597,7 +5597,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Display &amp; controls</source>
-            <translation>Екран і управління</translation>
+            <translation>Екран і керування</translation>
         </message>
         <message>
             <source>Hide your own video from the video gallery (Meetings)</source>
@@ -5729,7 +5729,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Request computer recording</source>
-            <translation>Запросити запис на комп'ютері</translation>
+            <translation>Запитати запис на комп'ютері</translation>
         </message>
         <message>
             <source>Your account admin has enabled location sharing for emergency services for you. This will help Zoom detect your location during an emergency call and enable location-based calling and routing features.</source>
@@ -5877,7 +5877,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Grab remote control automatically when controller idle</source>
-            <translation>Автоматично отримувати дистанційне управління, коли контролер неактивний</translation>
+            <translation>Автоматично отримувати дистанційне керування, коли контролер неактивний</translation>
         </message>
         <message>
             <source>Skip for now</source>
@@ -5949,7 +5949,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>You have to enable meeting transcript first to allow My Notes to use transcript.</source>
-            <translation>Спочатку необхідно включити трансцепт конференції, щоб дозволити розділу "Мої нотатки" його використовувати.</translation>
+            <translation>Спочатку необхідно увімкнути розшифровку конференції, щоб дозволити розділу "Мої нотатки" його використовувати.</translation>
         </message>
         <message>
             <source>Connect to operator</source>
@@ -5973,7 +5973,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Request meeting summary</source>
-            <translation>Запросити зведення конференції</translation>
+            <translation>Запитати зведення конференції</translation>
         </message>
         <message>
             <source>Register ID</source>
@@ -6333,7 +6333,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Manage tab badges</source>
-            <translation>Управління значками вкладок</translation>
+            <translation>Керування значками вкладок</translation>
         </message>
         <message>
             <source>Select all</source>
@@ -7411,7 +7411,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Remote control permission granted/revoked</source>
-            <translation>Дозвіл на віддалене управління надано/відозвано</translation>
+            <translation>Дозвіл на віддалене керування надано/відкликано</translation>
         </message>
         <message>
             <source>Copied to clipboard</source>
@@ -7515,7 +7515,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Start webinar questions</source>
-            <translation>Запустити запитання в вебінарі</translation>
+            <translation>Запустити запитання у вебінарі</translation>
         </message>
         <message>
             <source>Allow Zoom to have enhanced access to your location for emergency calls and for enabling advanced features such as location-based access and call routing.</source>
@@ -7611,7 +7611,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>A suspicious user named "%1" is requesting remote control of your computer</source>
-            <translation>Підозрілий користувач "%1" запитує віддалене управління вашим комп'ютером</translation>
+            <translation>Підозрілий користувач "%1" запитує віддалене керування вашим комп'ютером</translation>
         </message>
         <message>
             <source>your play session</source>
@@ -7647,7 +7647,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Request meeting questions</source>
-            <translation>Запросити запитання в конференції</translation>
+            <translation>Запитати запитання в конференції</translation>
         </message>
         <message>
             <source>Keep my Zoom Apps open (Meetings)</source>
@@ -7831,7 +7831,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Request webinar summary</source>
-            <translation>Запросити підсумок вебінару</translation>
+            <translation>Запитати підсумок вебінару</translation>
         </message>
         <message>
             <source>Sign in to keep chatting with the meeting participants or see your meeting recording, attachments, summary, or next steps if available.</source>
@@ -7923,7 +7923,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Webinar questions will not generate a transcript.</source>
-            <translation>Запитання в вебінарі не будуть включені до розшифровки.</translation>
+            <translation>Запитання у вебінарі не будуть включені до розшифровки.</translation>
         </message>
         <message>
             <source>Send desktop notifications for:</source>
@@ -8099,7 +8099,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Meeting controls</source>
-            <translation>Елементи управління конференцією</translation>
+            <translation>Елементи керування конференцією</translation>
         </message>
         <message>
             <source>Create voice recording</source>
@@ -8143,7 +8143,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Manage badge settings</source>
-            <translation>Управління налаштуваннями значків</translation>
+            <translation>Керування налаштуваннями значків</translation>
         </message>
         <message>
             <source>Enable Zoom AI for your account within admin meeting settings.</source>
@@ -8235,7 +8235,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>A participant has requested to turn off transcription</source>
-            <translation>Учасник запросив вимкнення розшифровки</translation>
+            <translation>Учасник попросив вимкнути розшифровку</translation>
         </message>
         <message>
             <source>External</source>
@@ -8279,7 +8279,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Request webinar questions access</source>
-            <translation>Запросити доступ до запитань в вебінарі</translation>
+            <translation>Запитати доступ до запитань у вебінарі</translation>
         </message>
         <message>
             <source>Dial local calls without dialing country and area code first.</source>
@@ -8611,7 +8611,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>All docs created in the webinar will belong to the host.</source>
-            <translation>Усі документи, створені в вебінарі, належатимуть організатору.</translation>
+            <translation>Усі документи, створені у вебінарі, належатимуть організатору.</translation>
         </message>
         <message>
             <source>When this setting is disabled, nobody can use closed captioning in the meeting</source>
@@ -10191,7 +10191,7 @@ By staying in this meeting, you consent to this meeting's {b}%v{/b} being archiv
         </message>
         <message>
             <source>Start camera control</source>
-            <translation>Розпочати управління камерою</translation>
+            <translation>Розпочати керування камерою</translation>
         </message>
         <message>
             <source>Thank you for submitting a report</source>
@@ -11123,7 +11123,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Send contact request</source>
-            <translation>Запросити у контакти</translation>
+            <translation>Надіслати запит на додавання до контактів</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -12505,7 +12505,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Smart recording is on.</source>
-            <translation>Розумний запис включено.</translation>
+            <translation>Розумний запис увімкнено.</translation>
         </message>
         <message>
             <source>Closed caption</source>
@@ -14464,7 +14464,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Computer recording is on</source>
-            <translation>Запис на комп'ютері включена</translation>
+            <translation>Запис на комп'ютері увімкнено</translation>
         </message>
         <message>
             <source>Recording features can't be started until the host has joined.</source>
@@ -14496,7 +14496,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Your account has used up all of the available cloud storage space. You can go to &lt;a href = 'fakeURL' style='color: #0E72ED'&gt;Recording Management&lt;/a&gt; web page to view details.</source>
-            <translation>Ваш облік записав всю доступну пам'ять хмарного сховища. Ви можете перейти на веб-сторінку &lt;a href = 'fakeURL' style='color: #0E72ED'&gt;Управління записами&lt;/a&gt;, щоб переглянути деталі.</translation>
+            <translation>Ваш облік записав всю доступну пам'ять хмарного сховища. Ви можете перейти на веб-сторінку &lt;a href = 'fakeURL' style='color: #0E72ED'&gt;Керування записами&lt;/a&gt;, щоб переглянути деталі.</translation>
         </message>
         <message>
             <source>Check my speaker</source>
@@ -14540,7 +14540,7 @@ By joining this meeting, you consent to your personal data related to this meeti
         </message>
         <message>
             <source>Smart recording enabled</source>
-            <translation>Розумна запис включена</translation>
+            <translation>Розумний запис увімкнено</translation>
         </message>
         <message>
             <source>Record settings</source>
@@ -17114,7 +17114,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Click to upload, drop, or paste a file here</source>
-            <translation>Нажміть для завантаження, перетягніть або вставте файл сюди</translation>
+            <translation>Натисніть для завантаження, перетягніть або вставте файл сюди</translation>
         </message>
         <message>
             <source>Save as draft</source>
@@ -19086,7 +19086,7 @@ You can delete your faceprint and reference image at any time in your profile se
         </message>
         <message>
             <source>Click to upload, drop, or paste a file here</source>
-            <translation>Нажміть для завантаження, перетягніть або вставте файл сюди</translation>
+            <translation>Натисніть для завантаження, перетягніть або вставте файл сюди</translation>
         </message>
         <message>
             <source>State/Province/Territory</source>
@@ -21666,7 +21666,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>This device is unmanaged and cannot access certain Zoom Phone content.</source>
-            <translation>Цей пристрій не управляється і не має доступу до певного вмісту Zoom Phone.</translation>
+            <translation>Цей пристрій не керується і не має доступу до певного вмісту Zoom Phone.</translation>
         </message>
         <message>
             <source>You cannot start a new conversation because your number is not enabled for SMS. Please reach out to your admin.</source>
@@ -21955,7 +21955,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Manage group chats and channels</source>
-            <translation>Управління груповими чатами та каналами</translation>
+            <translation>Керування груповими чатами та каналами</translation>
         </message>
     </context>
     <context>
@@ -22353,7 +22353,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Request remote control</source>
-            <translation>Запросити дистанційне керування</translation>
+            <translation>Запитати дистанційне керування</translation>
         </message>
         <message>
             <source>Spotlight this share</source>
@@ -23020,7 +23020,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Request camera control</source>
-            <translation>Запросити керування камерою</translation>
+            <translation>Запитати керування камерою</translation>
         </message>
         <message>
             <source>Pin to first screen</source>
@@ -23096,7 +23096,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Start camera control</source>
-            <translation>Розпочати управління камерою</translation>
+            <translation>Розпочати керування камерою</translation>
         </message>
         <message>
             <source>Press ESC or double-click to exit full screen mode</source>
@@ -23172,7 +23172,7 @@ Fill - The image will cover the entire background of the %1.</source>
         </message>
         <message>
             <source>Request share</source>
-            <translation>Запросити демонстрацію екрана</translation>
+            <translation>Запитати демонстрацію екрана</translation>
         </message>
         <message>
             <source>Float over gallery</source>
@@ -25222,7 +25222,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Camera control group</source>
-            <translation>Група управління камерою</translation>
+            <translation>Група керування камерою</translation>
         </message>
         <message>
             <source>Invite new contact</source>
@@ -28270,7 +28270,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Keyboard shortcuts can be used to manage commands for Zoom Workplace. Check the global shortcut box to manage these commands even when Zoom is not in focus.</source>
-            <translation>Можна використовувати скорочення клавіатури для управління командами Zoom Workplace. Установіть прапорець «Глобальне скорочення», щоб керувати цими командами, навіть коли Zoom не в фокусі.</translation>
+            <translation>Можна використовувати скорочення клавіатури для керування командами Zoom Workplace. Установіть прапорець «Глобальне скорочення», щоб керувати цими командами, навіть коли Zoom не в фокусі.</translation>
         </message>
         <message>
             <source>Keyboard shortcuts</source>
@@ -29111,7 +29111,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>%1 requested to share meeting content with their app.</source>
-            <translation>%1 запросив дозвіл поділитися матеріалами конференції зі своїм застосунком.</translation>
+            <translation>%1 запитав дозвіл поділитися матеріалами конференції зі своїм застосунком.</translation>
         </message>
         <message>
             <source>Dismiss</source>
@@ -29127,7 +29127,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Participants requested to share meeting content with %1 apps.</source>
-            <translation>Учасники запросили дозвіл поділитися матеріалами конференції з %1 застосунками.</translation>
+            <translation>Учасники запитали дозвіл поділитися матеріалами конференції з %1 застосунками.</translation>
         </message>
     </context>
     <context>
@@ -30775,7 +30775,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Request live transcription</source>
-            <translation>Запросити живий транскрипт</translation>
+            <translation>Запитати живий транскрипт</translation>
         </message>
         <message>
             <source>A participant requests that live transcription be enabled for the meeting</source>
@@ -31981,7 +31981,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Meeting control admin</source>
-            <translation>Адміністратор управління конференцією</translation>
+            <translation>Адміністратор керування конференцією</translation>
         </message>
         <message>
             <source>%1 people entered the waiting room</source>
@@ -32246,7 +32246,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>More options to manage all participants</source>
-            <translation>Більше можливостей для управління усіма учасниками</translation>
+            <translation>Більше можливостей для керування усіма учасниками</translation>
         </message>
     </context>
     <context>
@@ -32730,7 +32730,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Select panelists you want to move to webinar</source>
-            <translation>Виберіть доповідачів, яких ви хочете перемістити в вебінар</translation>
+            <translation>Виберіть доповідачів, яких ви хочете перемістити у вебінар</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -33005,7 +33005,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Clinical Note is on</source>
-            <translation>Медичні нотатки включені</translation>
+            <translation>Медичні нотатки увімкнені</translation>
         </message>
     </context>
     <context>
@@ -33390,7 +33390,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Choose the length of time you'd like %1 to be able to manage these controls. You can always change this later in your settings.</source>
-            <translation>Виберіть тривалість часу, протягом якого користувач %1 матиме змогу керувати цими елементами управління. Ви завжди можете змінити це пізніше у налаштуваннях.</translation>
+            <translation>Виберіть тривалість часу, протягом якого користувач %1 матиме змогу керувати цими елементами керування. Ви завжди можете змінити це пізніше у налаштуваннях.</translation>
         </message>
         <message>
             <source>Always</source>
@@ -33402,7 +33402,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Allow %1 to manage call control actions on your behalf?</source>
-            <translation>Дозволити користувачу %1 керувати діями управління дзвінками від вашого імені?</translation>
+            <translation>Дозволити користувачу %1 керувати діями керування дзвінками від вашого імені?</translation>
         </message>
         <message>
             <source>Set this device as default</source>
@@ -35928,7 +35928,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Extension-only users may not forward calls to external numbers.</source>
-            <translation>Користувачі тільки з добавками не можуть переспрямовувати дзвінки на зовнішні номери.</translation>
+            <translation>Користувачі лише з внутрішніми номерами не можуть переспрямовувати дзвінки на зовнішні номери.</translation>
         </message>
         <message>
             <source>Forward to a name, number or extension</source>
@@ -35976,7 +35976,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Forward to voicemail or videomail</source>
-            <translation>Переадресувати на голосову пошту або видеопошту</translation>
+            <translation>Переадресувати на голосову пошту або відеопошту</translation>
         </message>
         <message>
             <source>When a call is forwarded to an external number, the receiver needs to press 1 before connecting the call. Enable this option to ensure that forwarded calls won't reach the voicemail box for the external number.</source>
@@ -35984,7 +35984,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Forward your calls to another number or extension. You will be opted out of active call queues and shared line groups when call forwarding is turned on.</source>
-            <translation>Переспрямовуйте дзвінки на інший номер або добавок. При включенні переспрямування дзвінків ви будете виключені з активних черг дзвінків і груп спільних ліній.</translation>
+            <translation>Переспрямовуйте дзвінки на інший номер або внутрішній номер. При ввімкненні переспрямування дзвінків ви будете виключені з активних черг дзвінків і груп спільних ліній.</translation>
         </message>
         <message>
             <source>Turn on</source>
@@ -37584,7 +37584,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Outgoing video call</source>
-            <translation>Вихідний видеозвінок</translation>
+            <translation>Вихідний відеозвінок</translation>
         </message>
         <message>
             <source>I'll call you back.</source>
@@ -41947,7 +41947,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Co-host has stopped your video</source>
-            <translation>Співорганізатор зупинив Ваше видео</translation>
+            <translation>Співорганізатор зупинив Ваше відео</translation>
         </message>
         <message>
             <source>%1 declined to be promoted to a panelist</source>
@@ -41971,7 +41971,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>%1 denied your request for application control.</source>
-            <translation>%1 відхилив(-ла) ваш запит на управління застосунком.</translation>
+            <translation>%1 відхилив(-ла) ваш запит на керування застосунком.</translation>
         </message>
         <message>
             <source>Host has approved your computer recording request. Computer recording has started.</source>
@@ -42023,7 +42023,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Your microphone is muted to focus on %1 as the spotlight video.</source>
-            <translation>Ваш мікрофон приглушений, щоб виділити видео %1.</translation>
+            <translation>Ваш мікрофон приглушений, щоб виділити відео %1.</translation>
         </message>
         <message>
             <source>Zoom cannot detect the sound from your microphone %1</source>
@@ -42063,7 +42063,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>The host has spotlighted your video for everyone.</source>
-            <translation>Організатор виділив ваше видео для усіх.</translation>
+            <translation>Організатор виділив ваше відео для усіх.</translation>
         </message>
         <message>
             <source>Click to start the mouse/keyboard control of the shared screen.</source>
@@ -42139,7 +42139,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>This meeting is being controlled by an admin.</source>
-            <translation>Цією конференцією управляє адміністратор.</translation>
+            <translation>Цією конференцією керує адміністратор.</translation>
         </message>
         <message>
             <source>The host has changed your interpretation language.</source>
@@ -42956,11 +42956,11 @@ fingerprint, or PIN</source>
         <name>SupportUserList</name>
         <message>
             <source>Those participants who cannot accept remote control are not listed</source>
-            <translation>Учасники, які не можуть приймати дистанційне управління, не наведені в списку</translation>
+            <translation>Учасники, які не можуть приймати дистанційне керування, не наведені в списку</translation>
         </message>
         <message>
             <source>Request desktop control</source>
-            <translation>Запросити управління робочим столом</translation>
+            <translation>Запитати керування робочим столом</translation>
         </message>
         <message>
             <source>Select a participant</source>
@@ -42968,11 +42968,11 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Request computer restart</source>
-            <translation>Запросити перезавантаження комп'ютера</translation>
+            <translation>Запитати перезавантаження комп'ютера</translation>
         </message>
         <message>
             <source>Request application control</source>
-            <translation>Запросити управління застосунком</translation>
+            <translation>Запитати керування застосунком</translation>
         </message>
         <message>
             <source>Those participants who cannot accept computer restart are not listed</source>
@@ -43063,23 +43063,23 @@ fingerprint, or PIN</source>
         <name>RemoteSupportMgr</name>
         <message>
             <source>Request desktop control</source>
-            <translation>Запросити управління робочим столом</translation>
+            <translation>Запитати керування робочим столом</translation>
         </message>
         <message>
             <source>Request computer restart</source>
-            <translation>Запросити перезавантаження комп'ютера</translation>
+            <translation>Запитати перезавантаження комп'ютера</translation>
         </message>
         <message>
             <source>Request application control</source>
-            <translation>Запросити управління застосунком</translation>
+            <translation>Запитати керування застосунком</translation>
         </message>
         <message>
             <source>Request application control…</source>
-            <translation>Запросити контроль застосунку…</translation>
+            <translation>Запитати контроль застосунку…</translation>
         </message>
         <message>
             <source>Please confirm that you trust this user before granting remote control access.</source>
-            <translation>Будь ласка, підтвердьте, що Ви довіряєте цьому користувачу, перш ніж надати доступ до віддаленого управління.</translation>
+            <translation>Будь ласка, підтвердьте, що Ви довіряєте цьому користувачу, перш ніж надати доступ до віддаленого керування.</translation>
         </message>
         <message>
             <source>I confirm that I know and trust this user</source>
@@ -43087,11 +43087,11 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Request computer restart…</source>
-            <translation>Запросити перезавантаження комп'ютера…</translation>
+            <translation>Запитати перезавантаження комп'ютера…</translation>
         </message>
         <message>
             <source>Request desktop control…</source>
-            <translation>Запросити контроль робочого столу…</translation>
+            <translation>Запитати контроль робочого столу…</translation>
         </message>
         <message>
             <source>Stop remote support</source>
@@ -43119,7 +43119,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>A suspicious user named "%1" is requesting remote control of your computer</source>
-            <translation>Підозрілий користувач "%1" запитує віддалене управління вашим комп'ютером</translation>
+            <translation>Підозрілий користувач "%1" запитує віддалене керування вашим комп'ютером</translation>
         </message>
     </context>
     <context>
@@ -43153,7 +43153,7 @@ fingerprint, or PIN</source>
         <name>RequestLiveTranscript</name>
         <message>
             <source>Request that the host enable live transcription for the meeting?</source>
-            <translation>Запросити у організатора увімкнути живу транскрипцію для конференції?</translation>
+            <translation>Попросити організатора увімкнути живу транскрипцію для конференції?</translation>
         </message>
         <message>
             <source>Ask anonymously</source>
@@ -43165,7 +43165,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Request</source>
-            <translation>Запросити</translation>
+            <translation>Запитати</translation>
         </message>
         <message>
             <source>Zoom Workplace</source>
@@ -43180,7 +43180,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Meeting questions cannot be requested due to this meeting's settings.</source>
-            <translation>Запитання конференції не можна запросити через налаштування цієї конференції.</translation>
+            <translation>Запит на запитання конференції неможливий через налаштування цієї конференції.</translation>
         </message>
         <message>
             <source>Your account type does not support Zoom AI in Breakout Rooms. Contact your account admin to upgrade this feature.</source>
@@ -43220,11 +43220,11 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Zoom AI has been turned on.</source>
-            <translation>Функції Zoom AI були включені.</translation>
+            <translation>Функції Zoom AI було ввімкнено.</translation>
         </message>
         <message>
             <source>Zoom AI cannot be requested due to your organization's settings.</source>
-            <translation>Неможливо запросити Zoom AI через налаштування вашої організації.</translation>
+            <translation>Запит Zoom AI неможливий через налаштування вашої організації.</translation>
         </message>
         <message>
             <source>This webinar is live</source>
@@ -45544,7 +45544,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Start camera control</source>
-            <translation>Розпочати управління камерою</translation>
+            <translation>Розпочати керування камерою</translation>
         </message>
     </context>
     <context>
@@ -46112,7 +46112,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Device management for encryption</source>
-            <translation>Управління пристроями для шифрування</translation>
+            <translation>Керування пристроями для шифрування</translation>
         </message>
         <message>
             <source>Zoom will use your image to identify you when you use Zoom services.</source>
@@ -47079,7 +47079,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>Not allowed to turn on.</source>
-            <translation>Не дозволено включати.</translation>
+            <translation>Не дозволено вмикати.</translation>
         </message>
         <message>
             <source>Level 1</source>
@@ -47961,7 +47961,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         </message>
         <message>
             <source>This device is unmanaged and cannot access certain Zoom Phone content.</source>
-            <translation>Цей пристрій не управляється і не має доступу до певного вмісту Zoom Phone.</translation>
+            <translation>Цей пристрій не керується і не має доступу до певного вмісту Zoom Phone.</translation>
         </message>
         <message>
             <source>Recently deleted</source>
@@ -49404,7 +49404,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>SmsDisableInputNumberDisable</name>
         <message>
             <source>Your number is not enabled for SMS. Please reach out to your admin to enable this feature.</source>
-            <translation>Ваш номер не включений для SMS. Зверніться до адміністратора, щоб увімкнути цю функцію.</translation>
+            <translation>Ваш номер не ввімкнений для SMS. Зверніться до адміністратора, щоб увімкнути цю функцію.</translation>
         </message>
     </context>
     <context>
@@ -49860,7 +49860,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Request access</source>
-            <translation>Запросити доступ</translation>
+            <translation>Запитати доступ</translation>
         </message>
         <message>
             <source>Your Zoom Phone admin has been notified by email to enable calling to %1.</source>
@@ -49978,7 +49978,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Request host approval to share meeting content with this app.</source>
-            <translation>Запросіть схвалення організатора для надання вмісту конференції цьому застосунку.</translation>
+            <translation>Попросіть схвалення організатора для надання вмісту конференції цьому застосунку.</translation>
         </message>
         <message>
             <source>Send request</source>
@@ -50963,7 +50963,7 @@ with apps and others.</source>
         </message>
         <message>
             <source>Real-time translation is available with the Customer Engagement Pack. Request access from your admin.</source>
-            <translation>Переклад у реальному часі доступний з пакетом Customer Engagement Pack. Запросіть доступ у свого адміністратора.</translation>
+            <translation>Переклад у реальному часі доступний з пакетом Customer Engagement Pack. Запитайте доступ у свого адміністратора.</translation>
         </message>
         <message>
             <source>Enable translation</source>
@@ -51430,7 +51430,7 @@ with apps and others.</source>
         <name>PageNewCallLog</name>
         <message>
             <source>This device is unmanaged and cannot access certain Zoom Phone content.</source>
-            <translation>Цей пристрій не управляється і не має доступу до певного вмісту Zoom Phone.</translation>
+            <translation>Цей пристрій не керується і не має доступу до певного вмісту Zoom Phone.</translation>
         </message>
         <message>
             <source>Recently deleted</source>
@@ -52429,7 +52429,7 @@ with apps and others.</source>
         <name>DragBtnLiveScript</name>
         <message>
             <source>Request live transcription</source>
-            <translation>Запросити живий транскрипт</translation>
+            <translation>Запитати живий транскрипт</translation>
         </message>
     </context>
     <context>
