@@ -1,0 +1,14 @@
+{
+ "Прочитать": "Прослухати",
+ "Введите код Captcha": "Введіть код капчі",
+ "Приблизить CAPTCHA": "Наблизити CAPTCHA",
+ "Переключить на звуковую проверку CAPTCHA": "Перемкнути на звукову перевірку CAPTCHA",
+ "Переключить на визуальную проверку CAPTCHA": "Перемкнути на візуальну перевірку CAPTCHA",
+ "Обновить CAPTCHA": "Оновити CAPTCHA",
+ "Воспроизвести звуковую проверку CAPTCHA": "Відтворити звукову перевірку CAPTCHA",
+ "Изображение CAPTCHA обновлено": "Зображення CAPTCHA оновлено",
+ "Звук CAPTCHA обновлен": "Звук CAPTCHA оновлено",
+ "Для защиты Zoom используется система reCAPTCHA. На приложение Zoom распространяются <a href=\"https://policies.google.com/privacy\" target=\"_blank\">политика конфиденциальности</a> и <a href=\"https://policies.google.com/terms\"  target=\"_blank\">условия обслуживания</a> Google.": "Для захисту Zoom використовується система reCAPTCHA. На застосунок Zoom поширюються <a href=\"https://policies.google.com/privacy\" target=\"_blank\">політика конфіденційності</a> та <a href=\"https://policies.google.com/terms\"  target=\"_blank\">умови обслуговування</a> Google.",
+ "Для защиты Zoom используется система Cloudflare. На приложение Zoom распространяются <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\">политика конфиденциальности</a> и <a href=\"https://www.cloudflare.com/website-terms/\" target=\"_blank\">условия обслуживания</a> этой системы.": "Для захисту Zoom використовується система Cloudflare. На застосунок Zoom поширюються <a href=\"https://www.cloudflare.com/privacypolicy/\" target=\"_blank\">політика конфіденційності</a> та <a href=\"https://www.cloudflare.com/website-terms/\" target=\"_blank\">умови обслуговування</a> цієї системи.",
+ "Zoom использует защиту hCaptcha, на которую распространяются <a href=\"https://hcaptcha.com/privacy\" target=\"_blank\">Политика конфиденциальности</a> и <a href=\"https://hcaptcha.com/terms\" target=\"_blank\">Условия обслуживания</a>.": "Zoom використовує захист hCaptcha, на який поширюються <a href=\"https://hcaptcha.com/privacy\" target=\"_blank\">Політика конфіденційності</a> та <a href=\"https://hcaptcha.com/terms\" target=\"_blank\">Умови обслуговування</a>."
+}

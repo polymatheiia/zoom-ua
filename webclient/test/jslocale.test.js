@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { PORTAL_LOCALE_URL, portalApp, transformModule, buildPortalResponse } from '../src/jslocale.js';
+import { PORTAL_LOCALE_URL, portalApp, transformModule, buildPortalResponse, BUNDLE_URL, transformBundle, buildBundleResponse } from '../src/jslocale.js';
 
 const SRC = 'const e={"ru-RU":{common:{continue:"Продолжить",hello:"Привет, {name}!"},a:{"b-c":"Строка \\"x\\""}}};export{e as default};';
 
@@ -68,4 +68,48 @@ test('JSON.parse template shape: untouched when nothing is translated, null on o
   assert.equal(transformModule(JSON_SRC, {}, 'x').code, JSON_SRC);
   assert.equal(transformModule('const e=JSON.parse(`{"a":"\\n"}`);export{e as default};', {}, 'x'), null);
   assert.equal(transformModule('const e=JSON.parse(`{"a":"${x}"}`);', {}, 'x'), null);
+});
+
+// Russian text hardcoded in Zoom's shared JS bundles (e.g. the captcha policy line). Matched by the
+// literal's own text, not by file name, so a new bundle hash does not matter.
+const BUNDLE = "x={captcha:{refresh:\"Обновить CAPTCHA\",n:\"{count} из {total}\"},policy:'Для защиты Zoom. <a href=\"/p\" target=\"_blank\">политика</a> Google.',other:'Для защиты Zoom. политика'};";
+
+test('bundle URL pattern: JS under fe-static/<app>/js, not locales or other hosts', () => {
+  assert.ok(BUNDLE_URL.test('https://st1.zoom.us/fe-static/fe-signup-login-active-v3/js/ui.CKfFmsm2.js'));
+  assert.ok(!BUNDLE_URL.test('https://st1.zoom.us/fe-static/x/locales/ru-RU.abc.js'));
+  assert.ok(!BUNDLE_URL.test('https://evil.com/fe-static/x/js/ui.abc.js'));
+});
+
+test('bundle: replaces whole literals, keeps the quote style and tags, reports Cyrillic literals left over', () => {
+  const map = {
+    'Обновить CAPTCHA': 'Оновити CAPTCHA',
+    'Для защиты Zoom. <a href="/p" target="_blank">политика</a> Google.': 'Для захисту Zoom. <a href="/p" target="_blank">політика</a> Google.',
+  };
+  const r = transformBundle(BUNDLE, map);
+  assert.equal(r.code, BUNDLE.replace('Обновить CAPTCHA', 'Оновити CAPTCHA').replace('Для защиты Zoom. <a href="/p" target="_blank">политика</a> Google.', 'Для захисту Zoom. <a href="/p" target="_blank">політика</a> Google.'));
+  assert.deepEqual(r.missing.sort(), ['Для защиты Zoom. политика', '{count} из {total}'].sort());
+});
+
+test('bundle: refuses replacements that would break the literal or lose placeholders/tags', () => {
+  const map = {
+    'Обновить CAPTCHA': 'Оновити "CAPTCHA"',                       // contains the surrounding quote
+    '{count} из {total}': '{count}',                               // placeholder lost
+    'Для защиты Zoom. <a href="/p" target="_blank">политика</a> Google.': 'Для захисту Zoom. політика Google.', // tags lost
+  };
+  assert.equal(transformBundle(BUNDLE, map).code, BUNDLE);
+});
+
+test('bundle: no change when the map is empty or the text is gone', () => {
+  assert.equal(transformBundle(BUNDLE, {}).code, BUNDLE);
+  assert.equal(transformBundle(BUNDLE, { 'Нет такого': 'Немає такого' }).code, BUNDLE);
+});
+
+test('bundle response: rewritten, original on non-200 or when nothing changed', async () => {
+  const url = 'https://st1.zoom.us/fe-static/x/js/ui.h.js';
+  let missing;
+  const res = await buildBundleResponse(new Response(BUNDLE, { status: 200 }), url, { 'Обновить CAPTCHA': 'Оновити CAPTCHA' }, (m) => { missing = m; });
+  assert.match(await res.text(), /Оновити CAPTCHA/);
+  assert.ok(missing.includes('{count} из {total}'));
+  const nf = new Response('x', { status: 404 });
+  assert.equal(await buildBundleResponse(nf, url, {}, () => {}), nf);
 });
