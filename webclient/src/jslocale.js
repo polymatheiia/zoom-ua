@@ -184,19 +184,19 @@ const safeInside = (value, q) => !value.includes(q) && !value.includes('\n') && 
 
 export function transformBundle(src, map) {
   let code = src;
+  const done = new Set();
   for (const [ru, uk] of Object.entries(map)) {
     if (typeof uk !== 'string' || uk === '' || !samePh(uk, ru) || tags(uk) !== tags(ru)) continue;
     for (const q of ['"', "'", '`']) {
       if (!safeInside(uk, q)) continue;
       const needle = q + ru + q;
-      if (code.includes(needle)) code = code.split(needle).join(q + uk + q);
+      if (code.includes(needle)) { code = code.split(needle).join(q + uk + q); done.add(ru); }
     }
   }
   const missing = new Set();
-  const covered = new Set(Object.keys(map));
   for (const m of src.matchAll(LITERAL)) {
     const body = m[1] ?? m[2] ?? m[3] ?? '';
-    if (CYRILLIC.test(body) && !(covered.has(body) && code.indexOf(body) === -1)) missing.add(body);
+    if (CYRILLIC.test(body) && !done.has(body)) missing.add(body);
   }
   return { code, missing: [...missing] };
 }

@@ -113,3 +113,10 @@ test('bundle response: rewritten, original on non-200 or when nothing changed', 
   const nf = new Response('x', { status: 404 });
   assert.equal(await buildBundleResponse(nf, url, {}, () => {}), nf);
 });
+
+test('bundle: a translated literal is not reported as missing, even when its text is a substring of another literal or the translation is spelled the same', () => {
+  const src = 'a={d:"Вс",e:"Всё готово",f:"Вт",g:"1 цифра",h:"Нет"};';
+  const r = transformBundle(src, { 'Вс': 'Нд', 'Вт': 'Вт', '1 цифра': '1 цифра' });
+  assert.equal(r.code, 'a={d:"Нд",e:"Всё готово",f:"Вт",g:"1 цифра",h:"Нет"};');
+  assert.deepEqual(r.missing.sort(), ['Всё готово', 'Нет'].sort());
+});
