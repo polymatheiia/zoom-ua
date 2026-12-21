@@ -21,6 +21,7 @@
     "files": [
       "src/**",
       "data/uk.json",
+      "data/uk-portal.json",
       "package.json"
     ],
     "directories": {
