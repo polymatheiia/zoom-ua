@@ -441,7 +441,7 @@
  "fe-signup-login-active-v3::unified_captcha.desc1": "Ми виявили незвичний трафік із вашого пристрою. Це діалогове вікно допомагає нам перевірити, хто надсилає запити: людина чи бот.",
  "fe-signup-login-active-v3::verification_code.send_code": "Надіслати код",
  "fe-signup-login-active-v3::verification_code.send_limit_reached": "Досягнуто максимальної кількості надісланих кодів. Повторіть спробу через 30 хвилин або увійдіть за допомогою пароля.",
- "fe-signup-login-active-v3::footer_links.terms": "Умови",
+ "fe-signup-login-active-v3::footer_links.terms": "Умови використання",
  "fe-signup-login-active-v3::footer_links.privacy": "Конфіденційність",
  "fe-signup-login-active-v3::mfa.title": "Двоетапна перевірка",
  "fe-signup-login-active-v3::mfa.verify": "Перевірити",
