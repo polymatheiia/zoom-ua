@@ -22,6 +22,7 @@
       "src/**",
       "data/uk.json",
       "data/uk-portal.json",
+      "data/uk-bundle.json",
       "package.json"
     ],
     "directories": {

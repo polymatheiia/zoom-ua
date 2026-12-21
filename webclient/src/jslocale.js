@@ -172,3 +172,46 @@ export async function buildPortalResponse(original, url, uk, onSeen) {
   headers.set('content-type', 'text/javascript; charset=utf-8');
   return new Response(r.code, { status: 200, headers });
 }
+
+// Russian text hardcoded in Zoom's shared JS bundles (fe-static/<app>/js/*.js), such as the captcha
+// policy line. Matched by the literal's own text, so a new bundle hash does not matter.
+export const BUNDLE_URL = /^https:\/\/st\d+\.zoom\.us\/fe-static\/([^/]+)\/js\/[\w.-]+\.js(\?.*)?$/;
+
+const CYRILLIC = /[А-Яа-яЁё]/;
+const LITERAL = /"((?:[^"\\\n]|\\.)*)"|'((?:[^'\\\n]|\\.)*)'|`((?:[^`\\]|\\.)*)`/g;
+const tags = (s) => (s.match(/<[^>]+>/g) ?? []).sort().join('|');
+const safeInside = (value, q) => !value.includes(q) && !value.includes('\n') && /^(?:[^\\]|\\xa0)*$/.test(value);
+
+export function transformBundle(src, map) {
+  let code = src;
+  for (const [ru, uk] of Object.entries(map)) {
+    if (typeof uk !== 'string' || uk === '' || !samePh(uk, ru) || tags(uk) !== tags(ru)) continue;
+    for (const q of ['"', "'", '`']) {
+      if (!safeInside(uk, q)) continue;
+      const needle = q + ru + q;
+      if (code.includes(needle)) code = code.split(needle).join(q + uk + q);
+    }
+  }
+  const missing = new Set();
+  const covered = new Set(Object.keys(map));
+  for (const m of src.matchAll(LITERAL)) {
+    const body = m[1] ?? m[2] ?? m[3] ?? '';
+    if (CYRILLIC.test(body) && !(covered.has(body) && code.indexOf(body) === -1)) missing.add(body);
+  }
+  return { code, missing: [...missing] };
+}
+
+export async function buildBundleResponse(original, url, map, onMissing) {
+  if (original.status !== 200 || !BUNDLE_URL.test(url)) return original;
+  let text;
+  try { text = await original.clone().text(); } catch { return original; }
+  if (!CYRILLIC.test(text)) return original;
+  const r = transformBundle(text, map);
+  onMissing(r.missing);
+  if (r.code === text) return original;
+  const headers = new Headers(original.headers);
+  headers.delete('content-length');
+  headers.delete('content-encoding');
+  headers.set('content-type', 'text/javascript; charset=utf-8');
+  return new Response(r.code, { status: 200, headers });
+}
