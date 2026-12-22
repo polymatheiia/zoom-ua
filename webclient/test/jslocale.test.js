@@ -120,3 +120,12 @@ test('bundle: a translated literal is not reported as missing, even when its tex
   assert.equal(r.code, 'a={d:"Нд",e:"Всё готово",f:"Вт",g:"1 цифра",h:"Нет"};');
   assert.deepEqual(r.missing.sort(), ['Всё готово', 'Нет'].sort());
 });
+
+test('bundle: English text listed in the map is translated in a file that has no Russian', async () => {
+  const url = 'https://st1.zoom.us/fe-static/fe-signup-login-active-v3/js/age-gating.abc.js';
+  const map = { 'Use a 4-digit year.': 'Рік' };
+  const res = await buildBundleResponse(new Response('a=b?"Enter":"Use a 4-digit year."', { status: 200 }), url, map, () => {});
+  assert.equal(await res.text(), 'a=b?"Enter":"Рік"');
+  const none = new Response('a="Enter"', { status: 200 });
+  assert.equal(await buildBundleResponse(none, url, map, () => {}), none);
+});
