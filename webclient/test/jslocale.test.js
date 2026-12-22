@@ -129,3 +129,13 @@ test('bundle: English text listed in the map is translated in a file that has no
   const none = new Response('a="Enter"', { status: 200 });
   assert.equal(await buildBundleResponse(none, url, map, () => {}), none);
 });
+
+test('bundle: Zoom\'s "first letter uppercase" helper is made to work for Cyrillic', async () => {
+  const url = 'https://st1.zoom.us/fe-static/fe-signup-login-active-v3/js/router-guards.abc.js';
+  const src = 'function o(e){return typeof e!="string"?e:e.toLowerCase().replace(/(\\b\\w)/,t=>t.toUpperCase())}';
+  const res = await buildBundleResponse(new Response(src, { status: 200 }), url, {}, () => {});
+  const fn = new Function(`${await res.text()};return o`)();
+  assert.equal(fn('Вхід'), 'Вхід');
+  assert.equal(fn('УВІЙТИ'), 'Увійти');
+  assert.equal(fn('SIGN in'), 'Sign in');
+});

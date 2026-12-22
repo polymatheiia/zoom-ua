@@ -201,14 +201,21 @@ export function transformBundle(src, map) {
   return { code, missing: [...missing] };
 }
 
+// Zoom lowercases some texts (the sign-in heading and button) and then capitalizes the first \w,
+// which in JS is Latin only, so Cyrillic stayed lowercase: "вхід".
+const CAPITALIZE = '.toLowerCase().replace(/(\\b\\w)/,';
+const CAPITALIZE_ANY = '.toLowerCase().replace(/(\\p{L})/u,';
+
 export async function buildBundleResponse(original, url, map, onMissing) {
   if (original.status !== 200 || !BUNDLE_URL.test(url)) return original;
   let text;
   try { text = await original.clone().text(); } catch { return original; }
   // A few texts are hardcoded in English in files with no Russian at all.
   const english = Object.keys(map).some((k) => !CYRILLIC.test(k) && text.includes(k));
-  if (!CYRILLIC.test(text) && !english) return original;
+  const capitalize = text.includes(CAPITALIZE);
+  if (!CYRILLIC.test(text) && !english && !capitalize) return original;
   const r = transformBundle(text, map);
+  if (capitalize) r.code = r.code.replaceAll(CAPITALIZE, CAPITALIZE_ANY);
   onMissing(r.missing);
   if (r.code === text) return original;
   const headers = new Headers(original.headers);
