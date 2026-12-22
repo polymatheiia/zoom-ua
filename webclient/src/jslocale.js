@@ -205,7 +205,9 @@ export async function buildBundleResponse(original, url, map, onMissing) {
   if (original.status !== 200 || !BUNDLE_URL.test(url)) return original;
   let text;
   try { text = await original.clone().text(); } catch { return original; }
-  if (!CYRILLIC.test(text)) return original;
+  // A few texts are hardcoded in English in files with no Russian at all.
+  const english = Object.keys(map).some((k) => !CYRILLIC.test(k) && text.includes(k));
+  if (!CYRILLIC.test(text) && !english) return original;
   const r = transformBundle(text, map);
   onMissing(r.missing);
   if (r.code === text) return original;

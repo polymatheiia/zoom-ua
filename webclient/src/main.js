@@ -4,8 +4,9 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { LOCALE_URL, buildLocaleResponse } from './interceptor.js';
 import { toWebClientUrl } from './links.js';
-import { PORTAL_LOCALE_URL, buildPortalResponse, buildBundleResponse } from './jslocale.js';
+import { PORTAL_LOCALE_URL, buildPortalResponse, BUNDLE_URL, buildBundleResponse } from './jslocale.js';
 import { CONSENT_URL, buildConsentResponse } from './consent.js';
+import { buildPageResponse } from './page.js';
 
 const here = import.meta.dirname;
 const ZOOM_HOST = /(^|\.)zoom\.(us|com)$/;
@@ -27,6 +28,10 @@ function loadUkBundle() {
 
 function loadUkConsent() {
   try { return JSON.parse(fs.readFileSync(path.join(here, '..', 'data', 'uk-consent.json'), 'utf8')); } catch { return {}; }
+}
+
+function loadUkPage() {
+  try { return JSON.parse(fs.readFileSync(path.join(here, '..', 'data', 'uk-page.json'), 'utf8')); } catch { return {}; }
 }
 
 // Collector: every portal string Zoom serves in Russian, and which of them have no
@@ -84,7 +89,7 @@ function open(link) {
   return true;
 }
 
-function wireSession(ses, uk, ukPortal, ukBundle, ukConsent) {
+function wireSession(ses, uk, ukPortal, ukBundle, ukConsent, ukPage) {
   ses.webRequest.onBeforeSendHeaders({ urls: ['https://*.zoom.us/*', 'https://*.zoom.com/*'] }, (details, cb) => {
     cb({ requestHeaders: { ...details.requestHeaders, 'Accept-Language': 'ru-RU' } });
   });
@@ -93,7 +98,8 @@ function wireSession(ses, uk, ukPortal, ukBundle, ukConsent) {
     if (LOCALE_URL.test(request.url)) return buildLocaleResponse(res, uk, recordMissing);
     if (PORTAL_LOCALE_URL.test(request.url)) return buildPortalResponse(res, request.url, ukPortal, recordPortal);
     if (CONSENT_URL.test(request.url)) return buildConsentResponse(res, ukConsent, recordBundle);
-    return buildBundleResponse(res, request.url, ukBundle, recordBundle);
+    if (BUNDLE_URL.test(request.url)) return buildBundleResponse(res, request.url, ukBundle, recordBundle);
+    return buildPageResponse(res, request.url, ukPage);
   });
   const allowed = new Set(['media', 'display-capture', 'fullscreen', 'clipboard-sanitized-write']);
   ses.setPermissionRequestHandler((wc, permission, cb, details) => cb(allowed.has(permission) && isZoom(details.requestingUrl)));
@@ -134,7 +140,7 @@ ipcMain.handle('join-link', (event, link) => {
 });
 
 app.whenReady().then(() => {
-  wireSession(session.defaultSession, loadUk(), loadUkPortal(), loadUkBundle(), loadUkConsent());
+  wireSession(session.defaultSession, loadUk(), loadUkPortal(), loadUkBundle(), loadUkConsent(), loadUkPage());
   createWindow();
   const link = process.argv.find((a) => toWebClientUrl(a));
   if (link) open(link);
