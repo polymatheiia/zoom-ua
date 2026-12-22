@@ -93,7 +93,7 @@
         </message>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Voicemail prioritization will match and label new voicemails to the predefined topics you set below. These priority topics will be based on AI generated descriptions that you can edit and approve. English voicemail transcription must be enabled for this feature to work.</source>
@@ -355,7 +355,7 @@
         </message>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Edit</source>
@@ -9417,7 +9417,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Join</source>
@@ -27240,7 +27240,7 @@ Members will still be able to view it in the pin history.</source>
         </message>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>(Connected)</source>
@@ -29390,7 +29390,7 @@ Members will still be able to view it in the pin history.</source>
         <name>CodeSnippetViewer</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Wrap</source>
@@ -29405,7 +29405,7 @@ Members will still be able to view it in the pin history.</source>
         <name>NewQAQuestionDelegate</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Send</source>
@@ -29496,7 +29496,7 @@ Members will still be able to view it in the pin history.</source>
         <name>NotificationKeywords</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>You will receive notifications when these keywords are mentioned. Use commas to separate each keyword (keywords are not case sensitive).</source>
@@ -29523,7 +29523,7 @@ Members will still be able to view it in the pin history.</source>
         <name>OldQAQuestionDelegate</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Send</source>
@@ -29598,7 +29598,7 @@ Members will still be able to view it in the pin history.</source>
         <name>PasskeySuccessWindow</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Zoom Workplace</source>
@@ -29609,7 +29609,7 @@ Members will still be able to view it in the pin history.</source>
         <name>PhoneEscriptVmInfoWindow</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Info</source>
@@ -29624,14 +29624,14 @@ Members will still be able to view it in the pin history.</source>
         <name>PhoneEscrowVmWindow</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
     </context>
     <context>
         <name>Window_renameSessionTab</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -53837,7 +53837,7 @@ with apps and others.</source>
         <name>PhoneCallListTopBar</name>
         <message>
             <source>Done</source>
-            <translation>Виконано</translation>
+            <translation>Готово</translation>
         </message>
         <message>
             <source>Edit</source>
