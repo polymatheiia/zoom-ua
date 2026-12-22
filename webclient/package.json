@@ -23,6 +23,7 @@
       "data/uk.json",
       "data/uk-portal.json",
       "data/uk-bundle.json",
+      "data/uk-consent.json",
       "package.json"
     ],
     "directories": {
