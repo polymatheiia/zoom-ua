@@ -4121,7 +4121,7 @@
         </message>
         <message>
             <source>Report to Zoom</source>
-            <translation>Поскаржитися на Zoom</translation>
+            <translation>Повідомити Zoom про порушення</translation>
         </message>
         <message>
             <source>Checking participants' audio and video for signs of modification outside of Zoom.</source>
@@ -10107,7 +10107,7 @@ Zoom буде перезапущено через %1 секунд</translation>
         </message>
         <message>
             <source>Report to Zoom</source>
-            <translation>Поскаржитися на Zoom</translation>
+            <translation>Повідомити Zoom про порушення</translation>
         </message>
         <message>
             <source>Grant permission</source>
@@ -15568,7 +15568,7 @@ Participants with relevant permissions also may save and share the meeting trans
         </message>
         <message>
             <source>Report to Zoom</source>
-            <translation>Поскаржитися на Zoom</translation>
+            <translation>Повідомити Zoom про порушення</translation>
         </message>
         <message>
             <source>Wrong phone number or password. Enter sign in information again or click forgot password to reset the password.</source>
@@ -35383,7 +35383,7 @@ fingerprint, or PIN</source>
         </message>
         <message>
             <source>Don't report</source>
-            <translation>Не звітувати</translation>
+            <translation>Не повідомляти</translation>
         </message>
         <message>
             <source>Report</source>
@@ -48649,7 +48649,7 @@ By joining this chat, you acknowledge that everyone in the chat and those in the
         <name>ReportCloudBlockWindow</name>
         <message>
             <source>Don't report</source>
-            <translation>Не звітувати</translation>
+            <translation>Не повідомляти</translation>
         </message>
         <message>
             <source>Your full name</source>
@@ -51117,7 +51117,7 @@ with apps and others.</source>
         <name>SettingPhoneDiagnostics</name>
         <message>
             <source>Report</source>
-            <translation>Поскаржитися</translation>
+            <translation>Надіслати звіт</translation>
         </message>
         <message>
             <source>Report problem</source>
